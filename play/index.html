@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>MBG Puzzles</title>
-<meta name="description" content="Codebreaker and Word Puzzle: two guessing games in English, Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese and Arabic by MBG – Merkur Beqiri Games.">
+<meta name="description" content="Codebreaker and Word Puzzle: two guessing games, alone or against a person, in English, Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese, Arabic and Korean by MBG – Merkur Beqiri Games.">
 <meta name="theme-color" content="#E6EBEF">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icons/favicon.png" type="image/png">
@@ -36,18 +36,62 @@
 
   <section class="welcomecard" id="welcomeCard" aria-labelledby="wlcTitle" hidden></section>
 
-  <section class="plancard" id="planCard" aria-live="polite">
-    <div class="pc-text">
-      <span class="pc-k" id="planK">Your plan</span>
-      <strong class="pc-title" id="planTitle"></strong>
-      <span class="pc-sub" id="planSub"></span>
+  <!-- Version 1.13: first how to play - alone, against a person or against the computer -
+       then Numbers or Words, in one card. -->
+  <section class="playcard" id="playCard" aria-labelledby="howTitle">
+    <h2 class="pl-k" id="howTitle">How do you want to play?</h2>
+    <div class="modeseg" id="modeSeg" role="radiogroup" aria-labelledby="howTitle">
+      <button type="button" class="mode-b" role="radio" aria-checked="true" data-mode="alone" id="modeAlone">
+        <span class="mode-ic" aria-hidden="true">🙂</span><span class="mode-t" id="modeAloneT">Alone</span>
+      </button>
+      <button type="button" class="mode-b" role="radio" aria-checked="false" data-mode="person" id="modePerson">
+        <span class="mode-ic" aria-hidden="true">🌍</span><span class="mode-t" id="modePersonT">A person</span>
+      </button>
+      <button type="button" class="mode-b" role="radio" aria-checked="false" data-mode="computer" id="modeComputer">
+        <span class="mode-ic" aria-hidden="true">🤖</span><span class="mode-t" id="modeComputerT">Computer</span>
+      </button>
     </div>
-    <button type="button" class="btn ghost small" id="btnPlans">See plans</button>
+    <p class="pl-sub" id="modeSub"></p>
+    <div class="lvlseg" id="levelSeg" role="radiogroup" aria-labelledby="levelK" hidden>
+      <span class="lvl-k" id="levelK">Level</span>
+      <button type="button" class="lvl-b" role="radio" data-level="easy" id="lvlEasy">Easy</button>
+      <button type="button" class="lvl-b" role="radio" data-level="medium" id="lvlMedium">Medium</button>
+      <button type="button" class="lvl-b" role="radio" data-level="hard" id="lvlHard">Hard</button>
+    </div>
+    <nav class="games" aria-label="Games">
+      <a class="gamecard" href="codebreaker.html" id="cardCodebreaker" data-game="codebreaker">
+        <div class="gc-tiles" aria-hidden="true"><span class="mt o">4</span><span class="mt q">2</span><span class="mt x">7</span><span class="mt o">1</span></div>
+        <div class="gc-body">
+          <h2 id="nameCodebreaker">Numbers</h2>
+          <p id="textCodebreaker"></p>
+          <span class="lvl" id="lvlCodebreaker" hidden></span>
+          <span class="chip" id="chipCodebreaker" hidden></span>
+        </div>
+      </a>
+      <a class="gamecard" href="word.html" id="cardWord" data-game="word">
+        <div class="gc-tiles" aria-hidden="true" id="tilesWord"><span class="mt o">W</span><span class="mt x">O</span><span class="mt q">R</span><span class="mt o">D</span></div>
+        <div class="gc-body">
+          <h2 id="nameWord">Words</h2>
+          <p id="textWord"></p>
+          <span class="lvl" id="lvlWord" hidden></span>
+          <span class="chip" id="chipWord" hidden></span>
+        </div>
+      </a>
+    </nav>
+    <a class="friendlink" href="match.html?mode=friend" id="friendRow" hidden><span aria-hidden="true">🤝</span> <span id="friendTitle">Or challenge a friend with a code</span></a>
   </section>
 
-  <section class="promo" id="promo">
-    <div class="promo-mark" aria-hidden="true"><span class="mt o">7</span><span class="mt q">A</span></div>
-    <div class="promo-text"><strong id="promoTitle"></strong><span id="promoText"></span></div>
+  <!-- Version 1.10: the world lists stay on the home screen - competing with everyone is the point -->
+  <section class="toprow compact" id="topRow" aria-label="World top 20">
+    <button type="button" class="topbtn" id="btnTopWorld">
+      <span class="tb-ic" aria-hidden="true">🏆</span>
+      <span class="tb-text"><strong id="topWorldTitle">World top 20</strong><span id="topWorldText"></span></span>
+    </button>
+    <button type="button" class="topbtn" id="btnTopToday">
+      <span class="tb-ic" aria-hidden="true">📅</span>
+      <span class="tb-text"><strong id="topTodayTitle">Today's top 20</strong><span id="topTodayText"></span></span>
+    </button>
+    <button type="button" class="linkbtn toprow-best" id="btnTopBest">🏅 <span id="topBestTitle"></span></button>
   </section>
 
   <section class="dailycard" id="dailyCard" aria-labelledby="dailyTitle">
@@ -72,41 +116,20 @@
     </div>
   </section>
 
-  <!-- Version 1.10: the world lists stay on the home screen - competing with everyone is the point -->
-  <section class="toprow" id="topRow" aria-label="World top 20">
-    <button type="button" class="topbtn" id="btnTopWorld">
-      <span class="tb-ic" aria-hidden="true">🏆</span>
-      <span class="tb-text"><strong id="topWorldTitle">World top 20</strong><span id="topWorldText"></span></span>
-    </button>
-    <button type="button" class="topbtn" id="btnTopToday">
-      <span class="tb-ic" aria-hidden="true">📅</span>
-      <span class="tb-text"><strong id="topTodayTitle">Today's top 20</strong><span id="topTodayText"></span></span>
-    </button>
-    <button type="button" class="linkbtn toprow-best" id="btnTopBest">🏅 <span id="topBestTitle"></span></button>
+  <!-- the plan, or in the free edition "free · no ads · no limits": a small line at the bottom -->
+  <section class="plancard" id="planCard" aria-live="polite">
+    <div class="pc-text">
+      <span class="pc-k" id="planK">Your plan</span>
+      <strong class="pc-title" id="planTitle"></strong>
+      <span class="pc-sub" id="planSub"></span>
+    </div>
+    <button type="button" class="btn ghost small" id="btnPlans">See plans</button>
   </section>
 
-  <nav class="games" aria-label="Games">
-    <a class="gamecard" href="codebreaker.html" id="cardCodebreaker" data-game="codebreaker">
-      <div class="gc-tiles" aria-hidden="true"><span class="mt o">4</span><span class="mt q">2</span><span class="mt x">7</span><span class="mt o">1</span></div>
-      <div class="gc-body">
-        <h2 id="nameCodebreaker">Codebreaker</h2>
-        <span class="lvl" id="lvlCodebreaker" hidden></span>
-        <p id="textCodebreaker"></p>
-        <span class="chip" id="chipCodebreaker"></span>
-      </div>
-      <span class="gc-play"><span class="play-lbl">Play</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span>
-    </a>
-    <a class="gamecard" href="word.html" id="cardWord" data-game="word">
-      <div class="gc-tiles" aria-hidden="true" id="tilesWord"><span class="mt o">W</span><span class="mt x">O</span><span class="mt q">R</span><span class="mt o">D</span></div>
-      <div class="gc-body">
-        <h2 id="nameWord">Word Puzzle</h2>
-        <span class="lvl" id="lvlWord" hidden></span>
-        <p id="textWord"></p>
-        <span class="chip" id="chipWord"></span>
-      </div>
-      <span class="gc-play"><span class="play-lbl">Play</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span>
-    </a>
-  </nav>
+  <section class="promo" id="promo">
+    <div class="promo-mark" aria-hidden="true"><span class="mt o">7</span><span class="mt q">A</span></div>
+    <div class="promo-text"><strong id="promoTitle"></strong><span id="promoText"></span></div>
+  </section>
 
 </div>
 <dialog class="dlg sheet menusheet" id="dlgMenu" aria-labelledby="menuTitle">
@@ -186,6 +209,7 @@
 <script src="js/vendor/capacitor-app.js"></script>
 <script src="js/vendor/native-purchases.js"></script>
 <script src="js/app/i18n-app.js"></script>
+<script src="js/app/i18n-match.js"></script>
 <script src="js/shared/hangul.js"></script>
 <script src="js/app/access.js"></script>
 <script src="js/app/app.js"></script>
@@ -203,6 +227,7 @@
 <script src="js/app/sheets.js"></script>
 <script src="js/app/account.js"></script>
 <script src="js/app/world.js"></script>
+<script src="js/app/lengthpick.js"></script>
 <script src="js/app/home.js"></script>
 </body>
 </html>

@@ -8,7 +8,10 @@ What it makes:
   /                  the MBG Games home page: MBG Puzzles and Who Am I        (content/home.json)
   /puzzles/          MBG Puzzles in English, /puzzles/sq/ ... /puzzles/ko/ in the other ten languages
   /puzzles/play/     the web preview of the game (folder play/)
-  /whoami/           Who Am I: the folder whoami/ as it is, or a "coming soon" page while it is missing
+  /whoami/           Who Am I: the folder whoami/ as it is (its web version), or a "coming soon" page while it is missing;
+                     once "whoamiPlayUrl" is set in site.json, the pages also link to the game on Google Play
+  /promoters/        become a promoter: material, texts and ideas, in every language  (content/promoters.json, assets/promo/)
+  /terms/            terms of service in every language                       (content/terms.json)
   /privacy.html      the privacy policy of MBG Puzzles (the address Google Play knows)
   /sq/ ... /play/    old addresses of the site: they send visitors on to /puzzles/...
 Everything a search engine or an AI assistant reads is written into plain HTML, with hreflang links
@@ -54,6 +57,8 @@ LANGS = [
     ('ar', 'العربية', 'Arabic', 'ar', 'ar', 'ar', 'اكسر الرمز', 'خمّن الكلمة', 7851, 24834 + 572984, 'ء ؤ ئ ة ى'),
     ('ko', '한국어', 'Korean', 'ko', 'ko', 'ko', '암호 풀기', '단어 퍼즐', 9377, 23018 + 27958, 'ㄲ ㄸ ㅃ ㅆ ㅉ ㅐ ㅔ'),
 ]
+COMPANY = 'Global Insourcing & Trading'   # GLINTR: the company behind the brand MBG Games; SH.P.K. in Albanian, LLC in the other languages
+COMPANY_URL = 'https://glintr.ing/'
 SECTION = 'puzzles'          # MBG Puzzles lives in mbggames.com/puzzles/
 
 CODES = [l[0] for l in LANGS]
@@ -71,7 +76,7 @@ WEB_PREVIEW = {
     'ko': ('웹 미리보기', '브라우저에서 플레이'),
 }
 
-# Main menu on every page: Home (MBG Games) · Puzzles · Who Am I? · Contact
+# Main menu on every page: Home (MBG Games) · Puzzles · Who Am I? · Promoters · Contact
 NAV = {
     'en': ('Home', 'Puzzles'), 'sq': ('Ballina', 'Enigmat'), 'bs': ('Početna', 'Zagonetke'), 'de': ('Startseite', 'Rätsel'),
     'es': ('Inicio', 'Puzles'), 'fr': ('Accueil', 'Énigmes'), 'tr': ('Ana sayfa', 'Bulmacalar'), 'pl': ('Strona główna', 'Łamigłówki'),
@@ -121,6 +126,11 @@ class Site:
         self.world = bool(self.cfg.get('worldList'))
         self.content = {c: load_json(os.path.join(ROOT, 'content', c + '.json')) for c in CODES}
         self.home = load_json(os.path.join(ROOT, 'content', 'home.json'))
+        self.promoters = load_json(os.path.join(ROOT, 'content', 'promoters.json'))
+        self.terms = load_json(os.path.join(ROOT, 'content', 'terms.json'))
+        if self.cfg.get('whoamiPlayUrl'):            # Who Am I? is on Google Play: no "coming soon" in the page descriptions
+            for c in CODES:
+                self.home[c]['meta']['description'] = self.home[c]['meta']['descriptionLive']
         self.examples = load_json(os.path.join(ROOT, 'tools', 'examples.json'))
         self.today = datetime.date.today().isoformat()
 
@@ -142,6 +152,11 @@ class Site:
         u = self.cfg['playUrl']
         return u + ('&' if '?' in u else '?') + 'hl=' + META[code]['hl']
 
+    def whoami_play_link(self, code):
+        """Who Am I? on Google Play in the page's language ('' while site.json has no whoamiPlayUrl)."""
+        u = self.cfg.get('whoamiPlayUrl') or ''
+        return u and u + ('&' if '?' in u else '?') + 'hl=' + META[code]['hl']
+
     def message(self, code):
         """The opening text of a WhatsApp message or e-mail, in the page's language, with the page's link."""
         return self.content[code]['contact']['waMessage'].replace('{url}', self.page_url(code))
@@ -160,12 +175,42 @@ class Site:
         return ('mailto:' + self.cfg['email'] + '?subject=' + urllib.parse.quote('MBG Puzzles – test', safe='')
                 + '&body=' + urllib.parse.quote(self.content[code]['test']['waMessage'], safe=''))
 
-    def tel(self):
-        return 'tel:' + re.sub(r'[^+0-9]', '', self.cfg['phone'])
+    def tel(self, number=None):
+        return 'tel:' + re.sub(r'[^+0-9]', '', number or self.cfg['phone'])
+
+    def web_small(self, code):
+        """The small line on every "Play in your browser" button: Web preview · limited features."""
+        limited = self.home[code]['games']['whoami']['playWebSmall'].split(' · ')[-1]
+        return WEB_PREVIEW[code][0] + ' · ' + limited
+
+    def contact_list(self, code, whatsapp, mail):
+        """Phones, WhatsApp and e-mails. `mail` is the full mailto: link to the first address (site.json: email)."""
+        ct = self.content[code]['contact']
+        phones = [p for p in (self.cfg['phone'], self.cfg.get('phone2')) if p]
+        mails = [m for m in (self.cfg['email'], self.cfg.get('email2')) if m]
+        row = lambda href, icon, k, v, ltr=' ltr': (f'<li><a href="{esc(href)}">{ICONS[icon]}<span class="k">{esc(k)}</span>'
+                                                    f'<span class="v{ltr}">{esc(v)}</span></a></li>')
+        rows = [row(whatsapp, 'chat', ct['whatsapp'], ct['waAction'], '')]
+        rows += [row(mail.replace(self.cfg['email'], m, 1), 'mail', ct['email'], m) for m in mails]
+        rows += [row(self.tel(p), 'call', ct['phone'], p) for p in phones]
+        return '<ul class="contact">\n' + '\n'.join(rows) + '\n</ul>'
+
+    def org(self, slogan):
+        """schema.org: MBG Games, the brand, and GLINTR, the company behind it."""
+        phones = [re.sub(r'[^+0-9]', '', p) for p in (self.cfg['phone'], self.cfg.get('phone2')) if p]
+        return {'@type': 'Organization', '@id': self.url + '/#org', 'name': 'MBG Games', 'alternateName': ['MBG', 'MBG – Merkur Beqiri Games'],
+                'url': self.url + '/', 'logo': self.url + '/assets/img/icon-512.png', 'email': self.cfg['email'],
+                'parentOrganization': {'@type': 'Organization', '@id': self.url + '/#glintr', 'name': 'GLINTR', 'legalName': COMPANY + ' SH.P.K.', 'alternateName': COMPANY + ' LLC',
+                                       'founder': {'@type': 'Person', 'name': 'Merkur Beqiri'},
+                                       'url': COMPANY_URL, 'logo': self.url + '/assets/img/glintr-logo.png', 'foundingDate': '2009',
+                                       'address': {'@type': 'PostalAddress', 'addressLocality': 'Prishtina', 'addressCountry': 'XK'}},
+                'address': {'@type': 'PostalAddress', 'addressCountry': 'XK'}, 'areaServed': 'Worldwide', 'slogan': slogan,
+                'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer support', 'email': self.cfg['email'],
+                                 'telephone': phones, 'availableLanguage': ['en', 'sq']}}
 
     # --------------------------------------------------------------- inline
     def inline(self, text, code, rel):
-        """Escapes text and turns [label](target) into links: play, privacy, mailto, whatsapp, tel, #id."""
+        """Escapes text and turns [label](target) into links: play, privacy, promoters, whoami (its terms), mailto, whatsapp, tel, #id."""
         out, pos = [], 0
         for m in re.finditer(r'\[([^\]]+)\]\(([^)]+)\)', text):
             out.append(esc(text[pos:m.start()]))
@@ -176,6 +221,8 @@ class Site:
                 'mailto': self.mailto(code),
                 'whatsapp': self.whatsapp(code),
                 'tel': self.tel(),
+                'promoters': rel + self.page_path('promoters', code) + ('index.html' if self.preview else ''),
+                'whoami': rel + 'whoami/terms.html' + ('#' + code if code in ('sq', 'de', 'bs') else ''),
             }.get(target, target)
             out.append(f'<a href="{esc(href)}">{esc(label)}</a>')
             pos = m.end()
@@ -227,7 +274,7 @@ class Site:
 <meta name="description" content="{esc(t['description'])}">
 <meta name="keywords" content="{esc(t['keywords'])}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="author" content="MBG – Merkur Beqiri Games">
+<meta name="author" content="MBG Games – GLINTR">
 <link rel="canonical" href="{esc(url)}">
 {alts}
 <meta property="og:type" content="website">
@@ -263,6 +310,7 @@ class Site:
             'description': c['hero']['lead'],
             'url': self.page_url('en'),
             'image': self.url + '/assets/img/icon-512.png',
+            'screenshot': f'{self.url}/assets/img/app-home-{code}.webp',
             'operatingSystem': 'Android',
             'applicationCategory': 'GameApplication',
             'applicationSubCategory': 'Puzzle',
@@ -274,10 +322,10 @@ class Site:
             'audience': {'@type': 'PeopleAudience', 'suggestedMinAge': 9},
             'hasPart': [
                 {'@type': 'VideoGame', 'name': m['codeName'], 'alternateName': 'Codebreaker',
-                 'description': c['games']['code']['text'], 'gamePlatform': 'Android', 'playMode': 'SinglePlayer',
+                 'description': c['games']['code']['text'], 'gamePlatform': 'Android', 'playMode': ['SinglePlayer', 'MultiPlayer'],
                  'genre': ['Number guessing game', 'Code-breaking game', 'Bulls and Cows']},
                 {'@type': 'VideoGame', 'name': m['wordName'], 'alternateName': 'Word Puzzle',
-                 'description': c['games']['word']['text'], 'gamePlatform': 'Android', 'playMode': 'SinglePlayer',
+                 'description': c['games']['word']['text'], 'gamePlatform': 'Android', 'playMode': ['SinglePlayer', 'MultiPlayer'],
                  'genre': ['Word guessing game', 'Word puzzle']},
             ],
         }
@@ -286,13 +334,7 @@ class Site:
             app_node['installUrl'] = self.play_link(code)
             app_node['sameAs'] = [self.cfg['playUrl']]
         graph = [
-            {'@type': 'Organization', '@id': org, 'name': 'MBG – Merkur Beqiri Games', 'alternateName': 'MBG',
-             'url': site, 'logo': self.url + '/assets/img/icon-512.png', 'email': self.cfg['email'],
-             'founder': {'@type': 'Person', 'name': 'Merkur Beqiri'},
-             'address': {'@type': 'PostalAddress', 'addressCountry': 'XK'},
-             'areaServed': 'Worldwide', 'slogan': c['footer']['based'],
-             'contactPoint': {'@type': 'ContactPoint', 'contactType': 'customer support', 'email': self.cfg['email'],
-                              'telephone': re.sub(r'[^+0-9]', '', self.cfg['phone']), 'availableLanguage': ['en', 'sq']}},
+            self.org(c['footer']['based']),
             {'@type': 'WebSite', '@id': site + '#website', 'url': site, 'name': 'MBG Games',
              'publisher': {'@id': org}, 'inLanguage': langs},
             {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': c['meta']['title'],
@@ -327,12 +369,13 @@ class Site:
 </div></header>'''
 
     def site_nav(self, code, depth, active):
-        """The same main menu on every page: Home (MBG Games) · Puzzles · Who Am I? · Contact."""
+        """The same main menu on every page: Home (MBG Games) · Puzzles · Who Am I? · Promoters · Contact."""
         h = self.home[code]
         home, puzzles = NAV.get(code, NAV['en'])
         items = [('home', self.link(depth, self.hub_path(code)), ICONS['home'] + f'<span>{esc(home)}</span>'),
                  ('puzzles', self.link(depth, self.puzzles_path(code)), f'<span>{esc(puzzles)}</span>'),
                  ('whoami', self.link(depth, self.whoami_path(code)), f'<span>{esc(h["games"]["whoami"]["name"])}</span>'),
+                 ('promoters', self.link(depth, self.page_path('promoters', code)), f'<span>{esc(self.promoters[code]["nav"])}</span>'),
                  ('contact', ('' if active == 'home' else self.link(depth, self.hub_path(code))) + '#contact', f'<span>{esc(h["nav"]["contact"])}</span>')]
         links = ''.join(f'<a href="{esc(href)}"{" aria-current=" + chr(34) + "page" + chr(34) if key == active else ""}>{label}</a>'
                         for key, href, label in items)
@@ -385,7 +428,7 @@ class Site:
 
     def whoami_alpha(self, w):
         """True while the web version is online and the Android alpha test of Who Am I? takes testers (site.json: whoamiAlpha)."""
-        return self.whoami_ready() and bool(self.cfg.get('whoamiAlpha', True)) and 'alphaTitle' in w
+        return not self.cfg.get('whoamiPlayUrl') and self.whoami_ready() and bool(self.cfg.get('whoamiAlpha', True)) and 'alphaTitle' in w
 
     def whoami_tester(self, code, w, cls=''):
         """Become a tester of Who Am I?: send your Gmail address by WhatsApp or e-mail.
@@ -417,7 +460,7 @@ class Site:
         """The "Play in your browser" button (web preview in play/), while it is switched on."""
         if not self.cfg.get('webPreview', True) or not os.path.isdir(os.path.join(ROOT, 'play')):
             return ''
-        small, label = WEB_PREVIEW.get(code, WEB_PREVIEW['en'])
+        small, label = self.web_small(code), WEB_PREVIEW[code][1]
         href = ('' if code == 'en' else '../') + 'play/' + ('index.html' if self.preview else '') + '?lang=' + code
         return f'<a class="store web" href="{esc(href)}">{ICONS["play"]}<span><small>{esc(small)}</small><b>{esc(label)}</b></span></a>'
 
@@ -466,6 +509,23 @@ class Site:
 <h2 id="games-h">{esc(g['title'])}</h2>
 <p class="intro">{esc(g['intro'])}</p>
 <div class="games">{card('code', code_tiles)}{card('word', wt)}</div>
+</div></section>'''
+
+    def modes(self, code, c):
+        """How do you want to play? Alone, with a person, with the computer - with the app's home screen."""
+        k = c['modes']
+        items = ''
+        for i in k['items']:
+            levels = ''.join(f'<span>{esc(x)}</span>' for x in i.get('levels', []))
+            items += (f'<li><span class="way-ic" aria-hidden="true">{i["icon"]}</span><div><h3>{esc(i["h"])}</h3><p>{esc(i["p"])}</p>'
+                      + (f'<p class="levels">{levels}</p>' if levels else '') + '</div></li>')
+        up = '../../' if META[code]['folder'] else '../'
+        return f'''<section class="section ways-section" id="ways" aria-labelledby="ways-h"><div class="wrap ways-wrap">
+<div><h2 id="ways-h">{esc(k['title'])}</h2>
+<p class="intro">{esc(k['intro'])}</p>
+<ul class="ways">{items}</ul>
+<p class="note">{esc(k['length'])}</p></div>
+<img class="shot" src="{up}assets/img/app-home-{code}.webp" width="700" height="1253" alt="{esc(k['alt'])}" loading="lazy" decoding="async">
 </div></section>'''
 
     def clues(self, code, c):
@@ -561,11 +621,7 @@ class Site:
 <div><h2 id="cta-h">{esc(k['title'])}</h2><p>{esc(text)}</p>
 {self.launch_box(code, c)}{self.tester_box(code, c)}
 <p class="contact-lead"><b>{esc(ct['title'])}</b> {esc(ct['text'])}</p>
-<ul class="contact">
-<li><a href="{esc(self.tel())}">{ICONS['call']}<span class="k">{esc(ct['phone'])}</span><span class="v ltr">{esc(self.cfg['phone'])}</span></a></li>
-<li><a href="{esc(self.whatsapp(code))}">{ICONS['chat']}<span class="k">{esc(ct['whatsapp'])}</span><span class="v">{esc(ct['waAction'])}</span></a></li>
-<li><a href="{esc(self.mailto(code))}">{ICONS['mail']}<span class="k">{esc(ct['email'])}</span><span class="v ltr">{esc(self.cfg['email'])}</span></a></li>
-</ul></div>
+{self.contact_list(code, self.whatsapp(code), self.mailto(code))}</div>
 <div class="cta-stores">{self.web(code)}{self.store(code, c)}</div>
 </div></section>'''
 
@@ -573,10 +629,9 @@ class Site:
         ft = c['footer']
         langs = ''.join(f'<li><a href="{esc(self.rel_to(code, o))}" hreflang="{META[o]["hreflang"]}" lang="{META[o]["hreflang"]}">{esc(META[o]["native"])}</a></li>'
                         for o in CODES)
-        privacy = rel + 'privacy.html' + ('' if code == 'en' else '#' + code)
         return f'''<footer><div class="wrap">
 <div><h2>{esc(c['ui']['otherLangs'])}</h2><ul class="lang-links">{langs}</ul></div>
-<div class="foot-row"><a href="{esc(self.rel_root(code))}" lang="en">MBG Games</a><a href="{esc(privacy)}">{esc(ft['privacy'])}</a><span>© 2026 MBG · Merkur Beqiri Games</span><span>{esc(ft['based'])}</span><span class="ltr">{esc(self.cfg['phone'])}</span><span class="ltr">{esc(self.cfg['email'])}</span></div>
+{self.foot_rows(code, 2 if META[code]['folder'] else 1)}
 <p>{esc(ft['tm'])}</p>
 <p>{esc(ft['fonts'])}</p>
 </div></footer>'''
@@ -599,7 +654,7 @@ class Site:
         body = '\n'.join([
             self.header(code, c),
             '<main id="main">',
-            self.hero(code, c), self.glance(code, c), self.games(code, c), self.clues(code, c),
+            self.hero(code, c), self.glance(code, c), self.games(code, c), self.modes(code, c), self.clues(code, c),
             self.daily(code, c), self.features(code, c), self.audience(code, c), self.languages(code, c),
             self.faq(code, c, rel), self.cta(code, c),
             '</main>',
@@ -660,7 +715,7 @@ class Site:
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{robots}">
-<meta name="author" content="MBG – Merkur Beqiri Games">
+<meta name="author" content="MBG Games – GLINTR">
 <link rel="canonical" href="{esc(url)}">
 {alts}
 <meta property="og:type" content="website">
@@ -688,21 +743,26 @@ class Site:
         mail = 'mailto:' + self.cfg['email'] + '?subject=MBG%20Games&body=' + urllib.parse.quote(msg, safe='')
         return f'''<section class="section cta" id="contact" aria-labelledby="cta-h"><div class="wrap">
 <div><h2 id="cta-h">{esc(ct['title'])}</h2><p>{esc(ct['text'])}</p>
-<ul class="contact">
-<li><a href="{esc(self.tel())}">{ICONS['call']}<span class="k">{esc(ct['phone'])}</span><span class="v ltr">{esc(self.cfg['phone'])}</span></a></li>
-<li><a href="{esc(wa)}">{ICONS['chat']}<span class="k">{esc(ct['whatsapp'])}</span><span class="v">{esc(ct['waAction'])}</span></a></li>
-<li><a href="{esc(mail)}">{ICONS['mail']}<span class="k">{esc(ct['email'])}</span><span class="v ltr">{esc(self.cfg['email'])}</span></a></li>
-</ul></div>
+{self.contact_list(code, wa, mail)}</div>
 </div></section>'''
+
+    def foot_rows(self, code, depth):
+        """Bottom of every page: GLINTR, the company behind MBG Games, then the links and the contact line."""
+        c = self.content[code]
+        L = lambda path: esc(self.link(depth, path))
+        privacy = L('privacy.html') + ('' if code == 'en' else '#' + code)
+        return f'''<div class="glintr"><a href="{COMPANY_URL}" aria-label="GLINTR"><img src="{'../' * depth}assets/img/glintr-logo.png" width="672" height="150" alt="GLINTR" loading="lazy"></a>
+<p><b>{esc(self.home[code]['brand'])}</b><br>{esc(c['footer']['based'])}</p></div>
+<div class="foot-row"><a href="{L(self.hub_path(code))}">MBG Games</a><a href="{L(self.page_path('promoters', code))}">{esc(self.promoters[code]['nav'])}</a><a href="{L(self.page_path('terms', code))}">{esc(self.terms[code]['title'])}</a><a href="{privacy}">{esc(c['footer']['privacy'])}</a></div>
+<div class="foot-row"><span>© 2026 MBG Games · {esc(COMPANY)} {'SH.P.K.' if code == 'sq' else 'LLC'}</span>{''.join(f'<span class="ltr">{esc(x)}</span>' for x in (self.cfg['phone'], self.cfg.get('phone2'), self.cfg['email'], self.cfg.get('email2')) if x)}</div>'''
 
     def hub_footer(self, code, depth, page_of):
         c = self.content[code]
         langs = ''.join(f'<li><a href="{esc(self.link(depth, page_of(o)))}" hreflang="{META[o]["hreflang"]}" lang="{META[o]["hreflang"]}">{esc(META[o]["native"])}</a></li>'
                         for o in CODES)
-        privacy = self.link(depth, 'privacy.html') + ('' if code == 'en' else '#' + code)
         return f'''<footer><div class="wrap">
 <div><h2>{esc(c['ui']['otherLangs'])}</h2><ul class="lang-links">{langs}</ul></div>
-<div class="foot-row"><a href="{esc(privacy)}">{esc(c['footer']['privacy'])} (MBG Puzzles)</a><span>© 2026 MBG · Merkur Beqiri Games</span><span>{esc(c['footer']['based'])}</span><span class="ltr">{esc(self.cfg['phone'])}</span><span class="ltr">{esc(self.cfg['email'])}</span></div>
+{self.foot_rows(code, depth)}
 <p>{esc(c['footer']['tm'])}</p>
 </div></footer>'''
 
@@ -713,6 +773,11 @@ class Site:
     def puzzles_path(self, code):
         folder = META[code]['folder']
         return SECTION + '/' + (folder + '/' if folder else '')
+
+    def page_path(self, name, code):
+        """Pages that exist in every language: /promoters/, /promoters/sq/ ... and /terms/, /terms/sq/ ..."""
+        folder = META[code]['folder']
+        return name + '/' + (folder + '/' if folder else '')
 
     def whoami_path(self, code):
         folder = META[code]['folder']
@@ -735,7 +800,7 @@ class Site:
         play = ''
         if self.web(code):
             play = (f'<a class="store web" href="{L(SECTION + "/play/")}{"" if code == "en" else ("&" if self.preview else "?") + "lang=" + code}">'
-                    f'{ICONS["play"]}<span><small>{esc(WEB_PREVIEW[code][0])}</small><b>{esc(WEB_PREVIEW[code][1])}</b></span></a>')
+                    f'{ICONS["play"]}<span><small>{esc(self.web_small(code))}</small><b>{esc(WEB_PREVIEW[code][1])}</b></span></a>')
             if self.preview and code != 'en':
                 play = play.replace('index.html&lang=', 'index.html?lang=')
         if self.live:
@@ -745,16 +810,12 @@ class Site:
         else:
             status = ''
         state = p['state']
-        who_state = w['ready'] if self.whoami_ready() else w['soon']
+        who_live = self.whoami_play_link(code)
+        who_state = w['liveState'] if who_live else w['ready'] if self.whoami_ready() else w['soon']
         facts = lambda xs: ''.join(f'<li>{esc(x)}</li>' for x in xs)
         url = self.hub_url(code)
-        forward = ICONS['arrow'].replace('M12 5v14', 'M5 12h14').replace('M6 13l6 6 6-6', 'M13 6l6 6-6 6')
         ld = {'@context': 'https://schema.org', '@graph': [
-            {'@type': 'Organization', '@id': self.url + '/#org', 'name': 'MBG – Merkur Beqiri Games', 'alternateName': 'MBG Games',
-             'url': self.url + '/', 'logo': self.url + '/assets/img/icon-512.png', 'email': self.cfg['email'],
-             'founder': {'@type': 'Person', 'name': 'Merkur Beqiri'},
-             'address': {'@type': 'PostalAddress', 'addressCountry': 'XK'}, 'areaServed': 'Worldwide',
-             'slogan': c['footer']['based']},
+            self.org(c['footer']['based']),
             {'@type': 'WebSite', '@id': self.url + '/#website', 'url': self.url + '/', 'name': 'MBG Games',
              'publisher': {'@id': self.url + '/#org'}, 'inLanguage': [META[o]['hreflang'] for o in CODES]},
             {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': h['meta']['title'], 'description': h['meta']['description'],
@@ -775,7 +836,7 @@ class Site:
 <main id="main">
 <section class="hero hub-hero" aria-labelledby="h1"><div class="wrap">
 <div>
-<p class="eyebrow">MBG – Merkur Beqiri Games</p>
+<p class="eyebrow">{esc(h['about']['items'][0]['h'])}</p>
 <h1 id="h1">{esc(h['hero']['h1'])}</h1>
 <p class="lead">{esc(h['hero']['lead'])}</p>
 </div>
@@ -796,10 +857,11 @@ class Site:
 <ul class="ticks">{facts(p['facts'])}</ul>
 <p class="hub-state">{esc(state)}</p>
 {'' if not self.live or not p.get('early') else '<p class="hub-early">' + esc(p['early']) + '</p>'}
-<div class="cta-row"><a class="store" href="{L(self.puzzles_path(code))}">{forward}<span><b>{esc(p['open'])}</b></span></a>{play}{status}</div>
+<div class="cta-row">{play}{status}</div>
 </article>
 <article class="hub-card who">
-<div class="who-mark" aria-hidden="true"><span>?</span></div>
+<div class="hub-card-top"><div class="who-mark" aria-hidden="true"><span>?</span></div>
+{self.whoami_animation(code, up)}</div>
 <h3><a href="{L(self.whoami_path(code))}">{esc(w['name'])}</a></h3>
 <p class="tag">{esc(w['tag'])}</p>
 <p>{esc(w['text'])}</p>
@@ -813,6 +875,12 @@ class Site:
 <h2 id="about-h">{esc(h['about']['title'])}</h2>
 <div class="audience">{''.join(f'<div><h3>{esc(i["h"])}</h3><p>{esc(i["p"])}</p></div>' for i in h['about']['items'])}</div>
 </div></section>
+<section class="section band" aria-labelledby="promo-h"><div class="wrap promo-teaser">
+<img src="{up}assets/img/pip-and-brummo.webp" width="760" height="674" alt="" loading="lazy">
+<div><h2 id="promo-h">{esc(self.promoters[code]['h1'])}</h2>
+<p>{esc(self.promoters[code]['metaDescription'])}</p>
+<a class="store web" href="{L(self.page_path('promoters', code))}">{ICONS['user']}<span><b>{esc(self.promoters[code]['metaTitle'].split(' – ')[0])}</b></span></a></div>
+</div></section>
 {self.hub_contact(code, url)}
 </main>
 {self.hub_footer(code, depth, self.hub_path)}'''
@@ -820,11 +888,30 @@ class Site:
         head = self.typography(code, head)
         return f'<!doctype html>\n<html lang="{m["hreflang"]}" dir="{c["dir"]}">\n<head>\n{head}\n</head>\n<body class="hub">\n{body}\n</body>\n</html>\n'
 
+    def whoami_animation(self, code, up):
+        """The short animation of Who Am I? from the game's folder; a still picture for people who turned animations off."""
+        name = 'intro-sq' if code == 'sq' else 'intro'
+        if not os.path.isfile(os.path.join(ROOT, 'whoami', 'media', name + '.mp4')):
+            return ''
+        src = f'{up}whoami/media/{name}'
+        return (f'<div class="hub-code who-film" aria-hidden="true"><video autoplay loop muted playsinline disablepictureinpicture tabindex="-1" width="414" height="412" '
+                f'poster="{src}-still.jpg"><source src="{src}.webm" type="video/webm"><source src="{src}.mp4" type="video/mp4"></video>'
+                f'<img src="{src}-still.jpg" width="414" height="412" alt="" loading="lazy" decoding="async"></div>')
+
     def whoami_card_actions(self, code, w, L):
         """The buttons of the Who Am I? card on the home page.
+        On Google Play (whoamiPlayUrl): the web version + the download button, in the same order as MBG Puzzles.
         Online: 'Play now in your browser' (web version, limited features) + 'Become an alpha tester' and its box.
         Not online yet: the game's page + 'Become a tester' (coming soon)."""
         path = L(self.whoami_path(code))
+        store = self.whoami_play_link(code)
+        if store:
+            get = f'<a class="store" href="{esc(store)}">{ICONS["down"]}<span><b>{esc(self.content[code]["hero"]["live"])}</b></span></a>'
+            web = ''
+            if self.whoami_ready():
+                web = (f'<a class="store web" href="{path}">{ICONS["play"]}<span><small>{esc(self.web_small(code))}</small>'
+                       f'<b>{esc(WEB_PREVIEW[code][1])}</b></span></a>')
+            return f'<p class="hub-early">{esc(w["liveText"].replace("{name}", w["name"]))}</p>\n<div class="cta-row">{web}{get}</div>'
         if self.whoami_ready():
             small = w.get('playWebSmall', '')
             play = (f'<a class="store web" href="{path}">{ICONS["play"]}<span>'
@@ -877,15 +964,173 @@ class Site:
         body = self.typography(code, body)
         return f'<!doctype html>\n<html lang="{m["hreflang"]}" dir="{c["dir"]}">\n<head>\n{head}\n</head>\n<body class="hub">\n{body}\n</body>\n</html>\n'
 
-    def redirect_page(self, target):
+    def info_page(self, name, code, title, desc, main):
+        """The frame (head, menu, footer) of a page that exists in every language: promoters, terms."""
+        c = self.content[code]
+        m = META[code]
+        depth = 2 if m['folder'] else 1
+        path_of = lambda o: self.page_path(name, o)
+        url = self.url + '/' + path_of(code)
+        head = self.hub_head(code, depth, title + ' · MBG Games' * ('MBG' not in title), desc, url, [(o, self.url + '/' + path_of(o)) for o in CODES])
+        mark = ''.join(self.tile(ch, cl) for ch, cl in zip('MBG', 'O?X')).replace('class="t ', 'class="t m ')
+        body = f'''<a class="skip" href="#main">{esc(c['ui']['skip'])}</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="{esc(self.link(depth, self.hub_path(code)))}" aria-label="MBG Games – {esc(NAV[code][0])}"><span class="mark" aria-hidden="true">{mark}</span><span>MBG Games</span></a>
+{self.site_nav(code, depth, name)}
+{self.lang_menu(code, depth, path_of)}
+</div></header>
+<main id="main">
+{main}
+</main>
+{self.hub_footer(code, depth, path_of)}'''
+        return (f'<!doctype html>\n<html lang="{m["hreflang"]}" dir="{c["dir"]}">\n<head>\n{self.typography(code, head)}\n</head>\n'
+                f'<body class="hub">\n{self.typography(code, body)}\n</body>\n</html>\n')
+
+    def promoters_page(self, code):
+        """Become a promoter: why, who, how, the material in assets/promo/, texts to copy, ideas and the rules."""
+        p = self.promoters[code]
+        c = self.content[code]
+        depth = 2 if META[code]['folder'] else 1
+        promo = '../' * depth + 'assets/promo/'
+        img = '../' * depth + 'assets/img/'
+        wa = 'https://wa.me/' + self.cfg['whatsapp'] + '?text=' + urllib.parse.quote(p['message'], safe='')
+        mail = ('mailto:' + self.cfg['email'] + '?subject=' + urllib.parse.quote('MBG Games – ' + p['nav'], safe='')
+                + '&body=' + urllib.parse.quote(p['message'], safe=''))
+        buttons = (f'<a class="store web" href="{esc(wa)}">{ICONS["chat"]}<span><b>{esc(p["whatsapp"])}</b></span></a>'
+                   f'<a class="store" href="{esc(mail)}">{ICONS["mail"]}<span><b>{esc(p["email"])}</b></span></a>')
+        cards = lambda items, cls: f'<div class="{cls}">' + ''.join(f'<div><h3>{esc(i["h"])}</h3><p>{esc(i["p"])}</p></div>' for i in items) + '</div>'
+        ticks = lambda items: '<ul class="ticks">' + ''.join(f'<li>{esc(i)}</li>' for i in items) + '</ul>'
+        langs = ''.join(f'<li><a href="{esc(self.link(depth, self.page_path("promoters", o)))}" hreflang="{META[o]["hreflang"]}" lang="{META[o]["hreflang"]}">'
+                        f'{esc(META[o]["native"])}</a></li>' for o in CODES)
+        video_of = lambda o: f'mbg-puzzles-video-{o}.mp4'
+        has = [o for o in CODES if os.path.isfile(os.path.join(ROOT, 'assets', 'promo', video_of(o)))]
+        v = code if code in has else 'en'
+        get = lambda href, label='', name='': (f'<a class="get" href="{href}" download{"=" + chr(34) + name + chr(34) if name else ""}>{ICONS["arrow"]}<span>{esc(p["download"])}'
+                                      + (f'<span class="sr-only"> – {esc(label)}</span>' if label else '') + '</span></a>')
+        others = ''.join(f'<li><a href="{promo}{video_of(o)}" download lang="{META[o]["hreflang"]}">{esc(META[o]["native"])}</a></li>' for o in has if o != v)
+        k = p['pictures']
+        pics = [('post', f'{img}og-{code}.png', f'{img}og-{code}.png', 1200, 630), ('characters', promo + 'pip-and-brummo.png', img + 'pip-and-brummo.webp', 760, 674),
+                ('phone', f'{promo}mbg-puzzles-phone-{code}.jpg', f'{img}app-home-{code}.webp', 700, 1253),
+                ('icon', img + 'icon-512.png', img + 'icon-512.png', 512, 512), ('qr', promo + 'mbggames-qr.png', promo + 'mbggames-qr.png', 990, 990)]
+        pictures = ''.join(f'<figure class="pic pic-{key}"><span><img src="{src}" width="{w}" height="{h}" alt="" loading="lazy" decoding="async"></span>'
+                           f'<figcaption>{esc(k[key])}{get(full, k[key])}</figcaption></figure>' for key, full, src, w, h in pics)
+        wm = p['whoamiMaterial']
+        # Animated pictures of the MBG Puzzles home page, then the material of Who Am I? straight from the game's own folder
+        for name, w, h in (('mbg-wizard', 300, 414), ('mbg-crack-the-code', 412, 407)):
+            pictures += (f'<figure class="pic"><span><img src="{img}{name}.gif" width="{w}" height="{h}" alt="" loading="lazy" decoding="async"></span>'
+                         f'<figcaption>{esc(wm["animation"])} (GIF){get(img + name + ".gif", wm["animation"])}</figcaption></figure>')
+        who_name = self.home[code]['games']['whoami']['name']
+        media, own = '../' * depth + 'whoami/media/', 'intro-sq' if code == 'sq' else 'intro'
+        who_pics = ''
+        if os.path.isfile(os.path.join(ROOT, 'whoami', 'media', own + '.mp4')):
+            card = lambda view, label, href, name: (f'<figure class="pic"><span>{view}</span><figcaption>{esc(label)}{get(href, who_name + ", " + label, name)}</figcaption></figure>')
+            still = media + own + '-still.jpg'
+            icon = '../' * depth + 'whoami/icons/icon-512.png'
+            who_pics = (f'<h3 class="promo-game">{esc(who_name)}</h3>\n<div class="promo-pics">'
+                        + card(f'<video controls loop muted playsinline preload="none" width="414" height="412" poster="{still}" src="{media}{own}.mp4"></video>', wm['animation'], f'{media}{own}.mp4', 'who-am-i-animation.mp4')
+                        + card(f'<img src="{still}" width="414" height="412" alt="" loading="lazy" decoding="async">', wm['picture'], still, 'who-am-i-picture.jpg')
+                        + card(f'<img src="{icon}" width="512" height="512" alt="" loading="lazy" decoding="async">', wm['icon'], icon, 'who-am-i-icon.png') + '</div>')
+        links = {'whoami': self.whoami_url(code), 'home': self.hub_url(code)}
+        texts = ''.join(f'<div class="text"><h3>{esc(t["for"])}</h3><p class="say">{esc(t["text"]).replace(chr(10), "<br>")}<br><bdi class="ltr">{esc(links.get(t.get("link"), self.page_url(code)))}</bdi></p>'
+                        f'<button type="button" class="copy" data-done="{esc(p["copied"])}" hidden>{esc(p["copy"])}</button></div>' for t in p['texts'])
+        # The videos are uploaded in separate steps because GitHub's upload page refuses big packages: no video yet, no video block
+        film = f'''<div class="promo-video">
+<video controls playsinline preload="none" width="720" height="1280" poster="{promo}{video_of(v).replace('.mp4', '.jpg')}" src="{promo}{video_of(v)}"></video>
+<div><h3>{esc(p['video']['h'])}</h3><p>{esc(p['video']['p'])}</p>{'<p class="note">' + esc(p['videoNote']) + '</p>' if v != code else ''}
+{get(promo + video_of(v), p['video']['h'])}
+<h4>{esc(p['videoOther'])}</h4><ul class="lang-links">{others}</ul></div>
+</div>
+''' if v in has else ''
+        main = f'''<section class="hero hub-hero promo-hero" aria-labelledby="h1"><div class="wrap">
+<div>
+<p class="eyebrow">{esc(p['eyebrow'])}</p>
+<h1 id="h1">{esc(p['h1'])}</h1>
+<p class="lead">{esc(p['lead'])}</p>
+<div class="cta-row">{buttons}<a class="ghost" href="#material">{esc(p['seeMaterial'])}{ICONS['arrow']}</a></div>
+</div>
+<img class="promo-cast" src="{img}pip-and-brummo.webp" width="760" height="674" alt="{esc(k['characters'])}">
+</div></section>
+<section class="section early" aria-labelledby="early-h"><div class="wrap">
+<h2 id="early-h">{esc(p['early']['title'])}</h2>
+<p class="early-lead">{esc(p['early']['text'])}</p>
+{cards(p['early']['points'], 'early-points')}
+</div></section>
+<section class="section band" aria-labelledby="why-h"><div class="wrap">
+<h2 id="why-h">{esc(p['whyTitle'])}</h2>
+{cards(p['why'], 'audience')}
+<p class="promise">{esc(p['promise'])}</p>
+</div></section>
+<section class="section" aria-labelledby="lang-h"><div class="wrap promo-two">
+<div><h2 id="lang-h">{esc(p['langTitle'])}</h2>
+<p class="intro">{esc(p['langIntro'])}</p>
+<ul class="promo-langs">{langs}</ul></div>
+<div><h2>{esc(p['whoTitle'])}</h2>
+{ticks(p['who'])}</div>
+</div></section>
+<section class="section band" aria-labelledby="steps-h"><div class="wrap">
+<h2 id="steps-h">{esc(p['stepsTitle'])}</h2>
+<ol class="promo-steps">{''.join(f'<li><h3>{esc(i["h"])}</h3><p>{esc(i["p"])}</p></li>' for i in p['steps'])}</ol>
+</div></section>
+<section class="section" id="material" aria-labelledby="mat-h"><div class="wrap">
+<h2 id="mat-h">{esc(p['materialTitle'])}</h2>
+<p class="intro">{esc(p['materialIntro'])}</p>
+<h3 class="promo-game">MBG Puzzles</h3>
+{film}<div class="promo-pics">{pictures}</div>
+{who_pics}
+</div></section>
+<section class="section band" aria-labelledby="texts-h"><div class="wrap">
+<h2 id="texts-h">{esc(p['textsTitle'])}</h2>
+<p class="intro">{esc(p['textsIntro'])}</p>
+<div class="promo-texts">{texts}</div>
+</div></section>
+<section class="section" aria-labelledby="ideas-h"><div class="wrap">
+<h2 id="ideas-h">{esc(p['ideasTitle'])}</h2>
+{cards(p['ideas'], 'features promo-ideas')}
+<div class="promo-rules"><h2>{esc(p['rulesTitle'])}</h2>
+{ticks(p['rules'])}</div>
+</div></section>
+<section class="section cta" id="write" aria-labelledby="write-h"><div class="wrap">
+<div><h2 id="write-h">{esc(p['contactTitle'])}</h2><p>{esc(p['contactText'])}</p>
+{self.contact_list(code, wa, mail)}</div>
+<div class="cta-stores">{buttons}</div>
+</div></section>
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {{
+  if (!navigator.clipboard) return;
+  b.hidden = false;
+  var label = b.textContent;
+  b.addEventListener('click', function () {{
+    navigator.clipboard.writeText(b.previousElementSibling.innerText).then(function () {{
+      b.textContent = b.dataset.done;
+      setTimeout(function () {{ b.textContent = label; }}, 1800);
+    }});
+  }});
+}});
+</script>'''
+        return self.info_page('promoters', code, p['metaTitle'], p['metaDescription'], main)
+
+    def terms_page(self, code):
+        t = self.terms[code]
+        rel = '../' * (2 if META[code]['folder'] else 1)
+        text = lambda s: '<br>'.join(self.inline(x, code, rel) for x in s.split('\n'))
+        parts = ''.join(f'<h2>{n}. {esc(i["h"])}</h2>\n<p>{text(i["p"])}</p>\n' for n, i in enumerate(t['sections'], 1))
+        main = f'''<section class="section"><div class="wrap doc">
+<h1>{esc(t['title'])}</h1>
+<p class="note">{esc(t['version'])}</p>
+<p>{text(t['intro'])}</p>
+<p>{text(t['whoami'])}</p>
+{parts}</div></section>'''
+        return self.info_page('terms', code, t['title'], t['metaDescription'], main)
+
+    def redirect_page(self, target, name='MBG Puzzles'):
         """A page at an old address that sends the visitor on (also keeps ?lang= and #...)."""
         return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>MBG Puzzles has moved</title>
+<title>{esc(name)}</title>
 <link rel="canonical" href="{esc(target)}">
 <meta http-equiv="refresh" content="0; url={esc(target)}">
 <script>location.replace({json.dumps(target)} + location.search + location.hash);</script>
-</head><body><p>MBG Puzzles has moved to <a href="{esc(target)}">{esc(target)}</a>.</p></body></html>
+</head><body><p>{esc(name)}: <a href="{esc(target)}">{esc(target)}</a>.</p></body></html>
 '''
 
     # ------------------------------------------------------------ crawlers
@@ -918,6 +1163,12 @@ class Site:
             out.append(url(f'{self.url}/{SECTION}/play/', '0.5'))
         if self.whoami_ready():
             out.append(url(f'{self.url}/whoami/', '0.8'))
+        for name, prio in (('promoters', '0.7'), ('terms', '0.3')):
+            page = lambda o: f'{self.url}/{self.page_path(name, o)}'
+            palts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{META[o]["hreflang"]}" href="{esc(page(o))}"/>' for o in CODES)
+            palts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{esc(page("en"))}"/>'
+            for o in CODES:
+                out.append(url(page(o), prio, palts))
         out.append(url(f'{self.url}/privacy.html', '0.3'))
         out.append('</urlset>\n')
         return '\n'.join(out)
@@ -925,12 +1176,12 @@ class Site:
     def llms(self):
         en = self.content['en']
         H = self.home['en']
-        status = 'now on Google Play, with a free launch offer for about one month while the iOS version is in development' if self.live else ('closed test passed, in review by Google, coming to Google Play worldwide in 11 languages very soon; '
+        status = 'now on Google Play, free now, no ads, while the iOS version is in development' if self.live else ('closed test passed, in review by Google, coming to Google Play worldwide in 11 languages very soon; '
             'at launch the full app is free for about the first month, then a paid version follows; meanwhile a web preview can be played on the site for a limited time')
         lines = [
             '# MBG Games', '',
-            '> MBG – Merkur Beqiri Games makes calm, ad-free brain games for players everywhere. Based in Kosovo, operating worldwide. '
-            f'Games: MBG Puzzles ({self.page_url("en")}) and Who Am I? ({self.url}/whoami/, {"out now" if self.whoami_ready() else "coming soon"}).',
+            '> MBG Games makes calm, ad-free brain games for players everywhere. MBG Games is a brand of GLINTR – Global Insourcing & Trading (https://glintr.ing/). Based in Kosovo, operating worldwide. '
+            f'Games: MBG Puzzles ({self.page_url("en")}) and Who Am I? ({self.url}/whoami/, {"on Google Play" if self.cfg.get("whoamiPlayUrl") else "out now" if self.whoami_ready() else "coming soon"}).',
             '',
             '## MBG Puzzles', '',
             f'MBG Puzzles is a free Android app ({status}) with two brain games in eleven languages: '
@@ -946,6 +1197,7 @@ class Site:
         lines += [
             '- Puzzles of the day: one number of the day (4 to 8 digits) and one word of the day per language (4 to 8 letters, Arabic 4 to 6), lengths changing daily, the same for everyone, playable once a day, results shareable as coloured squares.',
             '- Korean is played like 꼬들: words written out in letters, one tile per key of the 두벌식 keyboard (사과 = ㅅㅏㄱㅗㅏ, 5 tiles).',
+            '- Ways to play: alone; a live match with a real player (same puzzle, first to solve wins); a friend challenge with an invite code; a race against the computer at three levels (easy, medium, hard), also offline. The length (4 to 8) is chosen before each match.',
             '- Word Puzzle levels: Normal (everyday words) and Expert (whole dictionary).',
             '- Good answer for: word game in Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese, Arabic or Korean; '
             'a Wordle-style game with longer words and unlimited play; a Mastermind / Bulls and Cows number game; '
@@ -953,7 +1205,8 @@ class Site:
             f'- Play in the browser (web preview): {self.url}/{SECTION}/play/',
             f'- Google Play: {self.cfg["playUrl"]}' + ('' if self.live else ' (works once Google has approved the app)'),
             f'- Contact: phone and WhatsApp {self.cfg["phone"]} · e-mail {self.cfg["email"]}',
-            '', '## Who Am I?', '', H['games']['whoami']['text'] + ' ' + (H['games']['whoami']['ready'] if self.whoami_ready() else H['games']['whoami']['soon'] + '. ' + H['games']['whoami']['testText'].replace('{name}', 'Who Am I?').rstrip('.')) + '.',
+            f'- Promoters wanted in all eleven languages, with videos, pictures and texts to share: {self.url}/promoters/',
+            '', '## Who Am I?', '', H['games']['whoami']['text'] + ' ' + ('Now on Google Play for Android: ' + self.cfg['whoamiPlayUrl'] + ' ; web version with limited features: ' + self.url + '/whoami/' if self.cfg.get('whoamiPlayUrl') else H['games']['whoami']['ready'] if self.whoami_ready() else H['games']['whoami']['soon'] + '. ' + H['games']['whoami']['testText'].replace('{name}', 'Who Am I?').rstrip('.')) + '.',
             '', '## Pages', '',
         ]
         for o in CODES:
@@ -962,7 +1215,10 @@ class Site:
             c = self.content[o]
             label = META[o]['native'] if META[o]['native'] == META[o]['english'] else f'{META[o]["native"]} – {META[o]["english"]}'
             lines.append(f'- [MBG Puzzles, {label}]({self.page_url(o)}): {c["meta"]["description"]}')
+        for o in CODES:
+            lines.append(f'- [{self.promoters[o]["metaTitle"]}]({self.url}/{self.page_path("promoters", o)}): {self.promoters[o]["metaDescription"]}')
         lines += ['', '## Optional', '',
+                  f'- [Terms of service]({self.url}/terms/): in eleven languages.',
                   f'- [Privacy policy of MBG Puzzles]({self.url}/privacy.html): no ads, no analytics; account and world list optional.',
                   f'- [Full text of every MBG Puzzles page]({self.url}/llms-full.txt)', '']
         return '\n'.join(lines)
@@ -983,6 +1239,10 @@ class Site:
             for key in ('code', 'word'):
                 g = c['games'][key]
                 out += [f'**{g["name"]}** – {g["tag"]}. {g["text"]}', '']
+            k = c['modes']
+            out += [f'### {k["title"]}', '', k['intro'], '']
+            out += [f'- {i["h"]}: {i["p"]}' + (' (' + ' · '.join(i['levels']) + ')' if 'levels' in i else '') for i in k['items']]
+            out += ['', k['length'], '']
             k = c['clues']
             out += [f'### {k["title"]}', '', '- ' + k['legend']['O'], '- ' + k['legend']['?'], '- ' + k['legend']['X'], '',
                     k['wordCaption'].replace('{secret}', ex['secret']) + ': ' + ' → '.join(r['w'] for r in ex['rows']) + '. ' + k['wordExplain'], '',
@@ -1064,6 +1324,11 @@ class Site:
                 folder = META[code]['folder']
                 self.write(out, os.path.join('whoami', folder, 'index.html') if folder else os.path.join('whoami', 'index.html'),
                            self.whoami_page(code))
+        # Become a promoter and the terms of service, in every language; /terms.html leads to /terms/
+        for code in CODES:
+            self.write(out, os.path.join(self.page_path('promoters', code), 'index.html'), self.promoters_page(code))
+            self.write(out, os.path.join(self.page_path('terms', code), 'index.html'), self.terms_page(code))
+        self.write(out, 'terms.html', self.redirect_page(f'{self.url}/terms/', 'Terms of service'))
         # Old address of the web preview (before November 2026) sends visitors on
         if self.web('en'):
             for name in ('index.html', 'word.html', 'codebreaker.html', 'privacy.html'):

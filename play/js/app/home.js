@@ -1,6 +1,7 @@
 /*!
- * MBG Puzzles - home screen: the list of both games, the language flags, the plan
- * (or, in the free edition, the "free · no ads · no limits" card) and closing the app.
+ * MBG Puzzles - home screen: "How do you want to play?" (alone, against a person, against the
+ * computer - version 1.13) with both games, the world lists, the puzzles of the day, the language
+ * flags, the plan (or, in the free edition, the "free · no ads · no limits" line) and closing the app.
  *
  * Closing: a game never closes the app - Quit, Back and N after a game all lead here.
  * Only this screen closes the app: the power button or Back asks "Close MBG Puzzles?",
@@ -29,7 +30,7 @@
 
   function renderPlan() {
     var card = $('planCard');
-    if (Shell.preview && MBG.Preview) { MBG.Preview.planCard(card); return; }
+    if (Shell.preview && MBG.Preview) { MBG.Preview.planCard(card); return; }   // web preview
     if (Shell.free) {
       card.classList.add('is-free');
       $('planK').textContent = t('home.tagline');
@@ -71,19 +72,6 @@
 
     renderPlan();
 
-    GAMES.forEach(function (g) {
-      var C = cap(g);
-      $('name' + C).textContent = Shell.gameName(g);
-      $('text' + C).textContent = t('game.' + g + '.text');
-      var chip = chipFor(g);
-      var el = $('chip' + C);
-      el.className = 'chip ' + chip.cls;
-      el.textContent = chip.text;
-      var link = $('card' + C);
-      link.querySelector('.play-lbl').textContent = t('home.play');
-      link.setAttribute('aria-label', Shell.gameName(g) + '. ' + t('game.' + g + '.text') + ' ' + chip.text);
-    });
-
     var expert = (Shell.getPrefs() || {}).wordPool === 'all';
     $('lvlWord').hidden = !expert;
     $('lvlWord').textContent = t('home.expert');
@@ -94,6 +82,7 @@
     var tiles = $('tilesWord');
     if (tiles.getAttribute('data-word') !== word) {
       tiles.setAttribute('data-word', word);
+      tiles.classList.toggle('many', Array.from(word).length > 5);   // PALABRA, PALAVRA: smaller letters
       tiles.textContent = '';
       Array.from(word).forEach(function (ch, i) {
         var sp = document.createElement('span');
@@ -105,6 +94,7 @@
 
     renderDaily(lang);
     renderWelcome();
+    renderMode(lang);
 
     var world = MBG.World && MBG.World.enabled();
     $('cardWorld').hidden = !world;
@@ -409,6 +399,103 @@
     card.appendChild(fine);
   }
 
+  /* ------------------------------- 1.13: how to play - alone, a person, the computer --- */
+  // The first card: three buttons choose how to play (kept for the next start), then Numbers or
+  // Words. Alone = the games as before (scores for the world top 20); a person = a live match
+  // (match.html, needs the MBG server); the computer = a race on the phone (match.html?bot=…,
+  // js/app/bot.js), with its level. Without the server the "person" button is not shown.
+  var MODES = ['alone', 'person', 'computer'];
+  var LEVELS = ['easy', 'medium', 'hard'];
+  function serverOn() { return !!(MBG.World && MBG.World.enabled()); }
+  function savePref(k, v) {
+    var prefs = Shell.getPrefs();
+    prefs[k] = v;
+    try { Shell.store.setItem(Shell.KEYS.prefs, JSON.stringify(prefs)); } catch (e) { /* ignore */ }
+  }
+  function mode() {
+    var m = (Shell.getPrefs() || {}).homeMode;
+    if (MODES.indexOf(m) === -1) m = 'alone';
+    if (m === 'person' && !serverOn()) m = 'alone';
+    return m;
+  }
+  function level() {
+    var l = (Shell.getPrefs() || {}).botLevel;
+    return LEVELS.indexOf(l) === -1 ? 'medium' : l;
+  }
+  function renderMode(lang) {
+    var m = mode(), on = serverOn();
+    $('howTitle').textContent = t('h.how');
+    $('modeAloneT').textContent = t('h.alone');
+    $('modePersonT').textContent = t('h.person');
+    $('modeComputerT').textContent = t('h.computer');
+    $('modePerson').hidden = !on;
+    $('modeSeg').classList.toggle('two', !on);
+    MODES.forEach(function (k) {
+      var b = $('mode' + cap(k));
+      b.setAttribute('aria-checked', k === m ? 'true' : 'false');
+      b.classList.toggle('on', k === m);
+      b.tabIndex = k === m ? 0 : -1;
+    });
+    $('modeSub').textContent = t('h.' + m + 'Sub');
+    $('levelSeg').hidden = m !== 'computer';
+    $('levelK').textContent = t('h.level');
+    var l = level();
+    LEVELS.forEach(function (k) {
+      var b = $('lvl' + cap(k));
+      b.textContent = t('b.' + k);
+      b.setAttribute('aria-checked', k === l ? 'true' : 'false');
+      b.classList.toggle('on', k === l);
+    });
+    $('friendRow').hidden = !(on && m === 'person');
+    $('friendTitle').textContent = t('h.friend');
+    $('playCard').setAttribute('data-mode', m);
+    GAMES.forEach(function (g) {
+      var C = cap(g);
+      var title = g === 'word' ? t('vs.word') : t('vs.code');
+      var n = MBG.LengthPick ? MBG.LengthPick.saved(Shell, g, lang) : (g === 'word' ? 5 : 4);   // 1.13.1: chosen before each match
+      var sub = m === 'alone' ? Shell.gameName(g)
+        : g === 'word' ? t('vs.wordSub', { n: n, lang: Shell.langName(lang) }) : t('vs.codeSub', { n: n });
+      if (m === 'computer') sub += ' · ' + t('b.' + l);
+      $('name' + C).textContent = title;
+      $('text' + C).textContent = sub;
+      var chip = chipFor(g), el = $('chip' + C);
+      el.className = 'chip ' + chip.cls;
+      el.textContent = chip.text;
+      el.hidden = (Shell.free && !Shell.preview) || m !== 'alone';             // the free edition says it once, at the bottom
+      var prefs = Shell.getPrefs() || {};
+      var expert = g === 'word' ? prefs.wordPool === 'all' : !!prefs.cbExpert;
+      $('lvl' + C).hidden = m !== 'alone' || !expert;
+      var link = $('card' + C);
+      link.setAttribute('href', m === 'alone' ? (g === 'word' ? 'word.html' : 'codebreaker.html')
+        : 'match.html?game=' + g + (m === 'computer' ? '&bot=' + l : ''));
+      link.setAttribute('aria-label', title + '. ' + sub + (el.hidden ? '' : '. ' + chip.text));
+    });
+  }
+  function goPage(page) {
+    try { root.sessionStorage.setItem('MBG.App.nav', '1'); } catch (e) { /* ignore */ }
+    root.location.href = page;
+  }
+  MODES.forEach(function (k) {
+    $('mode' + cap(k)).addEventListener('click', function () { savePref('homeMode', k); renderMode(Shell.getLang()); });
+  });
+  // arrow keys move between the three (a radio group)
+  $('modeSeg').addEventListener('keydown', function (e) {
+    if (['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].indexOf(e.key) === -1) return;
+    var list = MODES.filter(function (k) { return !$('mode' + cap(k)).hidden; });
+    var i = list.indexOf(mode());
+    var rtl = document.documentElement.dir === 'rtl';
+    var step = (e.key === 'ArrowRight' || e.key === 'ArrowDown') !== rtl ? 1 : -1;
+    var next = list[(i + step + list.length) % list.length];
+    e.preventDefault();
+    savePref('homeMode', next);
+    renderMode(Shell.getLang());
+    $('mode' + cap(next)).focus();
+  });
+  LEVELS.forEach(function (k) {
+    $('lvl' + cap(k)).addEventListener('click', function () { savePref('botLevel', k); renderMode(Shell.getLang()); });
+  });
+  $('friendRow').addEventListener('click', function (e) { e.preventDefault(); goPage('match.html?mode=friend'); });
+
   /** Folded by default; once the player opens (or folds) it, the next start shows it the same way. */
   function dailyOpen() { return Shell.getPrefs().dailyOpen === true; }
   function setDailyOpen(open, quiet) {
@@ -445,7 +532,16 @@
   GAMES.forEach(function (g) {
     $('card' + cap(g)).addEventListener('click', function (e) {
       e.preventDefault();
-      Shell.openGame(g);
+      var m = mode();
+      if (m === 'alone') { Shell.openGame(g); return; }
+      // against a person or the computer: first how many digits or letters (js/app/lengthpick.js)
+      var href = $('card' + cap(g)).getAttribute('href');
+      if (!MBG.LengthPick) { goPage(href); return; }
+      MBG.LengthPick.open({ shell: Shell, game: g, lang: Shell.getLang(), note: m === 'person' ? t('len.same') : '' }).then(function (n) {
+        if (!n) return;
+        renderMode(Shell.getLang());
+        goPage(href + '&length=' + n);
+      });
     });
   });
 

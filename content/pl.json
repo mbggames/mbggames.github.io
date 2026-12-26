@@ -5,7 +5,7 @@
   "ogLocale": "pl_PL",
   "meta": {
     "title": "MBG Puzzles – Złam szyfr i Odgadnij słowo: darmowe łamigłówki w 11 językach",
-    "description": "Dwie darmowe gry logiczne na Androida: Złam szyfr (znajdź tajną liczbę) i Odgadnij słowo (znajdź tajne słowo z 4–8 liter). Po polsku i w 10 innych językach, bez reklam, offline.",
+    "description": "Dwie darmowe gry logiczne na Androida: Złam szyfr (znajdź tajną liczbę) i Odgadnij słowo (znajdź tajne słowo z 4–8 liter). Po polsku i w 10 innych językach, bez reklam, offline. Graj sam, z człowiekiem lub z komputerem.",
     "keywords": "gra słowna po polsku, odgadnij słowo, łamigłówki, gry logiczne, gry na myślenie, gra liczbowa, słowo dnia, Wordle po polsku, Mastermind z liczbami, złam szyfr, darmowe gry bez reklam, gry dla dzieci, Android, offline"
   },
   "ui": {
@@ -13,7 +13,7 @@
     "nav": {
       "games": "Gry",
       "clues": "Jak grać",
-      "daily": "Zagadki dnia",
+      "daily": "Wyzwania dnia",
       "languages": "Języki",
       "faq": "Pytania"
     },
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Za darmo · bez reklam · bez limitów",
     "h1": "Gra słowna i gra liczbowa, w jedenastu językach",
-    "lead": "MBG Puzzles to darmowa aplikacja na Androida z dwiema grami logicznymi. W Złam szyfr szukasz tajnej liczby, w Odgadnij słowo – tajnego słowa. Każda próba dostaje kolorowe wskazówki. Graj po polsku, angielsku, albańsku, bośniacku, niemiecku, hiszpańsku, francusku, turecku, portugalsku, arabsku lub koreańsku.",
+    "lead": "MBG Puzzles to darmowa aplikacja na Androida z dwiema grami logicznymi. W Złam szyfr szukasz tajnej liczby, w Odgadnij słowo – tajnego słowa. Każda próba dostaje kolorowe wskazówki. Graj po polsku, angielsku, albańsku, bośniacku, niemiecku, hiszpańsku, francusku, turecku, portugalsku, arabsku lub koreańsku. Graj sam, z człowiekiem lub z komputerem.",
     "soon": "Wkrótce w Google Play · w 11 językach",
     "soonNote": "Test zamknięty zaliczony – teraz w sprawdzaniu przez Google. Na telefony i tablety z Androidem.",
     "live": "Pobierz z Google Play",
@@ -41,7 +41,7 @@
       ],
       [
         "Cena",
-        "Na start darmowa przez mniej więcej pierwszy miesiąc (bez reklam); potem wersja płatna"
+        "Teraz za darmo, bez reklam"
       ],
       [
         "Urządzenie",
@@ -50,6 +50,10 @@
       [
         "Języki",
         "Polski, angielski, albański, bośniacki, niemiecki, hiszpański, francuski, turecki, portugalski (Brazylia), arabski, koreański"
+      ],
+      [
+        "Sposoby gry",
+        "Sam, z człowiekiem lub z komputerem"
       ],
       [
         "Słowa",
@@ -61,7 +65,7 @@
       ],
       [
         "Internet",
-        "Niepotrzebny. Obie gry działają offline"
+        "Tylko do gry z człowiekiem i do światowego top 20. Cała reszta działa offline"
       ],
       [
         "Konto",
@@ -69,7 +73,7 @@
       ],
       [
         "Twórca",
-        "MBG – Merkur Beqiri Games, z siedzibą w Kosowie, działa na całym świecie"
+        "MBG Games, marka firmy GLINTR (Global Insourcing & Trading), z siedzibą w Kosowie, działa na całym świecie"
       ]
     ]
   },
@@ -99,6 +103,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "Jak chcesz grać?",
+    "intro": "Najpierw wybierz, z kim grasz, a potem liczby lub słowa. Wszystko na jednym ekranie.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Sam",
+        "p": "We własnym tempie. Najlepsze wyniki trafiają na światową listę top 20."
+      },
+      {
+        "icon": "🌍",
+        "h": "Z człowiekiem",
+        "p": "Pojedynek na żywo z prawdziwym graczem: wygrywa ten, kto pierwszy rozwiąże."
+      },
+      {
+        "icon": "🤖",
+        "h": "Z komputerem",
+        "p": "Wyścig z komputerem przy tej samej zagadce – także bez internetu.",
+        "levels": [
+          "Łatwy",
+          "Średni",
+          "Trudny"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Wyzwij znajomego",
+        "p": "Odbierz kod, wyślij go znajomemu i zobaczcie, kto potrzebuje mniej prób."
+      }
+    ],
+    "length": "Przed pojedynkiem lub wyścigiem wybierasz długość: od 4 do 8 cyfr lub liter.",
+    "alt": "Ekran główny MBG Puzzles: sam, z człowiekiem lub z komputerem, a potem liczby lub słowa."
+  },
   "clues": {
     "title": "Jak działają wskazówki",
     "intro": "Po każdej próbie każda litera lub cyfra dostaje kolor.",
@@ -119,7 +156,7 @@
     "repeat": "Powtórzone litery i cyfry liczą się pojedynczo. Jeśli odpowiedź ma jedno A, a wpiszesz dwa, tylko jedno z nich zrobi się zielone lub żółte."
   },
   "daily": {
-    "title": "Zagadki dnia",
+    "title": "Wyzwania dnia",
     "lead": "Codziennie jest jedna liczba dnia i jedno słowo dnia w każdym języku. Wszyscy dostają tę samą zagadkę, więc możesz porównać wyniki z przyjaciółmi i rodziną.",
     "points": [
       "Liczba dnia ma od 4 do 8 cyfr, a słowo dnia od 4 do 8 liter (po arabsku od 4 do 6). Długości zmieniają się codziennie, takie same dla wszystkich.",
@@ -146,6 +183,10 @@
       {
         "h": "Bez reklam, bez limitów",
         "p": "Darmowa wersja nie ma reklam ani zakupów. Graj, ile chcesz."
+      },
+      {
+        "h": "Co to znaczy?",
+        "p": "Gdy słowo zostanie znalezione, jedno dotknięcie otwiera jego wyjaśnienie w Wikisłowniku."
       },
       {
         "h": "Działa offline",
@@ -197,7 +238,7 @@
         "p": "Ta sama zagadka dnia dla wszystkich zmienia się w przyjazne codzienne zawody w domu lub w szkole."
       }
     ],
-    "calm": "Spokojna z założenia: bez reklam i bez czatu. Cichy, skupiony czas przed ekranem."
+    "calm": "Spokojna z założenia: bez reklam i bez śledzenia. Cichy, skupiony czas przed ekranem."
   },
   "languages": {
     "title": "Jedenaście języków",
@@ -221,12 +262,16 @@
       },
       {
         "q": "Czy naprawdę jest za darmo?",
-        "a": "Tak! MBG Puzzles jest już w Google Play. Pełna aplikacja na Androida jest darmowa w ramach około miesięcznej oferty premierowej, bez reklam i limitów. Wersja przeglądarkowa też jest darmowa."
+        "a": "Tak! MBG Puzzles jest już w Google Play. Pełna aplikacja na Androida jest teraz darmowa, bez reklam i limitów. Wersja przeglądarkowa też jest darmowa."
       },
       {
         "q": "Gdzie mogę ją pobrać?",
         "a_soon": "MBG Puzzles zaliczyło test zamknięty i jest sprawdzane przez Google; już wkrótce będzie w Google Play, na telefony i tablety z Androidem. Do tego czasu możesz grać w przeglądarce na tej stronie. Wersji na iPhone’a jeszcze nie ma.",
         "a_live": "Pobierz ją teraz z [Google Play](play) na telefony i tablety z Androidem. Przygotowujemy wersję na iOS."
+      },
+      {
+        "q": "Czy mogę grać przeciwko innej osobie lub komputerowi?",
+        "a": "Tak. W pojedynku na żywo ty i gracz, który wybrał tę samą grę i długość, dostajecie tę samą zagadkę, a wygrywa ten, kto pierwszy ją rozwiąże. Możesz też wysłać znajomemu kod zaproszenia albo ścigać się z komputerem na trzech poziomach, także offline. Wszystko to działa również w wersji przeglądarkowej."
       },
       {
         "q": "Czy Odgadnij słowo jest jak Wordle?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "Czy nadaje się dla dzieci?",
-        "a": "Tak, od około 9 lat. Nie ma reklam, czatu ani linków do mediów społecznościowych, a nic o graczu nie opuszcza telefonu."
+        "a": "Tak, od około 9 lat. Nie ma reklam ani linków do mediów społecznościowych. W pojedynku drugi gracz widzi tylko flagę, liczbę prób i kolory wskazówek, a nazwę tylko wtedy, gdy jest już w światowym top 20."
       },
       {
         "q": "Czy potrzebny jest internet?",
-        "a": "Nie. Obie gry i zagadki dnia działają offline."
+        "a": "Nie do gry w pojedynkę ani do wyścigu z komputerem: obie gry i wyzwania dnia działają offline. Internetu wymagają tylko pojedynki z człowiekiem i światowe top 20."
       },
       {
         "q": "Jak działają podpowiedzi?",
@@ -255,11 +300,11 @@
       {
         "q": "Jakie dane zbiera aplikacja?",
         "a": "Żadnych. Nie ma konta, reklam ani analityki. Imiona, wyniki i ustawienia zostają w twoim telefonie. Przeczytaj [politykę prywatności](privacy).",
-        "a_world": "Żadnych, chyba że sam tak zdecydujesz. Światowe top 20 (od 16 lat) pokazuje twoją nazwę gracza, kraj i najlepsze wyniki. Konto MBG jest nieobowiązkowe i zachowuje twoje wyniki na każdym telefonie. Nie ma reklam ani analityki. Przeczytaj [politykę prywatności](privacy)."
+        "a_world": "Żadnych, chyba że sam tak zdecydujesz. Światowe top 20 (od 16 lat) pokazuje twoją nazwę gracza, kraj i najlepsze wyniki. Konto MBG jest nieobowiązkowe i zachowuje twoje wyniki na każdym telefonie. Nie ma reklam ani analityki. Gdy grasz z człowiekiem, twoje próby trafiają na nasz serwer, który je ocenia. Przeczytaj [politykę prywatności](privacy)."
       },
       {
         "q": "Kto tworzy MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, gry niezależnego twórcy Merkura Beqiriego. MBG ma siedzibę w Kosowie i działa na całym świecie: gry powstają dla graczy z każdego miejsca, w jedenastu językach. Pytania i pomysły są mile widziane [telefonicznie](tel), przez [WhatsApp](whatsapp) lub [e-mail](mailto)."
+        "a": "MBG Games, marka firmy GLINTR – Global Insourcing & Trading. Firmę GLINTR założył w 2009 roku Merkur Beqiri. MBG Games ma siedzibę w Kosowie i działa na całym świecie: gry powstają dla graczy z każdego miejsca, w jedenastu językach. Pytania i pomysły są mile widziane [telefonicznie](tel), przez [WhatsApp](whatsapp) lub [e-mail](mailto)."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Pytania lub pomysły?",
-    "text": "Napisz do mnie – czytam każdą wiadomość.",
+    "text": "Napisz do nas, czytamy każdą wiadomość.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Telefon",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles jest już w Google Play!",
     "p1": "Po udanych testach alfa Google zatwierdziło wydanie MBG Puzzles. Aplikacja jest już dostępna w Google Play w 11 językach: {langs}.",
-    "p2": "Pobierz teraz pełną aplikację na Androida i graj za darmo w ramach naszej około miesięcznej oferty premierowej — bez reklam i limitów.",
+    "p2": "Pobierz teraz pełną aplikację na Androida i graj za darmo — bez reklam i limitów.",
     "p3": "W tym czasie przygotowujemy wersję na iOS. Dołącz do zabawy już dziś i sprawdź swój spryt!"
   }
 }

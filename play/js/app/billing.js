@@ -20,8 +20,9 @@
  * The free edition (MBG.EDITION = 'free') sells nothing: Google Play Billing is never
  * called, and the build leaves the purchases plugin (and its BILLING permission) out.
  *
- * Kosovo: the paid edition asks Google Play for the country of the player's Google account
- * (getStorefront) when a screen opens and every 6 hours. In Kosovo (XK) it works like the free
+ * Free countries (Kosovo, Montenegro, Afghanistan, Cuba … see MBG.Access.FREE_REGIONS):
+ * the paid edition asks Google Play for the country of the player's Google account
+ * (getStorefront) when a screen opens and every 6 hours. In those countries it works like the free
  * edition from the next screen on (MBG.Shell.free, see app.js) - the open game already counts as
  * unlimited when the answer arrives; a player who moves away gets the paid edition again.
  */

@@ -119,11 +119,15 @@
   function enabled() { return !!BASE && (googleOn() || EMAIL); }
 
   /* ------------------------------------------------------------- the state --- */
-  // { session, username, email, world, ver, last, syncedAt, young, birthYear }
+  // { session, username, email, world, ver, last, syncedAt, birthYear }
+  // 1.11.1: a birth year under 16 is never kept, so a player who picked a wrong year can pick
+  // again; the old lifelong "young" mark of earlier versions is dropped here.
   function load() {
     var s = null;
     try { s = JSON.parse(Shell.store.getItem(KEY) || 'null'); } catch (e) { s = null; }
-    return s && typeof s === 'object' ? s : {};
+    s = s && typeof s === 'object' ? s : {};
+    delete s.young;
+    return s;
   }
   var state = load();
   function save() { try { Shell.store.setItem(KEY, JSON.stringify(state)); } catch (e) { /* ignore */ } }
@@ -627,10 +631,6 @@
   function paintIntro(d, note) {
     var body = head(d, t('account.title'));
     body.appendChild(el('p', 'ac-lede', t('account.lede')));
-    if (state.young) {
-      body.appendChild(el('p', 'pw-msg', t('account.young')));
-      return;
-    }
     var say = message(body);
     var label = el('label', 'fieldlabel', t('world.birthYear'));
     label.htmlFor = 'acYear';
@@ -673,12 +673,14 @@
       if (!select.value) { box.appendChild(el('p', 'ac-fine', t('account.yearFirst'))); return; }
       var by = Number(select.value);
       if (year - by - 1 < MIN_AGE) {                 // the birthday may still come this year
-        state.young = true;
+        // Not old enough: say so, keep nothing, and let the player choose the year again
+        // (a wrong year by mistake must not lock the phone out for ever - 1.11.1).
         delete state.birthYear;
         save();
-        paintIntro(d);
+        say(t('account.young'));
         return;
       }
+      say('');
       state.birthYear = by;
       save();
       if (EMAIL) {
@@ -1297,7 +1299,7 @@
     avatarNode: function (code, cls) { return pictureNode(code, '', cls); },
     changePicture: changePicture,
     isMine: function (name) { return signedIn() && !!name && keyOf(name) === keyOf(state.username); },
-    young: function () { return !!state.young; },
+    young: function () { return false; },   // 1.11.1: nobody is locked out any more (see load)
     open: open,
     joinWorld: joinWorld,
     setWorld: setWorld,

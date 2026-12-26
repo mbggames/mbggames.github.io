@@ -12,7 +12,7 @@
   'use strict';
   var MBG = root.MBG = root.MBG || {};
 
-  var VERSION = '1.11.0';
+  var VERSION = '1.13.1';
   // Contact shown on the home screen (and in the privacy policy). WhatsApp: number in
   // international form without + or spaces.
   var CONTACT = { email: 'merkur@gmail.com', whatsapp: '38349311911', phone: '+383 49 311 911' };
@@ -42,7 +42,7 @@
   function writeJson(key, v) { try { store.setItem(key, JSON.stringify(v)); } catch (e) { /* ignore */ } }
 
   // The free edition has no limits and no purchases; the paid edition works the same way for a
-  // Google Play account in Kosovo (Google Play does not sell there - see MBG.Access.regionFree;
+  // Google Play account in a free country - Kosovo, Montenegro, Afghanistan, Cuba … (see MBG.Access.regionFree;
   // the country is checked by js/app/billing.js and takes effect from the next screen on).
   var region = readJson(KEYS.region);
   var KOSOVO = MBG.EDITION === 'paid' && MBG.Access.regionFree('paid', region);

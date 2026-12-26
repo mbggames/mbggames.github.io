@@ -1,0 +1,630 @@
+{
+  "_help": "Texts of mbggames.com/terms/ in every language. When you change the terms, change the date in \"version\" too. [text](privacy), (promoters), (whoami), (mailto) become links.",
+  "en": {
+    "title": "Terms of service",
+    "metaDescription": "The terms for using mbggames.com, MBG Puzzles and the web versions of the MBG Games.",
+    "version": "Version of 26 December 2026",
+    "intro": "These terms apply to the website mbggames.com, to MBG Puzzles (the Android app and its web preview) and to the web version of Who Am I? MBG Games is a brand of GLINTR – Global Insourcing & Trading LLC, Prishtina, Republic of Kosovo (“we”). By using the website or the games you accept these terms.",
+    "whoami": "Who Am I? also has [terms of its own](whoami) for its groups, messages, disputes and credits. Where the two differ, those apply to that game.",
+    "sections": [
+      {
+        "h": "Who can play",
+        "p": "The games are made for ages 9 and up. Children should ask a parent or guardian before they install a game. You can play without an account; an MBG account is for players aged 16 and over."
+      },
+      {
+        "h": "Your MBG account",
+        "p": "One account per person. Keep your password to yourself: you are responsible for what is done with your account. Your username must not be offensive, misleading or someone else's."
+      },
+      {
+        "h": "Fair play",
+        "p": "Not allowed: programs that play for you, several accounts to change a ranking, results agreed in advance, and using errors of the game on purpose. We may correct or remove scores and suspend accounts that break these rules."
+      },
+      {
+        "h": "Price and purchases",
+        "p": "MBG Puzzles is free now and has no ads. Later we may add features that cost money, as a single purchase or a subscription. You will see the price before you buy, and nothing is charged without your consent. Purchases in the apps are made through Google Play and follow its terms. Refunds follow Google Play's policy and the consumer law of your country."
+      },
+      {
+        "h": "Web versions",
+        "p": "The versions in the browser have limited features. We may change, limit or end them at any time."
+      },
+      {
+        "h": "Our content",
+        "p": "The games, texts, pictures, logos and characters belong to us or are used under licence. You may play, share your results and link to our pages. The material on the [promoters page](promoters) may be used unchanged to promote our games. You may not copy or sell the games or present them as your own."
+      },
+      {
+        "h": "Promoters",
+        "p": "Writing to us as a promoter does not create a contract or a right to payment. Payment is due only if we have agreed it in writing. Promoters follow the rules on the promoters page and the advertising law of their country."
+      },
+      {
+        "h": "Availability and liability",
+        "p": "We make the games with care, but they are provided as they are, without a promise that they are free of errors or always available. As far as the law allows, we are not liable for indirect losses or for lost scores and statistics. Nothing in these terms limits the rights you have by law as a consumer."
+      },
+      {
+        "h": "Privacy",
+        "p": "How we handle your data is explained in the [privacy policy](privacy)."
+      },
+      {
+        "h": "Ending",
+        "p": "You can stop using the games and delete your account at any time. We may suspend or close an account that breaks these terms seriously or repeatedly. We tell you why, and you can reply to us."
+      },
+      {
+        "h": "Law, language and changes",
+        "p": "The law of the Republic of Kosovo applies. If you live in another country, you keep the protection of its consumer law. If the language versions differ, the English one applies as far as the law allows. We may update these terms; the date at the top shows the version, and we announce important changes on this website."
+      },
+      {
+        "h": "Contact",
+        "p": "Questions and complaints: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "sq": {
+    "title": "Kushtet e shërbimit",
+    "metaDescription": "Kushtet për përdorimin e mbggames.com, të MBG Puzzles dhe të versioneve në ueb të lojërave MBG Games.",
+    "version": "Versioni i 26 dhjetorit 2026",
+    "intro": "Këto kushte vlejnë për faqen mbggames.com, për MBG Puzzles (aplikacionin Android dhe versionin e provës në ueb) dhe për versionin në ueb të lojës Kush jam unë? MBG Games është markë e GLINTR – Global Insourcing & Trading SH.P.K., Prishtinë, Republika e Kosovës (“ne”). Duke përdorur faqen ose lojërat, i pranon këto kushte.",
+    "whoami": "Kush jam unë? ka edhe [kushtet e veta](whoami) për grupet, mesazhet, kontestimet dhe kreditet. Kur të dyja ndryshojnë, për atë lojë vlejnë ato.",
+    "sections": [
+      {
+        "h": "Kush mund të luajë",
+        "p": "Lojërat janë bërë për moshën 9 vjeç e lart. Fëmijët duhet ta pyesin prindin ose kujdestarin para se të instalojnë një lojë. Mund të luash pa llogari; llogaria MBG është për lojtarë 16 vjeç e lart."
+      },
+      {
+        "h": "Llogaria jote MBG",
+        "p": "Një llogari për person. Ruaje fjalëkalimin për vete: ti përgjigjesh për atë që bëhet me llogarinë tënde. Emri i përdoruesit nuk guxon të jetë fyes, mashtrues ose i dikujt tjetër."
+      },
+      {
+        "h": "Lojë e ndershme",
+        "p": "Nuk lejohen: programe që luajnë për ty, disa llogari për të ndryshuar renditjen, rezultate të marra vesh paraprakisht dhe shfrytëzimi i qëllimshëm i gabimeve të lojës. Mund t’i korrigjojmë ose heqim rezultatet dhe t’i pezullojmë llogaritë që i shkelin këto rregulla."
+      },
+      {
+        "h": "Çmimi dhe blerjet",
+        "p": "MBG Puzzles është falas tani dhe pa reklama. Më vonë mund të shtojmë veçori me pagesë, si blerje e vetme ose abonim. Çmimin e sheh para se të blesh dhe asgjë nuk tarifohet pa pëlqimin tënd. Blerjet në aplikacione bëhen përmes Google Play dhe ndjekin kushtet e tij. Kthimi i parave ndjek politikën e Google Play dhe ligjin për konsumatorët në shtetin tënd."
+      },
+      {
+        "h": "Versionet në ueb",
+        "p": "Versionet në shfletues kanë veçori të kufizuara. Mund t’i ndryshojmë, kufizojmë ose mbyllim në çdo kohë."
+      },
+      {
+        "h": "Përmbajtja jonë",
+        "p": "Lojërat, tekstet, fotografitë, logot dhe personazhet janë tonat ose përdoren me licencë. Mund të luash, t’i shpërndash rezultatet dhe të vendosësh lidhje te faqet tona. Materialet në [faqen për promotorë](promoters) mund të përdoren të pandryshuara për t’i promovuar lojërat tona. Nuk lejohet t’i kopjosh a t’i shesësh lojërat ose t’i paraqesësh si të tuat."
+      },
+      {
+        "h": "Promotorët",
+        "p": "Kur na shkruan si promotor, nuk krijohet kontratë dhe as e drejtë për pagesë. Pagesa bëhet vetëm nëse jemi marrë vesh me shkrim. Promotorët i ndjekin rregullat në faqen për promotorë dhe ligjin për reklamat në shtetin e tyre."
+      },
+      {
+        "h": "Disponueshmëria dhe përgjegjësia",
+        "p": "Lojërat i bëjmë me kujdes, por ofrohen ashtu siç janë, pa premtim se janë pa gabime ose gjithmonë në dispozicion. Aq sa lejon ligji, nuk përgjigjemi për dëme të tërthorta ose për rezultate dhe statistika të humbura. Asgjë në këto kushte nuk i kufizon të drejtat që ke me ligj si konsumator."
+      },
+      {
+        "h": "Privatësia",
+        "p": "Si i trajtojmë të dhënat e tua shpjegohet te [politika e privatësisë](privacy)."
+      },
+      {
+        "h": "Përfundimi",
+        "p": "Mund t’i lësh lojërat dhe ta fshish llogarinë në çdo kohë. Mund ta pezullojmë ose mbyllim një llogari që i shkel këto kushte rëndë ose vazhdimisht. Ta tregojmë arsyen dhe mund të na përgjigjesh."
+      },
+      {
+        "h": "Ligji, gjuha dhe ndryshimet",
+        "p": "Zbatohet ligji i Republikës së Kosovës. Nëse jeton në një shtet tjetër, e ruan mbrojtjen e ligjit të tij për konsumatorët. Nëse versionet gjuhësore ndryshojnë, vlen ai në anglisht, aq sa lejon ligji. Mund t’i përditësojmë këto kushte; data në krye tregon versionin dhe ndryshimet e rëndësishme i njoftojmë në këtë faqe."
+      },
+      {
+        "h": "Kontakti",
+        "p": "Pyetje dhe ankesa: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading SH.P.K. (GLINTR), NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "bs": {
+    "title": "Uslovi korištenja",
+    "metaDescription": "Uslovi za korištenje stranice mbggames.com, igre MBG Puzzles i web verzija igara MBG Games.",
+    "version": "Verzija od 26. decembra 2026.",
+    "intro": "Ovi uslovi važe za web stranicu mbggames.com, za MBG Puzzles (Android aplikaciju i web verziju za probu) i za web verziju igre Ko sam ja? MBG Games je brend kompanije GLINTR – Global Insourcing & Trading LLC, Priština, Republika Kosovo („mi“). Korištenjem stranice ili igara prihvataš ove uslove.",
+    "whoami": "Ko sam ja? ima i [vlastite uslove](whoami) za grupe, poruke, sporove i kredite. Gdje se razlikuju, za tu igru važe oni.",
+    "sections": [
+      {
+        "h": "Ko može igrati",
+        "p": "Igre su namijenjene uzrastu od 9 godina naviše. Djeca trebaju pitati roditelja ili staratelja prije instaliranja igre. Možeš igrati bez računa; MBG račun je za igrače od 16 godina naviše."
+      },
+      {
+        "h": "Tvoj MBG račun",
+        "p": "Jedan račun po osobi. Čuvaj svoju lozinku: odgovoran/na si za ono što se radi s tvojim računom. Korisničko ime ne smije biti uvredljivo, obmanjujuće ni tuđe."
+      },
+      {
+        "h": "Poštena igra",
+        "p": "Nije dozvoljeno: programi koji igraju umjesto tebe, više računa radi promjene poretka, unaprijed dogovoreni rezultati i namjerno korištenje grešaka u igri. Možemo ispraviti ili ukloniti rezultate i suspendovati račune koji krše ova pravila."
+      },
+      {
+        "h": "Cijena i kupovine",
+        "p": "MBG Puzzles je sada besplatna i bez reklama. Kasnije možemo dodati funkcije koje se plaćaju, kao jednokratnu kupovinu ili pretplatu. Cijenu vidiš prije kupovine i ništa se ne naplaćuje bez tvog pristanka. Kupovine u aplikacijama obavljaju se preko Google Playa i slijede njegove uslove. Povrat novca slijedi pravila Google Playa i zakon o zaštiti potrošača u tvojoj državi."
+      },
+      {
+        "h": "Web verzije",
+        "p": "Verzije u pregledniku imaju ograničene funkcije. Možemo ih promijeniti, ograničiti ili ukinuti u bilo koje vrijeme."
+      },
+      {
+        "h": "Naš sadržaj",
+        "p": "Igre, tekstovi, slike, logotipi i likovi pripadaju nama ili se koriste uz licencu. Smiješ igrati, dijeliti svoje rezultate i stavljati linkove na naše stranice. Materijali na [stranici za promotore](promoters) smiju se koristiti neizmijenjeni za promociju naših igara. Igre ne smiješ kopirati, prodavati ni predstavljati kao svoje."
+      },
+      {
+        "h": "Promotori",
+        "p": "Kada nam pišeš kao promotor, time ne nastaje ugovor ni pravo na plaćanje. Plaćanje slijedi samo ako smo ga pismeno dogovorili. Promotori poštuju pravila na stranici za promotore i zakon o reklamiranju u svojoj državi."
+      },
+      {
+        "h": "Dostupnost i odgovornost",
+        "p": "Igre pravimo pažljivo, ali se nude takve kakve jesu, bez obećanja da nemaju grešaka ili da su uvijek dostupne. Koliko zakon dozvoljava, ne odgovaramo za posrednu štetu ni za izgubljene rezultate i statistiku. Ništa u ovim uslovima ne ograničava prava koja po zakonu imaš kao potrošač."
+      },
+      {
+        "h": "Privatnost",
+        "p": "Kako postupamo s tvojim podacima objašnjeno je u [pravilima privatnosti](privacy)."
+      },
+      {
+        "h": "Prestanak",
+        "p": "Možeš prestati igrati i izbrisati svoj račun u bilo koje vrijeme. Možemo suspendovati ili zatvoriti račun koji ozbiljno ili više puta krši ove uslove. Reći ćemo ti razlog i možeš nam odgovoriti."
+      },
+      {
+        "h": "Pravo, jezik i izmjene",
+        "p": "Primjenjuje se pravo Republike Kosovo. Ako živiš u drugoj državi, zadržavaš zaštitu njenog zakona o potrošačima. Ako se jezičke verzije razlikuju, važi engleska, koliko zakon dozvoljava. Ove uslove možemo ažurirati; datum na vrhu pokazuje verziju, a važne izmjene objavljujemo na ovoj stranici."
+      },
+      {
+        "h": "Kontakt",
+        "p": "Pitanja i žalbe: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "de": {
+    "title": "Nutzungsbedingungen",
+    "metaDescription": "Die Bedingungen für mbggames.com, MBG Puzzles und die Webversionen von MBG Games.",
+    "version": "Stand: 26. Dezember 2026",
+    "intro": "Diese Bedingungen gelten für die Website mbggames.com, für MBG Puzzles (die Android-App und ihre Web-Vorschau) und für die Webversion von Wer bin ich? MBG Games ist eine Marke von GLINTR – Global Insourcing & Trading LLC, Prishtina, Republik Kosovo („wir“). Mit der Nutzung der Website oder der Spiele akzeptierst du diese Bedingungen.",
+    "whoami": "Wer bin ich? hat außerdem [eigene Bedingungen](whoami) für Gruppen, Nachrichten, Streitfälle und Credits. Wo sie abweichen, gelten für dieses Spiel jene.",
+    "sections": [
+      {
+        "h": "Wer spielen darf",
+        "p": "Die Spiele sind für Menschen ab 9 Jahren gemacht. Kinder sollten ihre Eltern oder Erziehungsberechtigten fragen, bevor sie ein Spiel installieren. Du kannst ohne Konto spielen; ein MBG-Konto ist für Spieler ab 16 Jahren."
+      },
+      {
+        "h": "Dein MBG-Konto",
+        "p": "Ein Konto pro Person. Behalte dein Passwort für dich: Du bist dafür verantwortlich, was mit deinem Konto geschieht. Dein Nutzername darf nicht beleidigend, irreführend oder der eines anderen sein."
+      },
+      {
+        "h": "Faires Spiel",
+        "p": "Nicht erlaubt sind Programme, die für dich spielen, mehrere Konten, um eine Rangliste zu verändern, abgesprochene Ergebnisse und das absichtliche Ausnutzen von Fehlern. Wir dürfen Ergebnisse berichtigen oder entfernen und Konten sperren, die gegen diese Regeln verstoßen."
+      },
+      {
+        "h": "Preis und Käufe",
+        "p": "MBG Puzzles ist jetzt kostenlos und ohne Werbung. Später können Funktionen dazukommen, die Geld kosten, als Einzelkauf oder als Abo. Du siehst den Preis vor dem Kauf, und nichts wird ohne deine Zustimmung berechnet. Käufe in den Apps laufen über Google Play und folgen dessen Bedingungen. Für Erstattungen gelten die Regeln von Google Play und das Verbraucherrecht deines Landes."
+      },
+      {
+        "h": "Webversionen",
+        "p": "Die Versionen im Browser haben eingeschränkte Funktionen. Wir können sie jederzeit ändern, einschränken oder beenden."
+      },
+      {
+        "h": "Unsere Inhalte",
+        "p": "Spiele, Texte, Bilder, Logos und Figuren gehören uns oder werden unter Lizenz genutzt. Du darfst spielen, deine Ergebnisse teilen und auf unsere Seiten verlinken. Das Material auf der [Promoter-Seite](promoters) darf unverändert genutzt werden, um unsere Spiele bekannt zu machen. Du darfst die Spiele nicht kopieren, verkaufen oder als deine eigenen ausgeben."
+      },
+      {
+        "h": "Promoter",
+        "p": "Wenn du uns als Promoter schreibst, entsteht kein Vertrag und kein Anspruch auf Bezahlung. Bezahlt wird nur, was wir schriftlich vereinbart haben. Promoter halten sich an die Regeln der Promoter-Seite und an das Werberecht ihres Landes."
+      },
+      {
+        "h": "Verfügbarkeit und Haftung",
+        "p": "Wir machen die Spiele mit Sorgfalt, stellen sie aber so bereit, wie sie sind, ohne Zusage, dass sie fehlerfrei oder immer verfügbar sind. Soweit das Gesetz es erlaubt, haften wir nicht für indirekte Schäden oder für verlorene Ergebnisse und Statistiken. Deine gesetzlichen Rechte als Verbraucher bleiben unberührt."
+      },
+      {
+        "h": "Datenschutz",
+        "p": "Wie wir mit deinen Daten umgehen, steht in der [Datenschutzerklärung](privacy)."
+      },
+      {
+        "h": "Beendigung",
+        "p": "Du kannst jederzeit aufhören und dein Konto löschen. Wir dürfen ein Konto sperren oder schließen, das schwer oder wiederholt gegen diese Bedingungen verstößt. Wir nennen dir den Grund, und du kannst uns antworten."
+      },
+      {
+        "h": "Recht, Sprache und Änderungen",
+        "p": "Es gilt das Recht der Republik Kosovo. Wenn du in einem anderen Land lebst, behältst du den Schutz des dortigen Verbraucherrechts. Weichen die Sprachfassungen voneinander ab, gilt die englische, soweit das Gesetz es erlaubt. Wir können diese Bedingungen aktualisieren; das Datum oben zeigt den Stand, und wichtige Änderungen kündigen wir auf dieser Website an."
+      },
+      {
+        "h": "Kontakt",
+        "p": "Fragen und Beschwerden: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "es": {
+    "title": "Condiciones del servicio",
+    "metaDescription": "Condiciones de uso de mbggames.com, de MBG Puzzles y de las versiones web de MBG Games.",
+    "version": "Versión del 26 de diciembre de 2026",
+    "intro": "Estas condiciones se aplican al sitio web mbggames.com, a MBG Puzzles (la aplicación para Android y su vista previa web) y a la versión web de ¿Quién soy? MBG Games es una marca de GLINTR – Global Insourcing & Trading LLC, Prishtina, República de Kosovo («nosotros»). Al usar el sitio o los juegos aceptas estas condiciones.",
+    "whoami": "¿Quién soy? tiene además [condiciones propias](whoami) para sus grupos, mensajes, disputas y créditos. Si hay diferencias, para ese juego valen esas.",
+    "sections": [
+      {
+        "h": "Quién puede jugar",
+        "p": "Los juegos están pensados para mayores de 9 años. Los niños deben preguntar a su madre, padre o tutor antes de instalar un juego. Puedes jugar sin cuenta; la cuenta MBG es para jugadores de 16 años o más."
+      },
+      {
+        "h": "Tu cuenta MBG",
+        "p": "Una cuenta por persona. No compartas tu contraseña: eres responsable de lo que se haga con tu cuenta. Tu nombre de usuario no puede ser ofensivo, engañoso ni el de otra persona."
+      },
+      {
+        "h": "Juego limpio",
+        "p": "No se permiten programas que jueguen por ti, varias cuentas para alterar una clasificación, resultados pactados ni aprovechar a propósito los errores del juego. Podemos corregir o eliminar puntuaciones y suspender las cuentas que incumplan estas reglas."
+      },
+      {
+        "h": "Precio y compras",
+        "p": "MBG Puzzles es gratis ahora y no tiene anuncios. Más adelante podemos añadir funciones de pago, como compra única o suscripción. Verás el precio antes de comprar y no se cobra nada sin tu consentimiento. Las compras en las aplicaciones se hacen a través de Google Play y siguen sus condiciones. Los reembolsos siguen la política de Google Play y la ley de consumo de tu país."
+      },
+      {
+        "h": "Versiones web",
+        "p": "Las versiones del navegador tienen funciones limitadas. Podemos cambiarlas, limitarlas o retirarlas en cualquier momento."
+      },
+      {
+        "h": "Nuestro contenido",
+        "p": "Los juegos, textos, imágenes, logotipos y personajes son nuestros o se usan con licencia. Puedes jugar, compartir tus resultados y enlazar a nuestras páginas. El material de la [página de promotores](promoters) se puede usar sin cambios para promocionar nuestros juegos. No puedes copiar ni vender los juegos ni presentarlos como tuyos."
+      },
+      {
+        "h": "Promotores",
+        "p": "Escribirnos como promotor no crea un contrato ni un derecho a cobrar. Solo se paga lo que hayamos acordado por escrito. Los promotores siguen las reglas de la página de promotores y la ley de publicidad de su país."
+      },
+      {
+        "h": "Disponibilidad y responsabilidad",
+        "p": "Hacemos los juegos con cuidado, pero se ofrecen tal como son, sin prometer que no tengan errores o que estén siempre disponibles. Hasta donde permite la ley, no respondemos por daños indirectos ni por puntuaciones y estadísticas perdidas. Nada en estas condiciones limita los derechos que la ley te da como consumidor."
+      },
+      {
+        "h": "Privacidad",
+        "p": "La [política de privacidad](privacy) explica cómo tratamos tus datos."
+      },
+      {
+        "h": "Finalización",
+        "p": "Puedes dejar de jugar y eliminar tu cuenta en cualquier momento. Podemos suspender o cerrar una cuenta que incumpla estas condiciones de forma grave o repetida. Te diremos el motivo y podrás respondernos."
+      },
+      {
+        "h": "Ley, idioma y cambios",
+        "p": "Se aplica la ley de la República de Kosovo. Si vives en otro país, conservas la protección de su ley de consumo. Si las versiones en distintos idiomas difieren, vale la inglesa, hasta donde permite la ley. Podemos actualizar estas condiciones; la fecha de arriba indica la versión, y anunciamos los cambios importantes en este sitio."
+      },
+      {
+        "h": "Contacto",
+        "p": "Preguntas y reclamaciones: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "fr": {
+    "title": "Conditions d’utilisation",
+    "metaDescription": "Les conditions d’utilisation de mbggames.com, de MBG Puzzles et des versions web de MBG Games.",
+    "version": "Version du 26 décembre 2026",
+    "intro": "Ces conditions s’appliquent au site mbggames.com, à MBG Puzzles (l’application Android et son aperçu web) et à la version web de Qui suis-je ? MBG Games est une marque de GLINTR – Global Insourcing & Trading LLC, Prishtina, République du Kosovo (« nous »). En utilisant le site ou les jeux, tu acceptes ces conditions.",
+    "whoami": "Qui suis-je ? a aussi [ses propres conditions](whoami) pour les groupes, les messages, les litiges et les crédits. En cas de différence, ce sont elles qui valent pour ce jeu.",
+    "sections": [
+      {
+        "h": "Qui peut jouer",
+        "p": "Les jeux sont faits pour les 9 ans et plus. Les enfants doivent demander à un parent ou à un tuteur avant d’installer un jeu. Tu peux jouer sans compte ; le compte MBG est réservé aux joueurs de 16 ans et plus."
+      },
+      {
+        "h": "Ton compte MBG",
+        "p": "Un compte par personne. Garde ton mot de passe pour toi : tu es responsable de ce qui est fait avec ton compte. Ton nom d’utilisateur ne doit pas être offensant, trompeur ou celui d’un autre."
+      },
+      {
+        "h": "Jouer loyalement",
+        "p": "Sont interdits : les programmes qui jouent à ta place, plusieurs comptes pour changer un classement, les résultats arrangés et l’exploitation volontaire des erreurs du jeu. Nous pouvons corriger ou retirer des scores et suspendre les comptes qui ne respectent pas ces règles."
+      },
+      {
+        "h": "Prix et achats",
+        "p": "MBG Puzzles est gratuit en ce moment et sans pub. Plus tard, nous pourrons ajouter des fonctions payantes, à l’achat ou par abonnement. Tu verras le prix avant d’acheter et rien n’est débité sans ton accord. Les achats dans les applications passent par Google Play et suivent ses conditions. Les remboursements suivent les règles de Google Play et le droit de la consommation de ton pays."
+      },
+      {
+        "h": "Versions web",
+        "p": "Les versions du navigateur ont des fonctions limitées. Nous pouvons les modifier, les limiter ou les arrêter à tout moment."
+      },
+      {
+        "h": "Notre contenu",
+        "p": "Les jeux, textes, images, logos et personnages nous appartiennent ou sont utilisés sous licence. Tu peux jouer, partager tes résultats et mettre des liens vers nos pages. Le matériel de la [page des promoteurs](promoters) peut être utilisé sans modification pour faire connaître nos jeux. Tu ne peux pas copier ou vendre les jeux ni les présenter comme les tiens."
+      },
+      {
+        "h": "Promoteurs",
+        "p": "Nous écrire comme promoteur ne crée ni contrat ni droit à un paiement. Un paiement n’est dû que s’il a été convenu par écrit. Les promoteurs respectent les règles de la page des promoteurs et le droit de la publicité de leur pays."
+      },
+      {
+        "h": "Disponibilité et responsabilité",
+        "p": "Nous faisons les jeux avec soin, mais ils sont fournis tels quels, sans promesse qu’ils soient sans erreur ou toujours disponibles. Dans les limites de la loi, nous ne répondons pas des pertes indirectes ni des scores et statistiques perdus. Rien dans ces conditions ne limite les droits que la loi te donne comme consommateur."
+      },
+      {
+        "h": "Vie privée",
+        "p": "La [politique de confidentialité](privacy) explique comment nous traitons tes données."
+      },
+      {
+        "h": "Fin",
+        "p": "Tu peux arrêter de jouer et supprimer ton compte à tout moment. Nous pouvons suspendre ou fermer un compte qui enfreint ces conditions gravement ou à plusieurs reprises. Nous te disons pourquoi et tu peux nous répondre."
+      },
+      {
+        "h": "Droit, langue et changements",
+        "p": "Le droit de la République du Kosovo s’applique. Si tu vis dans un autre pays, tu gardes la protection de son droit de la consommation. Si les versions linguistiques diffèrent, la version anglaise vaut, dans les limites de la loi. Nous pouvons mettre à jour ces conditions ; la date en haut indique la version, et nous annonçons les changements importants sur ce site."
+      },
+      {
+        "h": "Contact",
+        "p": "Questions et réclamations : [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "tr": {
+    "title": "Hizmet şartları",
+    "metaDescription": "mbggames.com, MBG Puzzles ve MBG Games web sürümlerini kullanma şartları.",
+    "version": "26 Aralık 2026 sürümü",
+    "intro": "Bu şartlar mbggames.com web sitesi, MBG Puzzles (Android uygulaması ve web önizlemesi) ve şu oyunun web sürümü için geçerlidir: Ben kimim? MBG Games, GLINTR – Global Insourcing & Trading LLC (Priştine, Kosova Cumhuriyeti) şirketinin bir markasıdır (“biz”). Siteyi ya da oyunları kullanarak bu şartları kabul edersin.",
+    "whoami": "“Ben kimim?” oyununun gruplar, mesajlar, itirazlar ve krediler için [kendi şartları](whoami) da vardır. Farklılık olursa o oyun için onlar geçerlidir.",
+    "sections": [
+      {
+        "h": "Kimler oynayabilir",
+        "p": "Oyunlar 9 yaş ve üzeri için yapılmıştır. Çocuklar bir oyunu yüklemeden önce ebeveynine ya da velisine sormalıdır. Hesapsız oynayabilirsin; MBG hesabı 16 yaş ve üzeri oyuncular içindir."
+      },
+      {
+        "h": "MBG hesabın",
+        "p": "Kişi başına bir hesap. Şifreni kimseyle paylaşma: hesabınla yapılanlardan sen sorumlusun. Kullanıcı adın kırıcı, yanıltıcı ya da başkasına ait olamaz."
+      },
+      {
+        "h": "Dürüst oyun",
+        "p": "Şunlar yasaktır: senin yerine oynayan programlar, sıralamayı değiştirmek için birden çok hesap, önceden anlaşılmış sonuçlar ve oyundaki hataları bilerek kullanmak. Puanları düzeltebilir ya da silebilir, bu kurallara uymayan hesapları askıya alabiliriz."
+      },
+      {
+        "h": "Fiyat ve satın alma",
+        "p": "MBG Puzzles şimdi ücretsiz ve reklamsız. İleride tek seferlik satın alma ya da abonelikle ücretli özellikler ekleyebiliriz. Fiyatı satın almadan önce görürsün ve onayın olmadan ücret alınmaz. Uygulama içi satın almalar Google Play üzerinden yapılır ve onun şartlarına tabidir. İadelerde Google Play politikası ve ülkenin tüketici hukuku geçerlidir."
+      },
+      {
+        "h": "Web sürümleri",
+        "p": "Tarayıcıdaki sürümlerin özellikleri sınırlıdır. Bunları istediğimiz zaman değiştirebilir, sınırlayabilir ya da kapatabiliriz."
+      },
+      {
+        "h": "İçeriğimiz",
+        "p": "Oyunlar, metinler, görseller, logolar ve karakterler bize aittir ya da lisansla kullanılır. Oynayabilir, sonuçlarını paylaşabilir ve sayfalarımıza bağlantı verebilirsin. [Tanıtımcılar sayfasındaki](promoters) materyal, oyunlarımızı tanıtmak için değiştirilmeden kullanılabilir. Oyunları kopyalayamaz, satamaz ya da kendininmiş gibi gösteremezsin."
+      },
+      {
+        "h": "Tanıtımcılar",
+        "p": "Bize tanıtımcı olarak yazman bir sözleşme ya da ödeme hakkı doğurmaz. Ödeme yalnızca yazılı olarak anlaştığımızda yapılır. Tanıtımcılar, tanıtımcılar sayfasındaki kurallara ve ülkelerinin reklam hukukuna uyar."
+      },
+      {
+        "h": "Erişilebilirlik ve sorumluluk",
+        "p": "Oyunları özenle yapıyoruz, ancak oldukları gibi sunulurlar; hatasız ya da her zaman erişilebilir olacaklarına söz vermeyiz. Yasanın izin verdiği ölçüde dolaylı zararlardan ve kaybolan puan ile istatistiklerden sorumlu değiliz. Bu şartlar, tüketici olarak yasadan doğan haklarını sınırlamaz."
+      },
+      {
+        "h": "Gizlilik",
+        "p": "Verilerini nasıl işlediğimiz [gizlilik politikasında](privacy) açıklanır."
+      },
+      {
+        "h": "Sona erme",
+        "p": "Oyunları kullanmayı istediğin zaman bırakabilir ve hesabını silebilirsin. Bu şartları ağır biçimde ya da tekrar tekrar ihlal eden bir hesabı askıya alabilir veya kapatabiliriz. Nedenini söyleriz ve bize cevap verebilirsin."
+      },
+      {
+        "h": "Hukuk, dil ve değişiklikler",
+        "p": "Kosova Cumhuriyeti hukuku geçerlidir. Başka bir ülkede yaşıyorsan oranın tüketici hukukunun korumasını kaybetmezsin. Dil sürümleri farklıysa, yasanın izin verdiği ölçüde İngilizce sürüm geçerlidir. Bu şartları güncelleyebiliriz; üstteki tarih sürümü gösterir ve önemli değişiklikleri bu sitede duyururuz."
+      },
+      {
+        "h": "İletişim",
+        "p": "Sorular ve şikâyetler: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "pl": {
+    "title": "Warunki korzystania",
+    "metaDescription": "Warunki korzystania z mbggames.com, MBG Puzzles i wersji internetowych gier MBG Games.",
+    "version": "Wersja z 26 grudnia 2026 r.",
+    "intro": "Te warunki dotyczą strony mbggames.com, MBG Puzzles (aplikacji na Androida i jej wersji próbnej w przeglądarce) oraz wersji internetowej gry Kim jestem? MBG Games to marka firmy GLINTR – Global Insourcing & Trading LLC, Prisztina, Republika Kosowa („my”). Korzystając ze strony lub gier, akceptujesz te warunki.",
+    "whoami": "Kim jestem? ma też [własne warunki](whoami) dotyczące grup, wiadomości, sporów i kredytów. Gdy się różnią, dla tej gry obowiązują tamte.",
+    "sections": [
+      {
+        "h": "Kto może grać",
+        "p": "Gry są przeznaczone dla osób od 9 lat. Dzieci powinny zapytać rodzica lub opiekuna przed instalacją gry. Można grać bez konta; konto MBG jest dla graczy od 16 lat."
+      },
+      {
+        "h": "Twoje konto MBG",
+        "p": "Jedno konto na osobę. Nie podawaj nikomu hasła: odpowiadasz za to, co dzieje się na Twoim koncie. Nazwa użytkownika nie może być obraźliwa, myląca ani cudza."
+      },
+      {
+        "h": "Uczciwa gra",
+        "p": "Niedozwolone są programy grające za Ciebie, kilka kont w celu zmiany rankingu, ustawione wyniki i celowe wykorzystywanie błędów gry. Możemy poprawiać lub usuwać wyniki i zawieszać konta, które łamią te zasady."
+      },
+      {
+        "h": "Cena i zakupy",
+        "p": "MBG Puzzles jest teraz darmowe i bez reklam. Później możemy dodać funkcje płatne, jako jednorazowy zakup lub abonament. Cenę zobaczysz przed zakupem i nic nie zostanie pobrane bez Twojej zgody. Zakupy w aplikacjach odbywają się przez Google Play i podlegają jego warunkom. Zwroty podlegają zasadom Google Play i prawu konsumenckiemu Twojego kraju."
+      },
+      {
+        "h": "Wersje internetowe",
+        "p": "Wersje w przeglądarce mają ograniczone funkcje. Możemy je w każdej chwili zmienić, ograniczyć lub wyłączyć."
+      },
+      {
+        "h": "Nasze treści",
+        "p": "Gry, teksty, obrazy, logo i postacie należą do nas lub są używane na licencji. Możesz grać, udostępniać swoje wyniki i linkować do naszych stron. Materiałów ze [strony dla promotorów](promoters) można używać bez zmian do promowania naszych gier. Nie wolno kopiować ani sprzedawać gier ani przedstawiać ich jako własnych."
+      },
+      {
+        "h": "Promotorzy",
+        "p": "Napisanie do nas jako promotor nie tworzy umowy ani prawa do zapłaty. Zapłata należy się tylko wtedy, gdy ustaliliśmy ją na piśmie. Promotorzy przestrzegają zasad ze strony dla promotorów i prawa reklamowego swojego kraju."
+      },
+      {
+        "h": "Dostępność i odpowiedzialność",
+        "p": "Tworzymy gry starannie, ale udostępniamy je takimi, jakie są, bez obietnicy, że są wolne od błędów lub zawsze dostępne. W zakresie dozwolonym przez prawo nie odpowiadamy za szkody pośrednie ani za utracone wyniki i statystyki. Nic w tych warunkach nie ogranicza praw, które masz ustawowo jako konsument."
+      },
+      {
+        "h": "Prywatność",
+        "p": "Jak postępujemy z Twoimi danymi, wyjaśnia [polityka prywatności](privacy)."
+      },
+      {
+        "h": "Zakończenie",
+        "p": "Możesz przestać grać i usunąć konto w każdej chwili. Możemy zawiesić lub zamknąć konto, które poważnie lub wielokrotnie łamie te warunki. Podamy powód, a Ty możesz nam odpowiedzieć."
+      },
+      {
+        "h": "Prawo, język i zmiany",
+        "p": "Obowiązuje prawo Republiki Kosowa. Jeśli mieszkasz w innym kraju, zachowujesz ochronę jego prawa konsumenckiego. Jeśli wersje językowe się różnią, obowiązuje angielska, w zakresie dozwolonym przez prawo. Możemy aktualizować te warunki; data na górze wskazuje wersję, a ważne zmiany ogłaszamy na tej stronie."
+      },
+      {
+        "h": "Kontakt",
+        "p": "Pytania i skargi: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "pt": {
+    "title": "Termos de serviço",
+    "metaDescription": "Os termos de uso do mbggames.com, do MBG Puzzles e das versões web da MBG Games.",
+    "version": "Versão de 26 de dezembro de 2026",
+    "intro": "Estes termos valem para o site mbggames.com, para o MBG Puzzles (o aplicativo Android e a prévia na web) e para a versão web do jogo Quem sou eu? A MBG Games é uma marca da GLINTR – Global Insourcing & Trading LLC, Prishtina, República do Kosovo (“nós”). Ao usar o site ou os jogos, você aceita estes termos.",
+    "whoami": "Quem sou eu? também tem [termos próprios](whoami) para grupos, mensagens, disputas e créditos. Onde houver diferença, valem aqueles para esse jogo.",
+    "sections": [
+      {
+        "h": "Quem pode jogar",
+        "p": "Os jogos são feitos para maiores de 9 anos. Crianças devem perguntar aos pais ou responsáveis antes de instalar um jogo. Você pode jogar sem conta; a conta MBG é para jogadores a partir de 16 anos."
+      },
+      {
+        "h": "Sua conta MBG",
+        "p": "Uma conta por pessoa. Não compartilhe sua senha: você é responsável pelo que é feito com a sua conta. O nome de usuário não pode ser ofensivo, enganoso nem de outra pessoa."
+      },
+      {
+        "h": "Jogo limpo",
+        "p": "Não é permitido: programas que jogam por você, várias contas para mudar um ranking, resultados combinados e usar erros do jogo de propósito. Podemos corrigir ou remover pontuações e suspender contas que quebrem estas regras."
+      },
+      {
+        "h": "Preço e compras",
+        "p": "O MBG Puzzles é grátis agora e não tem anúncios. Mais tarde podemos adicionar recursos pagos, em compra única ou assinatura. Você vê o preço antes de comprar e nada é cobrado sem o seu consentimento. As compras nos aplicativos são feitas pelo Google Play e seguem os termos dele. Os reembolsos seguem a política do Google Play e a lei do consumidor do seu país."
+      },
+      {
+        "h": "Versões web",
+        "p": "As versões no navegador têm funções limitadas. Podemos mudá-las, limitá-las ou encerrá-las a qualquer momento."
+      },
+      {
+        "h": "Nosso conteúdo",
+        "p": "Os jogos, textos, imagens, logotipos e personagens são nossos ou usados sob licença. Você pode jogar, compartilhar seus resultados e criar links para as nossas páginas. O material da [página dos promotores](promoters) pode ser usado sem alterações para divulgar nossos jogos. Você não pode copiar nem vender os jogos, nem apresentá-los como seus."
+      },
+      {
+        "h": "Promotores",
+        "p": "Escrever para nós como promotor não cria contrato nem direito a pagamento. O pagamento só é devido se tiver sido combinado por escrito. Os promotores seguem as regras da página dos promotores e a lei de publicidade do seu país."
+      },
+      {
+        "h": "Disponibilidade e responsabilidade",
+        "p": "Fazemos os jogos com cuidado, mas eles são oferecidos como estão, sem promessa de que não tenham erros ou estejam sempre disponíveis. Até onde a lei permite, não respondemos por perdas indiretas nem por pontuações e estatísticas perdidas. Nada nestes termos limita os direitos que a lei dá a você como consumidor."
+      },
+      {
+        "h": "Privacidade",
+        "p": "A [política de privacidade](privacy) explica como tratamos seus dados."
+      },
+      {
+        "h": "Encerramento",
+        "p": "Você pode parar de jogar e excluir sua conta a qualquer momento. Podemos suspender ou encerrar uma conta que quebre estes termos de forma grave ou repetida. Dizemos o motivo e você pode nos responder."
+      },
+      {
+        "h": "Lei, idioma e mudanças",
+        "p": "Aplica-se a lei da República do Kosovo. Se você mora em outro país, mantém a proteção da lei do consumidor de lá. Se as versões em idiomas diferentes divergirem, vale a inglesa, até onde a lei permite. Podemos atualizar estes termos; a data no topo mostra a versão, e anunciamos mudanças importantes neste site."
+      },
+      {
+        "h": "Contato",
+        "p": "Dúvidas e reclamações: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "ar": {
+    "title": "شروط الخدمة",
+    "metaDescription": "شروط استخدام mbggames.com وMBG Puzzles ونسخ الويب من ألعاب MBG Games.",
+    "version": "نسخة 26 ديسمبر 2026",
+    "intro": "تسري هذه الشروط على موقع mbggames.com وعلى MBG Puzzles (تطبيق أندرويد ونسخته التجريبية على الويب) وعلى نسخة الويب من لعبة «من أنا؟». MBG Games علامة تابعة لشركة GLINTR – Global Insourcing & Trading LLC، بريشتينا، جمهورية كوسوفو («نحن»). باستخدامك الموقع أو الألعاب فإنك تقبل هذه الشروط.",
+    "whoami": "للعبة «من أنا؟» أيضًا [شروطها الخاصة](whoami) بالمجموعات والرسائل والاعتراضات والأرصدة. وعند الاختلاف تسري تلك الشروط على تلك اللعبة.",
+    "sections": [
+      {
+        "h": "من يمكنه اللعب",
+        "p": "الألعاب مصنوعة لمن هم في التاسعة فأكثر. على الأطفال أن يسألوا أحد الوالدين أو ولي الأمر قبل تثبيت لعبة. يمكنك اللعب بلا حساب؛ وحساب MBG للاعبين من عمر 16 سنة فأكثر."
+      },
+      {
+        "h": "حسابك في MBG",
+        "p": "حساب واحد لكل شخص. احتفظ بكلمة المرور لنفسك: أنت مسؤول عمّا يتم عبر حسابك. يجب ألا يكون اسم المستخدم مسيئًا أو مضللًا أو خاصًا بشخص آخر."
+      },
+      {
+        "h": "اللعب النزيه",
+        "p": "يُمنع استخدام برامج تلعب بدلًا منك، أو عدة حسابات لتغيير الترتيب، أو الاتفاق المسبق على النتائج، أو استغلال أخطاء اللعبة عمدًا. يحق لنا تصحيح النتائج أو حذفها وتعليق الحسابات التي تخالف هذه القواعد."
+      },
+      {
+        "h": "السعر والمشتريات",
+        "p": "MBG Puzzles مجانية الآن وبلا إعلانات. قد نضيف لاحقًا ميزات مدفوعة، بشراء واحد أو باشتراك. سترى السعر قبل الشراء، ولا يُخصم شيء دون موافقتك. تتم المشتريات في التطبيقات عبر Google Play ووفق شروطه. ويخضع استرداد المال لسياسة Google Play ولقانون حماية المستهلك في بلدك."
+      },
+      {
+        "h": "نسخ الويب",
+        "p": "للنسخ في المتصفح ميزات محدودة. يمكننا تغييرها أو تقييدها أو إيقافها في أي وقت."
+      },
+      {
+        "h": "محتوانا",
+        "p": "الألعاب والنصوص والصور والشعارات والشخصيات ملك لنا أو مستخدمة بترخيص. يمكنك اللعب ومشاركة نتائجك ووضع روابط إلى صفحاتنا. يجوز استخدام مواد [صفحة المروّجين](promoters) دون تغيير للترويج لألعابنا. لا يجوز نسخ الألعاب أو بيعها أو تقديمها على أنها لك."
+      },
+      {
+        "h": "المروّجون",
+        "p": "مراسلتك لنا كمروّج لا تنشئ عقدًا ولا حقًا في أجر. لا يُستحق الأجر إلا إذا اتفقنا عليه كتابةً. يلتزم المروّجون بقواعد صفحة المروّجين وبقانون الإعلان في بلدهم."
+      },
+      {
+        "h": "التوفر والمسؤولية",
+        "p": "نصنع الألعاب بعناية، لكنها تُقدَّم كما هي، دون وعد بخلوّها من الأخطاء أو بتوفرها دائمًا. وفي حدود ما يسمح به القانون، لا نتحمل المسؤولية عن الأضرار غير المباشرة أو عن النتائج والإحصاءات المفقودة. لا شيء في هذه الشروط يحدّ من حقوقك القانونية كمستهلك."
+      },
+      {
+        "h": "الخصوصية",
+        "p": "توضح [سياسة الخصوصية](privacy) كيف نتعامل مع بياناتك."
+      },
+      {
+        "h": "الإنهاء",
+        "p": "يمكنك التوقف عن اللعب وحذف حسابك في أي وقت. ويحق لنا تعليق أو إغلاق حساب يخالف هذه الشروط بشكل جسيم أو متكرر. نخبرك بالسبب ويمكنك الرد علينا."
+      },
+      {
+        "h": "القانون واللغة والتغييرات",
+        "p": "يسري قانون جمهورية كوسوفو. إذا كنت تعيش في بلد آخر، فإنك تحتفظ بحماية قانون المستهلك فيه. إذا اختلفت النسخ اللغوية، تسري النسخة الإنجليزية في حدود ما يسمح به القانون. قد نحدّث هذه الشروط؛ يوضح التاريخ أعلاه النسخة، ونعلن التغييرات المهمة على هذا الموقع."
+      },
+      {
+        "h": "التواصل",
+        "p": "للأسئلة والشكاوى: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  },
+  "ko": {
+    "title": "서비스 약관",
+    "metaDescription": "mbggames.com, MBG Puzzles, MBG Games 웹 버전의 이용 약관이에요.",
+    "version": "2026년 12월 26일 버전",
+    "intro": "이 약관은 웹사이트 mbggames.com, MBG Puzzles(안드로이드 앱과 웹 미리보기), ‘나는 누구일까요?’의 웹 버전에 적용돼요. MBG Games는 GLINTR – Global Insourcing & Trading LLC(코소보 공화국 프리슈티나, 이하 “저희”)의 브랜드예요. 웹사이트나 게임을 이용하면 이 약관에 동의하는 것으로 봐요.",
+    "whoami": "‘나는 누구일까요?’에는 그룹, 메시지, 이의 제기, 크레딧에 관한 [별도 약관](whoami)도 있어요. 내용이 다르면 그 게임에는 별도 약관이 적용돼요.",
+    "sections": [
+      {
+        "h": "이용 연령",
+        "p": "게임은 9세 이상을 위해 만들었어요. 어린이는 게임을 설치하기 전에 부모나 보호자에게 물어봐야 해요. 계정 없이도 플레이할 수 있고, MBG 계정은 16세 이상만 만들 수 있어요."
+      },
+      {
+        "h": "MBG 계정",
+        "p": "한 사람당 계정 하나예요. 비밀번호를 다른 사람에게 알려 주지 마세요. 계정으로 이루어진 일은 본인이 책임져요. 사용자 이름은 모욕적이거나 오해를 일으키거나 다른 사람의 것이면 안 돼요."
+      },
+      {
+        "h": "공정한 플레이",
+        "p": "대신 플레이하는 프로그램, 순위를 바꾸기 위한 여러 계정, 미리 짠 결과, 게임 오류의 고의적인 이용은 금지돼요. 저희는 점수를 고치거나 지우고, 규칙을 어긴 계정을 정지할 수 있어요."
+      },
+      {
+        "h": "가격과 구매",
+        "p": "MBG Puzzles는 지금 무료이고 광고가 없어요. 나중에 일회성 구매나 구독으로 유료 기능을 추가할 수 있어요. 구매 전에 가격을 볼 수 있고, 동의 없이 요금이 청구되지 않아요. 앱 안의 구매는 Google Play를 통해 이루어지며 Google Play 약관을 따라요. 환불은 Google Play 정책과 거주 국가의 소비자법을 따라요."
+      },
+      {
+        "h": "웹 버전",
+        "p": "브라우저 버전은 일부 기능만 제공해요. 저희는 언제든지 바꾸거나 제한하거나 종료할 수 있어요."
+      },
+      {
+        "h": "저희 콘텐츠",
+        "p": "게임, 글, 이미지, 로고, 캐릭터는 저희 소유이거나 라이선스를 받아 사용해요. 플레이하고, 결과를 공유하고, 저희 페이지로 링크할 수 있어요. [홍보 파트너 페이지](promoters)의 자료는 저희 게임을 알리는 데 바꾸지 않고 사용할 수 있어요. 게임을 복제하거나 팔거나 자기 것처럼 내세우면 안 돼요."
+      },
+      {
+        "h": "홍보 파트너",
+        "p": "홍보 파트너로 연락한다고 해서 계약이나 보수를 받을 권리가 생기지는 않아요. 보수는 서면으로 합의한 경우에만 지급돼요. 홍보 파트너는 해당 페이지의 규칙과 자기 나라의 광고법을 지켜야 해요."
+      },
+      {
+        "h": "이용 가능성과 책임",
+        "p": "정성껏 만들지만 게임은 있는 그대로 제공되며, 오류가 없거나 항상 이용할 수 있다고 약속하지는 않아요. 법이 허용하는 한 간접 손해나 잃어버린 점수와 통계에 대해 책임지지 않아요. 이 약관은 소비자로서 법으로 보장된 권리를 제한하지 않아요."
+      },
+      {
+        "h": "개인정보",
+        "p": "데이터를 어떻게 다루는지는 [개인정보 처리방침](privacy)에서 설명해요."
+      },
+      {
+        "h": "이용 종료",
+        "p": "언제든지 게임을 그만두고 계정을 삭제할 수 있어요. 저희는 이 약관을 심각하게 또는 반복해서 어긴 계정을 정지하거나 닫을 수 있어요. 이유를 알려 드리고, 답변하실 수 있어요."
+      },
+      {
+        "h": "법률, 언어, 변경",
+        "p": "코소보 공화국의 법이 적용돼요. 다른 나라에 산다면 그 나라 소비자법의 보호를 그대로 받아요. 언어별 내용이 다르면 법이 허용하는 한 영어 버전이 적용돼요. 약관은 바뀔 수 있고, 맨 위 날짜가 버전을 나타내며, 중요한 변경은 이 웹사이트에 알려요."
+      },
+      {
+        "h": "연락처",
+        "p": "질문과 불만: [info@mbggames.com](mailto)\nGlobal Insourcing & Trading LLC (SH.P.K.) · GLINTR, NUI 810796576, Bajram Kurti 10, Çagllavicë, Prishtinë, Kosovo · [glintr.ing](https://glintr.ing/)"
+      }
+    ]
+  }
+}

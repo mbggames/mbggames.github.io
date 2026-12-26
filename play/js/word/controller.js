@@ -239,6 +239,7 @@
     this._result(true);
     this.emit({
       type: 'win',
+      lang: r.lang,                          // 1.12: for "What does it mean?"
       daily: r.daily || null,
       userName: u.mode === 'registered' ? u.name : null,
       player: u.name || null,
@@ -309,7 +310,7 @@
     if (this.state !== 'playing' || !this.round) return false;
     this.E.revealRound(this.round, this.now());
     this._result(false);
-    this.emit({ type: 'reveal', word: this.round.secret, length: this.round.length, daily: this.round.daily || null });
+    this.emit({ type: 'reveal', word: this.round.secret, length: this.round.length, lang: this.round.lang, daily: this.round.daily || null });
     this.state = 'roundEnd';
     this._state();
     return true;

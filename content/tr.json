@@ -5,7 +5,7 @@
   "ogLocale": "tr_TR",
   "meta": {
     "title": "MBG Puzzles – Şifreyi Kır ve Kelimeyi Bul: 11 dilde ücretsiz zekâ oyunları",
-    "description": "Android için iki ücretsiz mantık oyunu: Şifreyi Kır (gizli sayıyı bul) ve Kelimeyi Bul (4–8 harfli gizli kelimeyi bul). Türkçe ve 10 dilde daha, reklamsız, internetsiz oynanır.",
+    "description": "Android için iki ücretsiz mantık oyunu: Şifreyi Kır (gizli sayıyı bul) ve Kelimeyi Bul (4–8 harfli gizli kelimeyi bul). Türkçe ve 10 dilde daha, reklamsız, internetsiz oynanır. Tek başına, bir kişiyle ya da bilgisayarla oyna.",
     "keywords": "Türkçe kelime oyunu, kelime bulmaca, zekâ oyunları, mantık oyunları, sayı bulmaca, günün kelimesi, Türkçe Wordle, sayılarla Mastermind, şifre kırma oyunu, reklamsız ücretsiz oyunlar, çocuklar için oyunlar, Android, internetsiz oyun"
   },
   "ui": {
@@ -13,7 +13,7 @@
     "nav": {
       "games": "Oyunlar",
       "clues": "Nasıl oynanır",
-      "daily": "Günün bulmacaları",
+      "daily": "Günlük meydan okumalar",
       "languages": "Diller",
       "faq": "Sorular"
     },
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Ücretsiz · reklamsız · sınırsız",
     "h1": "Bir kelime oyunu ve bir sayı oyunu, on bir dilde",
-    "lead": "MBG Puzzles, iki mantık oyunu içeren ücretsiz bir Android uygulamasıdır. Şifreyi Kır’da gizli bir sayıyı, Kelimeyi Bul’da gizli bir kelimeyi ararsın. Her deneme renkli ipuçları alır. Türkçe, İngilizce, Arnavutça, Boşnakça, Almanca, İspanyolca, Fransızca, Lehçe, Portekizce, Arapça ya da Korece oyna.",
+    "lead": "MBG Puzzles, iki mantık oyunu içeren ücretsiz bir Android uygulamasıdır. Şifreyi Kır’da gizli bir sayıyı, Kelimeyi Bul’da gizli bir kelimeyi ararsın. Her deneme renkli ipuçları alır. Türkçe, İngilizce, Arnavutça, Boşnakça, Almanca, İspanyolca, Fransızca, Lehçe, Portekizce, Arapça ya da Korece oyna. Tek başına, bir kişiyle ya da bilgisayarla oyna.",
     "soon": "Çok yakında Google Play’de · 11 dilde",
     "soonNote": "Kapalı test başarıyla tamamlandı – şimdi Google incelemesinde. Android telefon ve tabletler için.",
     "live": "Google Play’den indir",
@@ -41,7 +41,7 @@
       ],
       [
         "Fiyat",
-        "Çıkışta yaklaşık ilk ay ücretsiz (reklamsız); sonrasında ücretli sürüm"
+        "Şimdi ücretsiz, reklamsız"
       ],
       [
         "Cihaz",
@@ -50,6 +50,10 @@
       [
         "Diller",
         "Türkçe, İngilizce, Arnavutça, Boşnakça, Almanca, İspanyolca, Fransızca, Lehçe, Portekizce (Brezilya), Arapça, Korece"
+      ],
+      [
+        "Oyun seçenekleri",
+        "Tek başına, bir kişiyle ya da bilgisayarla"
       ],
       [
         "Kelimeler",
@@ -61,7 +65,7 @@
       ],
       [
         "İnternet",
-        "Gerekmez. İki oyun da internetsiz çalışır"
+        "Yalnızca bir kişiyle oynamak ve dünya ilk 20 için gerekir. Geri kalan her şey internetsiz çalışır"
       ],
       [
         "Hesap",
@@ -69,7 +73,7 @@
       ],
       [
         "Yapımcı",
-        "MBG – Merkur Beqiri Games, Kosova merkezli, dünya çapında faaliyet gösteriyor"
+        "MBG Games, bir GLINTR (Global Insourcing & Trading) markası, Kosova merkezli, dünya çapında faaliyet gösteriyor"
       ]
     ]
   },
@@ -99,6 +103,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "Nasıl oynamak istersin?",
+    "intro": "Önce kiminle oynayacağını, sonra sayıları ya da kelimeleri seç. Hepsi tek ekranda.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Tek başına",
+        "p": "Kendi hızında. En iyi skorların dünya ilk 20’sine girer."
+      },
+      {
+        "icon": "🌍",
+        "h": "Bir kişiyle",
+        "p": "Gerçek bir oyuncuyla canlı maç: ilk çözen kazanır."
+      },
+      {
+        "icon": "🤖",
+        "h": "Bilgisayarla",
+        "p": "Aynı bulmacada bilgisayarla yarış – internetsiz de olur.",
+        "levels": [
+          "Kolay",
+          "Orta",
+          "Zor"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Bir arkadaşa meydan oku",
+        "p": "Bir kod al, bir arkadaşına gönder ve kimin daha az denemeye ihtiyaç duyduğunu gör."
+      }
+    ],
+    "length": "Maçtan ya da yarıştan önce uzunluğu seçersin: 4 ile 8 arası rakam ya da harf.",
+    "alt": "MBG Puzzles ana ekranı: tek başına, bir kişiyle ya da bilgisayarla, sonra sayılar ya da kelimeler."
+  },
   "clues": {
     "title": "İpuçları nasıl çalışır",
     "intro": "Her denemeden sonra her harf ya da rakam bir renk alır.",
@@ -119,7 +156,7 @@
     "repeat": "Tekrar eden harfler ve rakamlar tek tek sayılır. Cevapta bir A varsa ve sen iki tane yazarsan, yalnızca biri yeşil ya da sarı olur."
   },
   "daily": {
-    "title": "Günün bulmacaları",
+    "title": "Günlük meydan okumalar",
     "lead": "Her gün bir günün sayısı ve her dilde bir günün kelimesi vardır. Herkes aynı bulmacayı alır, böylece sonuçlarını arkadaşların ve ailenle karşılaştırabilirsin.",
     "points": [
       "Günün sayısı 4 ila 8 rakamlı, günün kelimesi 4 ila 8 harflidir (Arapçada 4 ila 6). Uzunluklar her gün değişir, herkes için aynıdır.",
@@ -146,6 +183,10 @@
       {
         "h": "Reklamsız, sınırsız",
         "p": "Ücretsiz sürümde reklam da satın alma da yok. İstediğin kadar oyna."
+      },
+      {
+        "h": "Ne anlama geliyor?",
+        "p": "Kelime bulununca tek dokunuşla Vikisözlük’teki açıklaması açılır."
       },
       {
         "h": "İnternetsiz çalışır",
@@ -197,7 +238,7 @@
         "p": "Herkes için aynı günün bulmacası, evde ya da okulda her gün dostça bir yarışmaya dönüşür."
       }
     ],
-    "calm": "Sakin bir tasarım: reklam yok, sohbet yok. Sessiz ve odaklı bir ekran süresi."
+    "calm": "Sakin bir tasarım: reklam yok, takip yok. Sessiz ve odaklı bir ekran süresi."
   },
   "languages": {
     "title": "On bir dil",
@@ -221,12 +262,16 @@
       },
       {
         "q": "Gerçekten ücretsiz mi?",
-        "a": "Evet! MBG Puzzles artık Google Play’de. Android uygulamasının tam sürümü yaklaşık bir aylık lansman fırsatımız boyunca reklamsız ve sınırsız ücretsiz. Web önizlemesi de ücretsiz."
+        "a": "Evet! MBG Puzzles artık Google Play’de. Android uygulamasının tam sürümü şimdi ücretsiz, reklamsız ve sınırsız. Web önizlemesi de ücretsiz."
       },
       {
         "q": "Nereden indirebilirim?",
         "a_soon": "MBG Puzzles kapalı testi geçti ve Google tarafından inceleniyor; çok yakında Android telefon ve tabletler için Google Play’de olacak. O zamana kadar bu sitede tarayıcında oynayabilirsin. Henüz iPhone sürümü yok.",
         "a_live": "Android telefon ve tabletler için şimdi [Google Play](play)’den indir. iOS sürümünü hazırlıyoruz."
+      },
+      {
+        "q": "Başka bir kişiye ya da bilgisayara karşı oynayabilir miyim?",
+        "a": "Evet. Canlı maçta sen ve aynı oyunu, aynı uzunluğu seçen bir oyuncu aynı bulmacayı alırsınız; ilk çözen kazanır. Bir arkadaşına davet kodu da gönderebilir ya da internetsiz bile üç seviyede bilgisayarla yarışabilirsin. Bunların hepsi tarayıcı sürümünde de çalışır."
       },
       {
         "q": "Kelimeyi Bul, Wordle gibi mi?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "Çocuklar için uygun mu?",
-        "a": "Evet, yaklaşık 9 yaşından itibaren. Reklam, sohbet ya da sosyal ağ bağlantısı yok ve oyuncuyla ilgili hiçbir şey telefondan çıkmaz."
+        "a": "Evet, yaklaşık 9 yaşından itibaren. Reklam ya da sosyal ağ bağlantısı yok. Maçta diğer oyuncu yalnızca bir bayrak, deneme sayısını ve ipucu renklerini görür; adı ise yalnızca zaten dünya ilk 20 listesindeyse görünür."
       },
       {
         "q": "İnternet gerekir mi?",
-        "a": "Hayır. İki oyun ve günün bulmacaları internetsiz çalışır."
+        "a": "Tek başına oynamak ya da bilgisayarla yarışmak için gerekmez: iki oyun ve günlük meydan okumalar internetsiz çalışır. Yalnızca bir kişiyle yapılan maçlar ve dünya ilk 20 internet ister."
       },
       {
         "q": "Yardım ipuçları nasıl çalışır?",
@@ -255,11 +300,11 @@
       {
         "q": "Uygulama hangi verileri topluyor?",
         "a": "Hiçbirini. Hesap, reklam ya da analiz yok. İsimler, puanlar ve ayarlar telefonunda kalır. [Gizlilik politikasını](privacy) oku.",
-        "a_world": "Hiçbirini; sen seçmedikçe. Dünya ilk 20 listesi (16 yaşından itibaren) oyuncu adını, ülkeni ve en iyi puanlarını gösterir. MBG hesabı isteğe bağlıdır ve puanlarını her telefonda saklar. Reklam ya da analiz yok. [Gizlilik politikasını](privacy) oku."
+        "a_world": "Hiçbirini; sen seçmedikçe. Dünya ilk 20 listesi (16 yaşından itibaren) oyuncu adını, ülkeni ve en iyi puanlarını gösterir. MBG hesabı isteğe bağlıdır ve puanlarını her telefonda saklar. Reklam ya da analiz yok. Bir kişiyle oynadığında denemelerin, onları değerlendiren sunucumuza gönderilir. [Gizlilik politikasını](privacy) oku."
       },
       {
         "q": "MBG Puzzles’ı kim yapıyor?",
-        "a": "MBG – Merkur Beqiri Games, bağımsız geliştirici Merkur Beqiri’nin oyunları. MBG Kosova merkezlidir ve dünya çapında faaliyet gösterir: oyunlar her yerdeki oyuncular için, on bir dilde yapılmıştır. Soru ve fikirlerini [telefon](tel), [WhatsApp](whatsapp) ya da [e-posta](mailto) ile iletebilirsin."
+        "a": "MBG Games, bir GLINTR – Global Insourcing & Trading markası. GLINTR, 2009’da Merkur Beqiri tarafından kuruldu. MBG Games Kosova merkezlidir ve dünya çapında faaliyet gösterir: oyunlar her yerdeki oyuncular için, on bir dilde yapılmıştır. Soru ve fikirlerini [telefon](tel), [WhatsApp](whatsapp) ya da [e-posta](mailto) ile iletebilirsin."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Soruların ya da fikirlerin mi var?",
-    "text": "Bana yaz – her mesajı okuyorum.",
+    "text": "Bize yaz, her mesajı okuyoruz.",
     "email": "E-posta",
     "whatsapp": "WhatsApp",
     "phone": "Telefon",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles artık Google Play’de!",
     "p1": "Başarılı alfa testlerinin ardından Google, MBG Puzzles’ın yayımlanmasını onayladı. Uygulama artık Google Play’de 11 dilde mevcut: {langs}.",
-    "p2": "Android uygulamasının tam sürümünü bugün indir ve yaklaşık bir ay sürecek lansman fırsatımız boyunca reklamsız ve sınırsız ücretsiz oyna.",
+    "p2": "Android uygulamasının tam sürümünü bugün indir ve reklamsız, sınırsız ve ücretsiz oyna.",
     "p3": "Bu arada iOS sürümünü hazırlıyoruz. Sen de ilk oyunculardan ol ve zekânı konuştur!"
   }
 }

@@ -1,0 +1,1939 @@
+{
+  "_help": "Texts of mbggames.com/promoters/ in every language. {who} = the name of Who Am I? in that language. texts: a link to the MBG Puzzles page is added under each text; \"link\": \"whoami\" or \"home\" adds that link instead.",
+  "en": {
+    "nav": "Promoters",
+    "metaTitle": "Become a promoter of MBG Games – Videos, texts and ideas in 11 languages",
+    "metaDescription": "MBG Games is looking for promoters in eleven languages. Videos, pictures, a QR code and ready texts to share, and how to write to us.",
+    "eyebrow": "Promoters wanted · 11 languages",
+    "h1": "Bring our games to your language",
+    "lead": "MBG Puzzles and Who Am I? are free now, have no ads and are made for curious minds. What they need is people who make them known. If you know where the players of your language meet, we would like to hear from you.",
+    "whatsapp": "Write on WhatsApp",
+    "email": "Write an e-mail",
+    "seeMaterial": "See the material",
+    "message": "Hello, I would like to become a promoter of MBG Games.\nMy name: \nCountry and city: \nLanguage(s): \nWhere I would promote the games: ",
+    "early": {
+      "title": "Be one of our early-bird promoters",
+      "text": "MBG Games is at the beginning, and we are thinking big: eleven languages today, players all over the world tomorrow. Join now and help build a global games brand from its very first steps.",
+      "points": [
+        {
+          "h": "Founding promoter",
+          "p": "You carry this title from the start. If you like, we show your name and country on this page."
+        },
+        {
+          "h": "First choice for your language",
+          "p": "Later, some extra features will be paid or part of a subscription. Then we talk to our early promoters first about paid work for their language and country."
+        },
+        {
+          "h": "A say in what comes next",
+          "p": "You hear our news early and tell us which features, words and texts your players want."
+        },
+        {
+          "h": "Room to grow",
+          "p": "Every new country brings new tasks: groups, events, partners. Those who start with us can grow with us."
+        }
+      ]
+    },
+    "whyTitle": "Why join now",
+    "why": [
+      {
+        "h": "Easy to recommend",
+        "p": "The games are free now and have no ads. Your friends pay nothing, and they can try them in the browser before they install anything."
+      },
+      {
+        "h": "Everything is ready",
+        "p": "Videos, pictures, a QR code and texts to copy are on this page. You can start today."
+      },
+      {
+        "h": "Your language, your say",
+        "p": "You know the groups, the humour and the habits of your language. We listen to you about what works there, and about the words in the game."
+      }
+    ],
+    "promise": "To be open with you: there is no fixed payment today. If we agree to work together, the tasks and the payment are put in writing before you begin.",
+    "langTitle": "Languages we are looking for",
+    "langIntro": "We need promoters for every one of them, most of all for those spoken far from Kosovo.",
+    "whoTitle": "Who we are looking for",
+    "who": [
+      "People who run a page, a group or a channel",
+      "Language teachers and tutors",
+      "Students and puzzle fans with many contacts",
+      "Makers of short videos",
+      "Cafés, libraries, schools and clubs"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "h": "Write to us",
+        "p": "Tell us your name, your country, your language and where you would share the games."
+      },
+      {
+        "h": "We talk",
+        "p": "We answer you personally and agree on what you try first."
+      },
+      {
+        "h": "You share",
+        "p": "Use the material below, and say it in your own words."
+      },
+      {
+        "h": "Tell us what worked",
+        "p": "Send us a short note on what you posted and how people reacted. Then we plan the next step together."
+      }
+    ],
+    "materialTitle": "Material to download",
+    "materialIntro": "You may use all of this to promote MBG Games. Please do not change the logo or the characters.",
+    "video": {
+      "h": "Video, 43 seconds",
+      "p": "Professor Pip, Brummo and a little robot show both games of MBG Puzzles, a live match, the race with the computer and “Who Am I?”. Upright format for Reels, Shorts, TikTok and WhatsApp status."
+    },
+    "videoOther": "The video in other languages",
+    "videoNote": "",
+    "pictures": {
+      "post": "Picture for posts",
+      "characters": "Pip and Brummo",
+      "phone": "The game on a phone",
+      "icon": "MBG icon",
+      "qr": "QR code to mbggames.com"
+    },
+    "download": "Download",
+    "copy": "Copy",
+    "copied": "Copied",
+    "textsTitle": "Texts to copy",
+    "textsIntro": "Choose one and change it until it sounds like you. The link is already included.",
+    "texts": [
+      {
+        "for": "Friends and family",
+        "text": "Word of the day in 3 tries 🟩🟩🟩🟩🟩 Who can beat me tomorrow?"
+      },
+      {
+        "for": "One friend, as a duel",
+        "text": "I challenge you to a word duel. The first to solve it wins, the loser buys the coffee ☕"
+      },
+      {
+        "for": "Pages and groups",
+        "text": "Today's number and today's word are the same for everyone. How many tries do you need? Free, no ads."
+      },
+      {
+        "for": "Teachers",
+        "text": "A 5-minute vocabulary warm-up: a word of the day in 11 languages, with the meaning after every word. No ads, no sign-up."
+      },
+      {
+        "for": "Asking a group admin",
+        "text": "Hello, MBG Puzzles is a free word and number game with new puzzles every day in our language, without ads. Would one post a week fit your group? I will gladly follow your rules."
+      },
+      {
+        "for": "MBG Puzzles: With the computer",
+        "text": "How do you want to play? 🙂 Alone · 🌍 With a person · 🤖 With the computer · 🤝 Challenge a friend\n🤖 Race the computer on the same puzzle – it works without internet too."
+      },
+      {
+        "for": "Who Am I?",
+        "text": "Who Am I? Guess the person, animal or thing from clues, one hint at a time.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games is a brand of GLINTR – Global Insourcing & Trading LLC",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ideas that work",
+    "ideas": [
+      {
+        "h": "The word of yesterday",
+        "p": "Post yesterday's word with its meaning, and say that today's word is waiting."
+      },
+      {
+        "h": "A duel, not a favour",
+        "p": "Send a friend a challenge code from the app. People answer a challenge more gladly than a request to install something."
+      },
+      {
+        "h": "A match hour",
+        "p": "Agree on a fixed time with your group, for example 21:00, and play live against each other."
+      },
+      {
+        "h": "The first five minutes of class",
+        "p": "Start the lesson with the word of the day in the language you teach."
+      },
+      {
+        "h": "A QR code on the table",
+        "p": "Print the QR code for a café, a library or a waiting room."
+      },
+      {
+        "h": "A video of your own",
+        "p": "Post our video, or film yourself solving the number of the day."
+      }
+    ],
+    "rulesTitle": "Play fair",
+    "rules": [
+      "Say openly that you promote the games, above all if you are paid for it.",
+      "Post where people expect it and ask the group's admin first. No spam, no mass messages.",
+      "No bought or fake reviews, ratings or installs. Google Play forbids them.",
+      "Promise only what we have announced: no prices, prizes or dates of your own."
+    ],
+    "contactTitle": "Shall we talk?",
+    "contactText": "Write in your own language or in English, by WhatsApp or e-mail.",
+    "whoamiMaterial": {
+      "animation": "Animation",
+      "picture": "Picture",
+      "icon": "Icon"
+    }
+  },
+  "sq": {
+    "nav": "Promotorët",
+    "metaTitle": "Bëhu promotor i MBG Games – Video, tekste dhe ide në 11 gjuhë",
+    "metaDescription": "MBG Games kërkon promotorë në njëmbëdhjetë gjuhë. Video, fotografi, kod QR dhe tekste gati për shpërndarje, dhe si të na shkruash.",
+    "eyebrow": "Kërkojmë promotorë · 11 gjuhë",
+    "h1": "Sjelli lojërat tona në gjuhën tënde",
+    "lead": "MBG Puzzles dhe Kush jam unë? janë falas tani, pa reklama, të bëra për mendje kureshtare. U duhen njerëz që i bëjnë të njohura. Nëse e di ku takohen lojtarët e gjuhës sate, na shkruaj.",
+    "whatsapp": "Shkruaj në WhatsApp",
+    "email": "Shkruaj e-mail",
+    "seeMaterial": "Shih materialet",
+    "message": "Përshëndetje, dëshiroj të bëhem promotor i MBG Games.\nEmri im: \nShteti dhe qyteti: \nGjuha (gjuhët): \nKu do t’i promovoja lojërat: ",
+    "early": {
+      "title": "Bëhu ndër promotorët tanë të parë",
+      "text": "MBG Games është në fillim dhe mendon në shkallë të gjerë: sot njëmbëdhjetë gjuhë, nesër lojtarë në mbarë botën. Bashkohu tani dhe ndihmo të ndërtojmë një markë globale lojërash që nga hapat e parë.",
+      "points": [
+        {
+          "h": "Promotor themelues",
+          "p": "E mban këtë titull që nga fillimi. Nëse dëshiron, emrin dhe shtetin tënd i shfaqim në këtë faqe."
+        },
+        {
+          "h": "Përparësi për gjuhën tënde",
+          "p": "Më vonë, disa veçori shtesë do të jenë me pagesë ose me abonim. Atëherë për punë të paguar në gjuhën dhe shtetin e tyre flasim së pari me promotorët e hershëm."
+        },
+        {
+          "h": "Fjala jote për atë që vjen",
+          "p": "Lajmet tona i merr herët dhe na tregon cilat veçori, fjalë dhe tekste i duan lojtarët e tu."
+        },
+        {
+          "h": "Hapësirë për t’u rritur",
+          "p": "Çdo shtet i ri sjell detyra të reja: grupe, ngjarje, partnerë. Kush fillon me ne, mund të rritet me ne."
+        }
+      ]
+    },
+    "whyTitle": "Pse të na bashkohesh tani",
+    "why": [
+      {
+        "h": "Lehtë për t’u rekomanduar",
+        "p": "Lojërat janë falas tani dhe pa reklama. Miqtë e tu nuk paguajnë asgjë dhe mund t’i provojnë në shfletues para se të instalojnë diçka."
+      },
+      {
+        "h": "Gjithçka është gati",
+        "p": "Videot, fotografitë, kodi QR dhe tekstet për kopjim janë në këtë faqe. Mund të fillosh sot."
+      },
+      {
+        "h": "Gjuha jote, fjala jote",
+        "p": "Ti i njeh grupet, humorin dhe zakonet e gjuhës sate. Të dëgjojmë për atë që funksionon atje dhe për fjalët në lojë."
+      }
+    ],
+    "promise": "Që të jemi të hapur: sot nuk ka pagesë të caktuar. Nëse merremi vesh për bashkëpunim, detyrat dhe pagesa vihen me shkrim para se të fillosh.",
+    "langTitle": "Gjuhët që kërkojmë",
+    "langIntro": "Na duhen promotorë për secilën prej tyre, sidomos për ato që fliten larg Kosovës.",
+    "whoTitle": "Kë kërkojmë",
+    "who": [
+      "Njerëz që drejtojnë një faqe, grup a kanal",
+      "Mësues dhe instruktorë gjuhësh",
+      "Studentë dhe adhurues të enigmave me shumë kontakte",
+      "Krijues videosh të shkurtra",
+      "Kafene, biblioteka, shkolla dhe klube"
+    ],
+    "stepsTitle": "Si funksionon",
+    "steps": [
+      {
+        "h": "Na shkruaj",
+        "p": "Na trego emrin, shtetin, gjuhën dhe ku do t’i shpërndaje lojërat."
+      },
+      {
+        "h": "Bisedojmë",
+        "p": "Të përgjigjemi personalisht dhe merremi vesh çfarë provon së pari."
+      },
+      {
+        "h": "Shpërndaj",
+        "p": "Përdori materialet më poshtë dhe thuaji me fjalët e tua."
+      },
+      {
+        "h": "Na trego çfarë funksionoi",
+        "p": "Na shkruaj shkurt çfarë postove dhe si reaguan njerëzit. Pastaj e planifikojmë bashkë hapin tjetër."
+      }
+    ],
+    "materialTitle": "Materiale për shkarkim",
+    "materialIntro": "Të gjitha këto mund t’i përdorësh për të promovuar MBG Games. Të lutemi mos i ndrysho logon dhe personazhet.",
+    "video": {
+      "h": "Video, 43 sekonda",
+      "p": "Profesor Pip, Brummo dhe një robot i vogël tregojnë të dyja lojërat e MBG Puzzles, një ndeshje live, garën me kompjuterin dhe “Kush jam unë?”. Format vertikal për Reels, Shorts, TikTok dhe statusin në WhatsApp."
+    },
+    "videoOther": "Videoja në gjuhë të tjera",
+    "videoNote": "",
+    "pictures": {
+      "post": "Fotografi për postime",
+      "characters": "Pip dhe Brummo",
+      "phone": "Loja në telefon",
+      "icon": "Ikona MBG",
+      "qr": "Kod QR për mbggames.com"
+    },
+    "download": "Shkarko",
+    "copy": "Kopjo",
+    "copied": "U kopjua",
+    "textsTitle": "Tekste për kopjim",
+    "textsIntro": "Zgjidh njërin dhe ndryshoje derisa të tingëllojë si ti. Lidhja është brenda.",
+    "texts": [
+      {
+        "for": "Miqtë dhe familja",
+        "text": "Fjala e ditës me 3 prova 🟩🟩🟩🟩🟩 Kush më mund nesër?"
+      },
+      {
+        "for": "Një mik, si duel",
+        "text": "Të sfidoj në një duel fjalësh. Fiton kush e gjen i pari, humbësi e paguan kafen ☕"
+      },
+      {
+        "for": "Faqe dhe grupe",
+        "text": "Numri dhe fjala e sotme janë të njëjta për të gjithë. Sa prova të duhen? Falas, pa reklama."
+      },
+      {
+        "for": "Mësuesit",
+        "text": "Ngrohje 5-minutëshe me fjalor: fjala e ditës në 11 gjuhë, me kuptimin pas çdo fjale. Pa reklama, pa regjistrim."
+      },
+      {
+        "for": "Pyetje për administratorin e grupit",
+        "text": "Përshëndetje, MBG Puzzles është lojë falas me fjalë dhe numra, me enigma të reja çdo ditë në gjuhën tonë, pa reklama. A do t’i përshtatej grupit një postim në javë? Me kënaqësi i respektoj rregullat tuaja."
+      },
+      {
+        "for": "MBG Puzzles: Me kompjuterin",
+        "text": "Si do të luash? 🙂 Vetëm · 🌍 Me një njeri · 🤖 Me kompjuterin · 🤝 Sfido një shok\n🤖 Garë me kompjuterin në të njëjtën enigmë – edhe pa internet."
+      },
+      {
+        "for": "Kush jam unë?",
+        "text": "Kush jam unë? Gjej personin, kafshën ose sendin nga ndihmat, një sugjerim në një kohë.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games është markë e GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ide që funksionojnë",
+    "ideas": [
+      {
+        "h": "Fjala e djeshme",
+        "p": "Posto fjalën e djeshme me kuptimin e saj dhe thuaj se fjala e sotme po pret."
+      },
+      {
+        "h": "Duel, jo nder",
+        "p": "Dërgoji një miku një kod sfide nga aplikacioni. Njerëzit i përgjigjen sfidës më me dëshirë sesa kërkesës për të instaluar diçka."
+      },
+      {
+        "h": "Ora e ndeshjeve",
+        "p": "Cakto një orë me grupin, për shembull 21:00, dhe luani drejtpërdrejt kundër njëri-tjetrit."
+      },
+      {
+        "h": "Pesë minutat e para të mësimit",
+        "p": "Fillo orën me fjalën e ditës në gjuhën që jep mësim."
+      },
+      {
+        "h": "Kod QR në tavolinë",
+        "p": "Shtype kodin QR për një kafene, bibliotekë ose sallë pritjeje."
+      },
+      {
+        "h": "Video jote",
+        "p": "Posto videon tonë, ose filmo veten duke e zgjidhur numrin e ditës."
+      }
+    ],
+    "rulesTitle": "Luaj ndershëm",
+    "rules": [
+      "Thuaj hapur që i promovon lojërat, sidomos nëse paguhesh për këtë.",
+      "Posto aty ku njerëzit e presin dhe pyet së pari administratorin e grupit. Pa spam, pa mesazhe masive.",
+      "Pa vlerësime, komente a instalime të blera ose të rreme. Google Play i ndalon.",
+      "Premto vetëm atë që kemi njoftuar: jo çmime, shpërblime a data të tuat."
+    ],
+    "contactTitle": "A bisedojmë?",
+    "contactText": "Shkruaj në gjuhën tënde ose në anglisht, në WhatsApp ose me e-mail.",
+    "whoamiMaterial": {
+      "animation": "Animacion",
+      "picture": "Fotografi",
+      "icon": "Ikonë"
+    }
+  },
+  "bs": {
+    "nav": "Promotori",
+    "metaTitle": "Postani promotor MBG Games – Videi, tekstovi i ideje na 11 jezika",
+    "metaDescription": "MBG Games traži promotore na jedanaest jezika. Videi, slike, QR kod i gotovi tekstovi za dijeljenje, i kako da nam pišeš.",
+    "eyebrow": "Tražimo promotore · 11 jezika",
+    "h1": "Donesi naše igre na svoj jezik",
+    "lead": "MBG Puzzles i Ko sam ja? sada su besplatne, bez reklama i napravljene za radoznale. Trebaju im ljudi koji će ih predstaviti drugima. Ako znaš gdje se okupljaju igrači tvog jezika, javi nam se.",
+    "whatsapp": "Piši na WhatsApp",
+    "email": "Pošalji e-mail",
+    "seeMaterial": "Pogledaj materijale",
+    "message": "Pozdrav, želim postati promotor MBG Games.\nMoje ime: \nDržava i grad: \nJezik (jezici): \nGdje bih promovisao/la igre: ",
+    "early": {
+      "title": "Budi među našim prvim promotorima",
+      "text": "MBG Games je na početku i razmišlja globalno: danas jedanaest jezika, sutra igrači širom svijeta. Pridruži se sada i pomozi da od prvih koraka gradimo globalni brend igara.",
+      "points": [
+        {
+          "h": "Promotor osnivač",
+          "p": "Ovu titulu nosiš od početka. Ako želiš, na ovoj stranici prikazujemo tvoje ime i državu."
+        },
+        {
+          "h": "Prednost za tvoj jezik",
+          "p": "Kasnije će se neke dodatne funkcije plaćati ili biti dio pretplate. Tada o plaćenom radu za njihov jezik i državu prvo razgovaramo s ranim promotorima."
+        },
+        {
+          "h": "Tvoja riječ o onome što slijedi",
+          "p": "Naše novosti saznaješ rano i govoriš nam koje funkcije, riječi i tekstove tvoji igrači žele."
+        },
+        {
+          "h": "Prostor za rast",
+          "p": "Svaka nova država donosi nove zadatke: grupe, događaje, partnere. Ko počne s nama, može rasti s nama."
+        }
+      ]
+    },
+    "whyTitle": "Zašto se pridružiti sada",
+    "why": [
+      {
+        "h": "Lako ih je preporučiti",
+        "p": "Igre su sada besplatne i bez reklama. Tvoji prijatelji ne plaćaju ništa i mogu ih isprobati u pregledniku prije instalacije."
+      },
+      {
+        "h": "Sve je spremno",
+        "p": "Videi, slike, QR kod i tekstovi za kopiranje su na ovoj stranici. Možeš početi danas."
+      },
+      {
+        "h": "Tvoj jezik, tvoja riječ",
+        "p": "Ti poznaješ grupe, humor i navike svog jezika. Slušamo te o tome šta tamo uspijeva i o riječima u igri."
+      }
+    ],
+    "promise": "Da budemo otvoreni: danas nema utvrđene plaće. Ako se dogovorimo o saradnji, zadaci i plaćanje se utvrđuju pismeno prije nego što počneš.",
+    "langTitle": "Jezici koje tražimo",
+    "langIntro": "Trebamo promotore za svaki od njih, a najviše za one koji se govore daleko od Kosova.",
+    "whoTitle": "Koga tražimo",
+    "who": [
+      "Ljude koji vode stranicu, grupu ili kanal",
+      "Nastavnike i instruktore jezika",
+      "Studente i ljubitelje zagonetki s mnogo kontakata",
+      "Autore kratkih videa",
+      "Kafiće, biblioteke, škole i klubove"
+    ],
+    "stepsTitle": "Kako to ide",
+    "steps": [
+      {
+        "h": "Piši nam",
+        "p": "Reci nam svoje ime, državu, jezik i gdje bi dijelio/la igre."
+      },
+      {
+        "h": "Razgovaramo",
+        "p": "Odgovaramo ti lično i dogovaramo šta ćeš prvo isprobati."
+      },
+      {
+        "h": "Ti dijeliš",
+        "p": "Koristi materijale ispod i reci to svojim riječima."
+      },
+      {
+        "h": "Javi šta je uspjelo",
+        "p": "Pošalji nam kratku poruku o tome šta si objavio/la i kako su ljudi reagovali. Onda zajedno planiramo sljedeći korak."
+      }
+    ],
+    "materialTitle": "Materijali za preuzimanje",
+    "materialIntro": "Sve ovo smiješ koristiti za promociju MBG Games. Molimo te da ne mijenjaš logo ni likove.",
+    "video": {
+      "h": "Video, 43 sekunde",
+      "p": "Profesor Pip, Brummo i mali robot pokazuju obje igre iz MBG Puzzles, meč uživo, utrku s kompjuterom i igru „Ko sam ja?“. Uspravan format za Reels, Shorts, TikTok i WhatsApp status."
+    },
+    "videoOther": "Video na drugim jezicima",
+    "videoNote": "",
+    "pictures": {
+      "post": "Slika za objave",
+      "characters": "Pip i Brummo",
+      "phone": "Igra na telefonu",
+      "icon": "MBG ikona",
+      "qr": "QR kod za mbggames.com"
+    },
+    "download": "Preuzmi",
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "textsTitle": "Tekstovi za kopiranje",
+    "textsIntro": "Izaberi jedan i mijenjaj ga dok ne zvuči kao ti. Link je već uključen.",
+    "texts": [
+      {
+        "for": "Prijatelji i porodica",
+        "text": "Riječ dana iz 3 pokušaja 🟩🟩🟩🟩🟩 Ko me može pobijediti sutra?"
+      },
+      {
+        "for": "Jedan prijatelj, kao dvoboj",
+        "text": "Izazivam te na dvoboj riječima. Pobjeđuje ko prvi riješi, a gubitnik časti kafom ☕"
+      },
+      {
+        "for": "Stranice i grupe",
+        "text": "Današnji broj i današnja riječ isti su za sve. Koliko pokušaja ti treba? Besplatno, bez reklama."
+      },
+      {
+        "for": "Nastavnici",
+        "text": "Petominutno zagrijavanje uz riječi: riječ dana na 11 jezika, sa značenjem poslije svake riječi. Bez reklama, bez registracije."
+      },
+      {
+        "for": "Pitanje za administratora grupe",
+        "text": "Pozdrav, MBG Puzzles je besplatna igra s riječima i brojevima, s novim zagonetkama svaki dan na našem jeziku, bez reklama. Da li bi jedna objava sedmično odgovarala vašoj grupi? Rado ću poštovati vaša pravila."
+      },
+      {
+        "for": "MBG Puzzles: S računarom",
+        "text": "Kako želiš igrati? 🙂 Sam · 🌍 S osobom · 🤖 S računarom · 🤝 Izazovi prijatelja\n🤖 Utrka s računarom na istoj zagonetki – i bez interneta."
+      },
+      {
+        "for": "Ko sam ja?",
+        "text": "Ko sam ja? Pogodi osobu, životinju ili stvar po tragovima, nagovještaj po nagovještaj.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games je brend kompanije GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ideje koje uspijevaju",
+    "ideas": [
+      {
+        "h": "Jučerašnja riječ",
+        "p": "Objavi jučerašnju riječ s njenim značenjem i reci da današnja čeka."
+      },
+      {
+        "h": "Dvoboj, a ne usluga",
+        "p": "Pošalji prijatelju kod za izazov iz aplikacije. Ljudi radije odgovaraju na izazov nego na molbu da nešto instaliraju."
+      },
+      {
+        "h": "Sat za mečeve",
+        "p": "Dogovori s grupom stalno vrijeme, na primjer 21:00, i igrajte uživo jedni protiv drugih."
+      },
+      {
+        "h": "Prvih pet minuta časa",
+        "p": "Počni čas riječju dana na jeziku koji predaješ."
+      },
+      {
+        "h": "QR kod na stolu",
+        "p": "Odštampaj QR kod za kafić, biblioteku ili čekaonicu."
+      },
+      {
+        "h": "Tvoj vlastiti video",
+        "p": "Objavi naš video ili snimi sebe kako rješavaš broj dana."
+      }
+    ],
+    "rulesTitle": "Igraj pošteno",
+    "rules": [
+      "Otvoreno reci da promovišeš igre, posebno ako si za to plaćen/a.",
+      "Objavljuj tamo gdje ljudi to očekuju i prvo pitaj administratora grupe. Bez spama i masovnih poruka.",
+      "Bez kupljenih ili lažnih recenzija, ocjena i instalacija. Google Play ih zabranjuje.",
+      "Obećavaj samo ono što smo mi objavili: bez vlastitih cijena, nagrada i datuma."
+    ],
+    "contactTitle": "Hoćemo li razgovarati?",
+    "contactText": "Piši na svom jeziku ili na engleskom, na WhatsApp ili e-mailom.",
+    "whoamiMaterial": {
+      "animation": "Animacija",
+      "picture": "Slika",
+      "icon": "Ikona"
+    }
+  },
+  "de": {
+    "nav": "Promoter",
+    "metaTitle": "Promoter für MBG Games werden – Videos, Texte und Ideen in 11 Sprachen",
+    "metaDescription": "MBG Games sucht Promoter in elf Sprachen. Videos, Bilder, ein QR-Code und fertige Texte zum Teilen, und wie du uns schreibst.",
+    "eyebrow": "Promoter gesucht · 11 Sprachen",
+    "h1": "Bring unsere Spiele in deine Sprache",
+    "lead": "MBG Puzzles und Wer bin ich? sind jetzt kostenlos, ohne Werbung und für neugierige Köpfe gemacht. Was ihnen fehlt, sind Menschen, die sie bekannt machen. Wenn du weißt, wo sich die Spieler deiner Sprache treffen, melde dich bei uns.",
+    "whatsapp": "Per WhatsApp schreiben",
+    "email": "E-Mail schreiben",
+    "seeMaterial": "Zum Material",
+    "message": "Hallo, ich möchte Promoter für MBG Games werden.\nMein Name: \nLand und Stadt: \nSprache(n): \nWo ich die Spiele bekannt machen würde: ",
+    "early": {
+      "title": "Sei bei den ersten Promotern dabei",
+      "text": "MBG Games steht am Anfang und denkt groß: heute elf Sprachen, morgen Spieler auf der ganzen Welt. Mach jetzt mit und hilf, eine globale Spielemarke von den ersten Schritten an aufzubauen.",
+      "points": [
+        {
+          "h": "Gründungs-Promoter",
+          "p": "Diesen Titel trägst du von Anfang an. Wenn du magst, zeigen wir deinen Namen und dein Land auf dieser Seite."
+        },
+        {
+          "h": "Erste Wahl für deine Sprache",
+          "p": "Später werden einige Zusatzfunktionen kostenpflichtig oder Teil eines Abos sein. Dann sprechen wir über bezahlte Arbeit für eine Sprache und ein Land zuerst mit unseren frühen Promotern."
+        },
+        {
+          "h": "Mitreden, was als Nächstes kommt",
+          "p": "Du erfährst Neues früh und sagst uns, welche Funktionen, Wörter und Texte sich deine Spieler wünschen."
+        },
+        {
+          "h": "Raum zum Wachsen",
+          "p": "Jedes neue Land bringt neue Aufgaben: Gruppen, Events, Partner. Wer mit uns anfängt, kann mit uns wachsen."
+        }
+      ]
+    },
+    "whyTitle": "Warum jetzt mitmachen",
+    "why": [
+      {
+        "h": "Leicht zu empfehlen",
+        "p": "Die Spiele sind jetzt kostenlos und ohne Werbung. Deine Freunde zahlen nichts und können sie im Browser ausprobieren, bevor sie etwas installieren."
+      },
+      {
+        "h": "Alles ist fertig",
+        "p": "Videos, Bilder, ein QR-Code und Texte zum Kopieren stehen auf dieser Seite. Du kannst heute anfangen."
+      },
+      {
+        "h": "Deine Sprache, deine Stimme",
+        "p": "Du kennst die Gruppen, den Humor und die Gewohnheiten deiner Sprache. Wir hören auf dich, was dort ankommt und welche Wörter ins Spiel passen."
+      }
+    ],
+    "promise": "Ganz offen: Heute gibt es keine feste Bezahlung. Wenn wir eine Zusammenarbeit vereinbaren, halten wir Aufgaben und Bezahlung schriftlich fest, bevor du beginnst.",
+    "langTitle": "Diese Sprachen suchen wir",
+    "langIntro": "Wir brauchen Promoter für jede davon, vor allem für jene, die weit weg vom Kosovo gesprochen werden.",
+    "whoTitle": "Wen wir suchen",
+    "who": [
+      "Menschen mit einer Seite, einer Gruppe oder einem Kanal",
+      "Sprachlehrkräfte und Nachhilfe",
+      "Studierende und Rätselfans mit vielen Kontakten",
+      "Leute, die kurze Videos machen",
+      "Cafés, Bibliotheken, Schulen und Vereine"
+    ],
+    "stepsTitle": "So läuft es ab",
+    "steps": [
+      {
+        "h": "Schreib uns",
+        "p": "Nenne uns deinen Namen, dein Land, deine Sprache und wo du die Spiele teilen würdest."
+      },
+      {
+        "h": "Wir sprechen",
+        "p": "Wir antworten dir persönlich und vereinbaren, was du zuerst ausprobierst."
+      },
+      {
+        "h": "Du teilst",
+        "p": "Nimm das Material unten und sag es mit deinen eigenen Worten."
+      },
+      {
+        "h": "Erzähl uns, was ankam",
+        "p": "Schreib uns kurz, was du gepostet hast und wie die Leute reagiert haben. Dann planen wir gemeinsam den nächsten Schritt."
+      }
+    ],
+    "materialTitle": "Material zum Herunterladen",
+    "materialIntro": "All das darfst du nutzen, um MBG Games bekannt zu machen. Bitte verändere das Logo und die Figuren nicht.",
+    "video": {
+      "h": "Video, 43 Sekunden",
+      "p": "Professor Pip, Brummo und ein kleiner Roboter zeigen beide Spiele von MBG Puzzles, ein Live-Duell, das Rennen mit dem Computer und „Wer bin ich?“. Hochformat für Reels, Shorts, TikTok und den WhatsApp-Status."
+    },
+    "videoOther": "Das Video in anderen Sprachen",
+    "videoNote": "",
+    "pictures": {
+      "post": "Bild für Beiträge",
+      "characters": "Pip und Brummo",
+      "phone": "Das Spiel auf dem Handy",
+      "icon": "MBG-Symbol",
+      "qr": "QR-Code zu mbggames.com"
+    },
+    "download": "Herunterladen",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "textsTitle": "Texte zum Kopieren",
+    "textsIntro": "Such dir einen aus und ändere ihn, bis er nach dir klingt. Der Link ist schon dabei.",
+    "texts": [
+      {
+        "for": "Freunde und Familie",
+        "text": "Wort des Tages in 3 Versuchen 🟩🟩🟩🟩🟩 Wer schlägt mich morgen?"
+      },
+      {
+        "for": "Ein Freund, als Duell",
+        "text": "Ich fordere dich zum Wortduell heraus. Wer zuerst löst, gewinnt, und wer verliert, zahlt den Kaffee ☕"
+      },
+      {
+        "for": "Seiten und Gruppen",
+        "text": "Die Zahl und das Wort von heute sind für alle gleich. Wie viele Versuche brauchst du? Kostenlos, ohne Werbung."
+      },
+      {
+        "for": "Lehrkräfte",
+        "text": "Fünf Minuten Wortschatz zum Aufwärmen: ein Wort des Tages in 11 Sprachen, mit der Bedeutung nach jedem Wort. Ohne Werbung, ohne Anmeldung."
+      },
+      {
+        "for": "Anfrage an die Gruppenleitung",
+        "text": "Hallo, MBG Puzzles ist ein kostenloses Wort- und Zahlenspiel mit täglich neuen Rätseln in unserer Sprache, ohne Werbung. Würde ein Beitrag pro Woche in eure Gruppe passen? Ich halte mich gern an eure Regeln."
+      },
+      {
+        "for": "MBG Puzzles: Mit dem Computer",
+        "text": "Wie willst du spielen? 🙂 Allein · 🌍 Mit einem Menschen · 🤖 Mit dem Computer · 🤝 Einen Freund herausfordern\n🤖 Wettlauf mit dem Computer beim selben Rätsel – auch ohne Internet."
+      },
+      {
+        "for": "Wer bin ich?",
+        "text": "Wer bin ich? Errate die Person, das Tier oder das Ding anhand von Hinweisen, einen Tipp nach dem anderen.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games ist eine Marke von GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ideen, die ankommen",
+    "ideas": [
+      {
+        "h": "Das Wort von gestern",
+        "p": "Poste das Wort von gestern mit seiner Bedeutung und sag, dass das heutige wartet."
+      },
+      {
+        "h": "Ein Duell statt einer Bitte",
+        "p": "Schick einem Freund einen Duell-Code aus der App. Auf eine Herausforderung antwortet man lieber als auf die Bitte, etwas zu installieren."
+      },
+      {
+        "h": "Eine feste Spielstunde",
+        "p": "Mach mit deiner Gruppe eine Uhrzeit aus, zum Beispiel 21:00, und spielt live gegeneinander."
+      },
+      {
+        "h": "Die ersten fünf Minuten im Unterricht",
+        "p": "Beginne die Stunde mit dem Wort des Tages in der Sprache, die du unterrichtest."
+      },
+      {
+        "h": "Ein QR-Code auf dem Tisch",
+        "p": "Druck den QR-Code für ein Café, eine Bibliothek oder ein Wartezimmer aus."
+      },
+      {
+        "h": "Dein eigenes Video",
+        "p": "Poste unser Video oder filme dich dabei, wie du die Zahl des Tages löst."
+      }
+    ],
+    "rulesTitle": "Fair spielen",
+    "rules": [
+      "Sag offen, dass du für die Spiele wirbst, vor allem, wenn du dafür bezahlt wirst.",
+      "Poste dort, wo man es erwartet, und frag zuerst die Gruppenleitung. Kein Spam, keine Massennachrichten.",
+      "Keine gekauften oder falschen Bewertungen und Installationen. Google Play verbietet sie.",
+      "Versprich nur, was wir angekündigt haben: keine eigenen Preise, Gewinne oder Termine."
+    ],
+    "contactTitle": "Wollen wir reden?",
+    "contactText": "Schreib in deiner Sprache oder auf Englisch, per WhatsApp oder E-Mail.",
+    "whoamiMaterial": {
+      "animation": "Animation",
+      "picture": "Bild",
+      "icon": "Symbol"
+    }
+  },
+  "es": {
+    "nav": "Promotores",
+    "metaTitle": "Hazte promotor de MBG Games – Vídeos, textos e ideas en 11 idiomas",
+    "metaDescription": "MBG Games busca promotores en once idiomas. Vídeos, imágenes, un código QR y textos listos para compartir, y cómo escribirnos.",
+    "eyebrow": "Buscamos promotores · 11 idiomas",
+    "h1": "Lleva nuestros juegos a tu idioma",
+    "lead": "MBG Puzzles y ¿Quién soy? son gratis ahora, no tienen anuncios y están hechos para mentes curiosas. Lo que necesitan es gente que los dé a conocer. Si sabes dónde se reúnen los jugadores de tu idioma, queremos hablar contigo.",
+    "whatsapp": "Escribir por WhatsApp",
+    "email": "Enviar un correo",
+    "seeMaterial": "Ver el material",
+    "message": "Hola, me gustaría ser promotor de MBG Games.\nMi nombre: \nPaís y ciudad: \nIdioma(s): \nDónde promocionaría los juegos: ",
+    "early": {
+      "title": "Sé de los primeros promotores",
+      "text": "MBG Games está empezando y piensa a lo grande: hoy once idiomas, mañana jugadores en todo el mundo. Únete ahora y ayuda a construir una marca global de juegos desde sus primeros pasos.",
+      "points": [
+        {
+          "h": "Promotor fundador",
+          "p": "Llevas este título desde el principio. Si quieres, mostramos tu nombre y tu país en esta página."
+        },
+        {
+          "h": "Prioridad para tu idioma",
+          "p": "Más adelante, algunas funciones extra serán de pago o por suscripción. Entonces hablaremos primero con nuestros primeros promotores sobre trabajo pagado para su idioma y su país."
+        },
+        {
+          "h": "Tu opinión sobre lo que viene",
+          "p": "Te enteras pronto de las novedades y nos dices qué funciones, palabras y textos quieren tus jugadores."
+        },
+        {
+          "h": "Espacio para crecer",
+          "p": "Cada país nuevo trae tareas nuevas: grupos, eventos, socios. Quien empieza con nosotros puede crecer con nosotros."
+        }
+      ]
+    },
+    "whyTitle": "Por qué unirte ahora",
+    "why": [
+      {
+        "h": "Fáciles de recomendar",
+        "p": "Los juegos son gratis ahora y no tienen anuncios. Tus amigos no pagan nada y pueden probarlos en el navegador antes de instalar nada."
+      },
+      {
+        "h": "Todo está listo",
+        "p": "En esta página tienes vídeos, imágenes, un código QR y textos para copiar. Puedes empezar hoy."
+      },
+      {
+        "h": "Tu idioma, tu voz",
+        "p": "Conoces los grupos, el humor y las costumbres de tu idioma. Te escuchamos sobre lo que funciona allí y sobre las palabras del juego."
+      }
+    ],
+    "promise": "Para ser claros: hoy no hay un pago fijo. Si acordamos colaborar, las tareas y el pago se ponen por escrito antes de que empieces.",
+    "langTitle": "Idiomas que buscamos",
+    "langIntro": "Necesitamos promotores para todos, sobre todo para los que se hablan lejos de Kosovo.",
+    "whoTitle": "A quién buscamos",
+    "who": [
+      "Personas que llevan una página, un grupo o un canal",
+      "Profesores de idiomas y tutores",
+      "Estudiantes y aficionados a los puzles con muchos contactos",
+      "Creadores de vídeos cortos",
+      "Cafés, bibliotecas, escuelas y clubes"
+    ],
+    "stepsTitle": "Cómo funciona",
+    "steps": [
+      {
+        "h": "Escríbenos",
+        "p": "Dinos tu nombre, tu país, tu idioma y dónde compartirías los juegos."
+      },
+      {
+        "h": "Hablamos",
+        "p": "Te respondemos personalmente y acordamos qué pruebas primero."
+      },
+      {
+        "h": "Compartes",
+        "p": "Usa el material de abajo y dilo con tus propias palabras."
+      },
+      {
+        "h": "Cuéntanos qué funcionó",
+        "p": "Envíanos una nota breve sobre lo que publicaste y cómo reaccionó la gente. Después planeamos juntos el siguiente paso."
+      }
+    ],
+    "materialTitle": "Material para descargar",
+    "materialIntro": "Puedes usar todo esto para promocionar MBG Games. Por favor, no cambies el logotipo ni los personajes.",
+    "video": {
+      "h": "Vídeo de 43 segundos",
+      "p": "El profesor Pip, Brummo y un pequeño robot muestran los dos juegos de MBG Puzzles, una partida en vivo, la carrera con el ordenador y «¿Quién soy?». Formato vertical para Reels, Shorts, TikTok y el estado de WhatsApp."
+    },
+    "videoOther": "El vídeo en otros idiomas",
+    "videoNote": "",
+    "pictures": {
+      "post": "Imagen para publicaciones",
+      "characters": "Pip y Brummo",
+      "phone": "El juego en un teléfono",
+      "icon": "Icono de MBG",
+      "qr": "Código QR a mbggames.com"
+    },
+    "download": "Descargar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "textsTitle": "Textos para copiar",
+    "textsIntro": "Elige uno y cámbialo hasta que suene a ti. El enlace ya está incluido.",
+    "texts": [
+      {
+        "for": "Amigos y familia",
+        "text": "Palabra del día en 3 intentos 🟩🟩🟩🟩🟩 ¿Quién me gana mañana?"
+      },
+      {
+        "for": "A un amigo, como duelo",
+        "text": "Te reto a un duelo de palabras. Gana quien lo resuelva primero, y quien pierda paga el café ☕"
+      },
+      {
+        "for": "Páginas y grupos",
+        "text": "El número y la palabra de hoy son los mismos para todos. ¿Cuántos intentos necesitas? Gratis, sin anuncios."
+      },
+      {
+        "for": "Profesores",
+        "text": "Cinco minutos de vocabulario para empezar la clase: una palabra del día en 11 idiomas, con el significado después de cada palabra. Sin anuncios y sin registro."
+      },
+      {
+        "for": "Para pedir permiso al administrador",
+        "text": "Hola, MBG Puzzles es un juego gratuito de palabras y números con puzles nuevos cada día en nuestro idioma, sin anuncios. ¿Encajaría una publicación por semana en el grupo? Con gusto seguiré las normas."
+      },
+      {
+        "for": "MBG Puzzles: Con el ordenador",
+        "text": "¿Cómo quieres jugar? 🙂 Solo · 🌍 Con una persona · 🤖 Con el ordenador · 🤝 Reta a un amigo\n🤖 Compite con el ordenador en el mismo acertijo, también sin internet."
+      },
+      {
+        "for": "¿Quién soy?",
+        "text": "¿Quién soy? Adivina la persona, el animal o la cosa a partir de pistas, una a una.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games es una marca de GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ideas que funcionan",
+    "ideas": [
+      {
+        "h": "La palabra de ayer",
+        "p": "Publica la palabra de ayer con su significado y di que la de hoy está esperando."
+      },
+      {
+        "h": "Un duelo, no un favor",
+        "p": "Envía a un amigo un código de reto desde la aplicación. La gente responde mejor a un reto que a la petición de instalar algo."
+      },
+      {
+        "h": "La hora de las partidas",
+        "p": "Acuerda con tu grupo una hora fija, por ejemplo las 21:00, y jugad en vivo unos contra otros."
+      },
+      {
+        "h": "Los primeros cinco minutos de clase",
+        "p": "Empieza la clase con la palabra del día en el idioma que enseñas."
+      },
+      {
+        "h": "Un código QR en la mesa",
+        "p": "Imprime el código QR para un café, una biblioteca o una sala de espera."
+      },
+      {
+        "h": "Tu propio vídeo",
+        "p": "Publica nuestro vídeo o grábate resolviendo el número del día."
+      }
+    ],
+    "rulesTitle": "Juega limpio",
+    "rules": [
+      "Di abiertamente que promocionas los juegos, sobre todo si te pagan por ello.",
+      "Publica donde la gente lo espera y pregunta antes al administrador del grupo. Nada de spam ni mensajes masivos.",
+      "Nada de reseñas, valoraciones o instalaciones compradas o falsas. Google Play las prohíbe.",
+      "Promete solo lo que hemos anunciado: nada de precios, premios ni fechas por tu cuenta."
+    ],
+    "contactTitle": "¿Hablamos?",
+    "contactText": "Escribe en tu idioma o en inglés, por WhatsApp o por correo.",
+    "whoamiMaterial": {
+      "animation": "Animación",
+      "picture": "Imagen",
+      "icon": "Icono"
+    }
+  },
+  "fr": {
+    "nav": "Promoteurs",
+    "metaTitle": "Devenir promoteur de MBG Games – Vidéos, textes et idées en 11 langues",
+    "metaDescription": "MBG Games cherche des promoteurs en onze langues. Vidéos, images, code QR et textes prêts à partager, et comment nous écrire.",
+    "eyebrow": "On cherche des promoteurs · 11 langues",
+    "h1": "Fais connaître nos jeux dans ta langue",
+    "lead": "MBG Puzzles et Qui suis-je ? sont gratuits en ce moment, sans pub et faits pour les esprits curieux. Il leur manque des personnes pour les faire connaître. Si tu sais où se retrouvent les joueurs de ta langue, écris-nous.",
+    "whatsapp": "Écrire sur WhatsApp",
+    "email": "Écrire un e-mail",
+    "seeMaterial": "Voir le matériel",
+    "message": "Bonjour, je voudrais devenir promoteur de MBG Games.\nMon nom : \nPays et ville : \nLangue(s) : \nOù je ferais connaître les jeux : ",
+    "early": {
+      "title": "Sois parmi nos tout premiers promoteurs",
+      "text": "MBG Games en est à ses débuts et voit grand : onze langues aujourd’hui, des joueurs dans le monde entier demain. Rejoins-nous maintenant et aide à bâtir une marque de jeux mondiale dès ses premiers pas.",
+      "points": [
+        {
+          "h": "Promoteur fondateur",
+          "p": "Tu portes ce titre dès le début. Si tu veux, nous affichons ton nom et ton pays sur cette page."
+        },
+        {
+          "h": "Priorité pour ta langue",
+          "p": "Plus tard, certaines fonctions en plus seront payantes ou par abonnement. Nous parlerons alors d’abord avec nos premiers promoteurs d’un travail rémunéré pour leur langue et leur pays."
+        },
+        {
+          "h": "Ton mot à dire sur la suite",
+          "p": "Tu apprends nos nouveautés en avance et tu nous dis quelles fonctions, quels mots et quels textes tes joueurs veulent."
+        },
+        {
+          "h": "De la place pour grandir",
+          "p": "Chaque nouveau pays apporte de nouvelles tâches : groupes, événements, partenaires. Ceux qui commencent avec nous peuvent grandir avec nous."
+        }
+      ]
+    },
+    "whyTitle": "Pourquoi nous rejoindre maintenant",
+    "why": [
+      {
+        "h": "Faciles à recommander",
+        "p": "Les jeux sont gratuits en ce moment et sans pub. Tes amis ne paient rien et peuvent les essayer dans le navigateur avant d’installer quoi que ce soit."
+      },
+      {
+        "h": "Tout est prêt",
+        "p": "Vidéos, images, code QR et textes à copier sont sur cette page. Tu peux commencer aujourd’hui."
+      },
+      {
+        "h": "Ta langue, ton avis",
+        "p": "Tu connais les groupes, l’humour et les habitudes de ta langue. Nous t’écoutons sur ce qui marche là-bas et sur les mots du jeu."
+      }
+    ],
+    "promise": "En toute franchise : il n’y a pas de rémunération fixe aujourd’hui. Si nous décidons de travailler ensemble, les tâches et le paiement sont mis par écrit avant que tu commences.",
+    "langTitle": "Les langues que nous cherchons",
+    "langIntro": "Il nous faut des promoteurs pour chacune, surtout pour celles qu’on parle loin du Kosovo.",
+    "whoTitle": "Qui nous cherchons",
+    "who": [
+      "Des personnes qui animent une page, un groupe ou une chaîne",
+      "Des professeurs de langue et des tuteurs",
+      "Des étudiants et des fans d’énigmes avec beaucoup de contacts",
+      "Des créateurs de vidéos courtes",
+      "Des cafés, bibliothèques, écoles et clubs"
+    ],
+    "stepsTitle": "Comment ça marche",
+    "steps": [
+      {
+        "h": "Écris-nous",
+        "p": "Donne-nous ton nom, ton pays, ta langue et l’endroit où tu partagerais les jeux."
+      },
+      {
+        "h": "On en parle",
+        "p": "Nous te répondons personnellement et décidons ensemble de ton premier essai."
+      },
+      {
+        "h": "Tu partages",
+        "p": "Prends le matériel ci-dessous et dis-le avec tes propres mots."
+      },
+      {
+        "h": "Dis-nous ce qui a marché",
+        "p": "Envoie-nous un petit mot sur ce que tu as publié et sur les réactions. Ensuite, nous préparons la suite ensemble."
+      }
+    ],
+    "materialTitle": "Matériel à télécharger",
+    "materialIntro": "Tu peux utiliser tout cela pour faire connaître MBG Games. Merci de ne pas modifier le logo ni les personnages.",
+    "video": {
+      "h": "Vidéo de 43 secondes",
+      "p": "Le professeur Pip, Brummo et un petit robot montrent les deux jeux de MBG Puzzles, un duel en direct, la course avec l’ordinateur et « Qui suis-je ? ». Format vertical pour Reels, Shorts, TikTok et le statut WhatsApp."
+    },
+    "videoOther": "La vidéo dans d’autres langues",
+    "videoNote": "",
+    "pictures": {
+      "post": "Image pour tes publications",
+      "characters": "Pip et Brummo",
+      "phone": "Le jeu sur un téléphone",
+      "icon": "Icône MBG",
+      "qr": "Code QR vers mbggames.com"
+    },
+    "download": "Télécharger",
+    "copy": "Copier",
+    "copied": "Copié",
+    "textsTitle": "Textes à copier",
+    "textsIntro": "Choisis-en un et change-le jusqu’à ce qu’il te ressemble. Le lien est déjà inclus.",
+    "texts": [
+      {
+        "for": "Amis et famille",
+        "text": "Mot du jour en 3 essais 🟩🟩🟩🟩🟩 Qui me bat demain ?"
+      },
+      {
+        "for": "Un ami, en duel",
+        "text": "Je te défie dans un duel de mots. Le premier qui trouve gagne, le perdant paie le café ☕"
+      },
+      {
+        "for": "Pages et groupes",
+        "text": "Le nombre et le mot du jour sont les mêmes pour tout le monde. Combien d’essais te faut-il ? Gratuit, sans pub."
+      },
+      {
+        "for": "Professeurs",
+        "text": "Cinq minutes de vocabulaire pour commencer le cours : un mot du jour en 11 langues, avec le sens après chaque mot. Sans pub, sans inscription."
+      },
+      {
+        "for": "Demande à l’admin d’un groupe",
+        "text": "Bonjour, MBG Puzzles est un jeu gratuit de mots et de nombres avec de nouvelles énigmes chaque jour dans notre langue, sans pub. Est-ce qu’une publication par semaine conviendrait au groupe ? Je suivrai volontiers vos règles."
+      },
+      {
+        "for": "MBG Puzzles: Avec l’ordinateur",
+        "text": "Comment veux-tu jouer ? 🙂 Seul · 🌍 Avec une personne · 🤖 Avec l’ordinateur · 🤝 Défier un ami\n🤖 Course contre l’ordinateur sur la même énigme – même sans internet."
+      },
+      {
+        "for": "Qui suis-je ?",
+        "text": "Qui suis-je ? Devine la personne, l’animal ou l’objet grâce aux indices, un indice à la fois.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games est une marque de GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Des idées qui marchent",
+    "ideas": [
+      {
+        "h": "Le mot d’hier",
+        "p": "Publie le mot d’hier avec son sens et dis que celui d’aujourd’hui attend."
+      },
+      {
+        "h": "Un duel, pas un service",
+        "p": "Envoie à un ami un code de défi depuis l’application. On répond plus volontiers à un défi qu’à une demande d’installation."
+      },
+      {
+        "h": "L’heure des matchs",
+        "p": "Fixe une heure avec ton groupe, par exemple 21:00, et jouez en direct les uns contre les autres."
+      },
+      {
+        "h": "Les cinq premières minutes du cours",
+        "p": "Commence le cours avec le mot du jour dans la langue que tu enseignes."
+      },
+      {
+        "h": "Un code QR sur la table",
+        "p": "Imprime le code QR pour un café, une bibliothèque ou une salle d’attente."
+      },
+      {
+        "h": "Ta propre vidéo",
+        "p": "Publie notre vidéo, ou filme-toi en train de trouver le nombre du jour."
+      }
+    ],
+    "rulesTitle": "Jouer franc jeu",
+    "rules": [
+      "Dis ouvertement que tu fais la promotion des jeux, surtout si tu es payé pour cela.",
+      "Publie là où les gens s’y attendent et demande d’abord à l’admin du groupe. Pas de spam ni de messages en masse.",
+      "Pas d’avis, de notes ou d’installations achetés ou faux. Google Play les interdit.",
+      "Ne promets que ce que nous avons annoncé : pas de prix, de cadeaux ni de dates de ton invention."
+    ],
+    "contactTitle": "On en parle ?",
+    "contactText": "Écris dans ta langue ou en anglais, sur WhatsApp ou par e-mail.",
+    "whoamiMaterial": {
+      "animation": "Animation",
+      "picture": "Image",
+      "icon": "Icône"
+    }
+  },
+  "tr": {
+    "nav": "Tanıtımcılar",
+    "metaTitle": "MBG Games tanıtımcısı ol – 11 dilde video, metin ve fikirler",
+    "metaDescription": "MBG Games on bir dilde tanıtımcı arıyor. Paylaşmaya hazır videolar, görseller, QR kodu ve metinler, ayrıca bize nasıl yazacağın.",
+    "eyebrow": "Tanıtımcı arıyoruz · 11 dil",
+    "h1": "Oyunlarımızı kendi dilinde tanıt",
+    "lead": "MBG Puzzles ve Ben kimim? şimdi ücretsiz, reklamsız ve meraklı zihinler için yapıldı. İhtiyaçları olan, onları tanıtacak insanlar. Dilindeki oyuncuların nerede buluştuğunu biliyorsan bize yaz.",
+    "whatsapp": "WhatsApp’tan yaz",
+    "email": "E-posta gönder",
+    "seeMaterial": "Materyallere bak",
+    "message": "Merhaba, MBG Games tanıtımcısı olmak istiyorum.\nAdım: \nÜlke ve şehir: \nDil(ler): \nOyunları nerede tanıtırdım: ",
+    "early": {
+      "title": "İlk tanıtımcılarımızdan biri ol",
+      "text": "MBG Games yolun başında ve büyük düşünüyor: bugün on bir dil, yarın dünyanın her yerinde oyuncular. Şimdi katıl ve küresel bir oyun markasını ilk adımlarından itibaren birlikte kuralım.",
+      "points": [
+        {
+          "h": "Kurucu tanıtımcı",
+          "p": "Bu unvanı baştan beri taşırsın. İstersen adını ve ülkeni bu sayfada gösteririz."
+        },
+        {
+          "h": "Dilin için öncelik",
+          "p": "İleride bazı ek özellikler ücretli ya da abonelikle olacak. O zaman, kendi dilleri ve ülkeleri için ücretli işi önce ilk tanıtımcılarımızla konuşacağız."
+        },
+        {
+          "h": "Sıradakiler için söz hakkı",
+          "p": "Yeniliklerimizi erken öğrenir, oyuncularının hangi özellikleri, kelimeleri ve metinleri istediğini bize söylersin."
+        },
+        {
+          "h": "Büyüme alanı",
+          "p": "Her yeni ülke yeni görevler getirir: gruplar, etkinlikler, ortaklar. Bizimle başlayan bizimle büyüyebilir."
+        }
+      ]
+    },
+    "whyTitle": "Neden şimdi katılmalısın",
+    "why": [
+      {
+        "h": "Tavsiye etmesi kolay",
+        "p": "Oyunlar şimdi ücretsiz ve reklamsız. Arkadaşların hiçbir şey ödemez ve yüklemeden önce tarayıcıda deneyebilir."
+      },
+      {
+        "h": "Her şey hazır",
+        "p": "Videolar, görseller, QR kodu ve kopyalanacak metinler bu sayfada. Bugün başlayabilirsin."
+      },
+      {
+        "h": "Senin dilin, senin sözün",
+        "p": "Dilindeki grupları, mizahı ve alışkanlıkları sen bilirsin. Orada neyin işe yaradığı ve oyundaki kelimeler konusunda seni dinleriz."
+      }
+    ],
+    "promise": "Açık konuşalım: bugün sabit bir ödeme yok. Birlikte çalışmaya karar verirsek görevler ve ödeme, sen başlamadan önce yazılı olarak belirlenir.",
+    "langTitle": "Aradığımız diller",
+    "langIntro": "Her biri için tanıtımcıya ihtiyacımız var, en çok da Kosova’dan uzakta konuşulan diller için.",
+    "whoTitle": "Kimleri arıyoruz",
+    "who": [
+      "Sayfa, grup ya da kanal yönetenler",
+      "Dil öğretmenleri ve özel ders verenler",
+      "Çevresi geniş öğrenciler ve bulmaca severler",
+      "Kısa video çekenler",
+      "Kafeler, kütüphaneler, okullar ve kulüpler"
+    ],
+    "stepsTitle": "Nasıl işliyor",
+    "steps": [
+      {
+        "h": "Bize yaz",
+        "p": "Adını, ülkeni, dilini ve oyunları nerede paylaşacağını söyle."
+      },
+      {
+        "h": "Konuşalım",
+        "p": "Sana bizzat cevap veririz ve ilk neyi deneyeceğini birlikte belirleriz."
+      },
+      {
+        "h": "Sen paylaş",
+        "p": "Aşağıdaki materyali kullan ve kendi sözlerinle anlat."
+      },
+      {
+        "h": "Neyin işe yaradığını anlat",
+        "p": "Ne paylaştığını ve insanların nasıl tepki verdiğini kısaca yaz. Sonraki adımı birlikte planlarız."
+      }
+    ],
+    "materialTitle": "İndirilecek materyaller",
+    "materialIntro": "Bunların hepsini MBG Games’i tanıtmak için kullanabilirsin. Lütfen logoyu ve karakterleri değiştirme.",
+    "video": {
+      "h": "43 saniyelik video",
+      "p": "Profesör Pip, Brummo ve küçük bir robot MBG Puzzles’ın iki oyununu, canlı bir maçı, bilgisayarla yarışı ve “Ben kimim?” oyununu gösteriyor. Reels, Shorts, TikTok ve WhatsApp durumu için dikey format."
+    },
+    "videoOther": "Videonun diğer dilleri",
+    "videoNote": "",
+    "pictures": {
+      "post": "Paylaşım görseli",
+      "characters": "Pip ve Brummo",
+      "phone": "Telefonda oyun",
+      "icon": "MBG simgesi",
+      "qr": "mbggames.com QR kodu"
+    },
+    "download": "İndir",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "textsTitle": "Kopyalanacak metinler",
+    "textsIntro": "Birini seç ve kendin gibi olana kadar değiştir. Bağlantı içinde hazır.",
+    "texts": [
+      {
+        "for": "Arkadaşlar ve aile",
+        "text": "Günün kelimesi 3 denemede 🟩🟩🟩🟩🟩 Yarın beni kim geçer?"
+      },
+      {
+        "for": "Bir arkadaşa düello",
+        "text": "Seni kelime düellosuna davet ediyorum. İlk çözen kazanır, kaybeden kahveleri ısmarlar ☕"
+      },
+      {
+        "for": "Sayfalar ve gruplar",
+        "text": "Bugünün sayısı ve kelimesi herkes için aynı. Sana kaç deneme gerekir? Ücretsiz, reklamsız."
+      },
+      {
+        "for": "Öğretmenler",
+        "text": "5 dakikalık kelime ısınması: 11 dilde günün kelimesi, her kelimeden sonra anlamıyla. Reklam yok, kayıt yok."
+      },
+      {
+        "for": "Grup yöneticisine soru",
+        "text": "Merhaba, MBG Puzzles her gün kendi dilimizde yeni bulmacalar sunan, ücretsiz ve reklamsız bir kelime ve sayı oyunu. Haftada bir paylaşım grubunuza uyar mı? Kurallarınıza seve seve uyarım."
+      },
+      {
+        "for": "MBG Puzzles: Bilgisayarla",
+        "text": "Nasıl oynamak istersin? 🙂 Tek başına · 🌍 Bir kişiyle · 🤖 Bilgisayarla · 🤝 Bir arkadaşa meydan oku\n🤖 Aynı bulmacada bilgisayarla yarış – internetsiz de olur."
+      },
+      {
+        "for": "Ben kimim?",
+        "text": "Ben kimim? Kişiyi, hayvanı ya da eşyayı ipuçlarından tahmin et, her seferinde bir ipucu.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games, bir GLINTR – Global Insourcing & Trading markasıdır",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "İşe yarayan fikirler",
+    "ideas": [
+      {
+        "h": "Dünün kelimesi",
+        "p": "Dünün kelimesini anlamıyla paylaş ve bugünkünün beklediğini söyle."
+      },
+      {
+        "h": "Rica değil, düello",
+        "p": "Bir arkadaşına uygulamadan meydan okuma kodu gönder. İnsanlar bir şey yükleme ricasından çok meydan okumaya cevap verir."
+      },
+      {
+        "h": "Maç saati",
+        "p": "Grubunla sabit bir saat belirle, örneğin 21:00, ve birbirinize karşı canlı oynayın."
+      },
+      {
+        "h": "Dersin ilk beş dakikası",
+        "p": "Derse, öğrettiğin dildeki günün kelimesiyle başla."
+      },
+      {
+        "h": "Masada QR kodu",
+        "p": "QR kodunu bir kafe, kütüphane ya da bekleme odası için yazdır."
+      },
+      {
+        "h": "Kendi videon",
+        "p": "Bizim videomuzu paylaş ya da günün sayısını çözerken kendini çek."
+      }
+    ],
+    "rulesTitle": "Dürüst oyna",
+    "rules": [
+      "Oyunları tanıttığını açıkça söyle, hele bunun için ödeme alıyorsan.",
+      "İnsanların beklediği yerde paylaş ve önce grup yöneticisine sor. Spam ve toplu mesaj yok.",
+      "Satın alınmış ya da sahte yorum, puan ve yükleme yok. Google Play bunları yasaklar.",
+      "Yalnızca bizim duyurduklarımızı söyle: kendi fiyatın, ödülün ya da tarihin olmasın."
+    ],
+    "contactTitle": "Konuşalım mı?",
+    "contactText": "Kendi dilinde ya da İngilizce, WhatsApp’tan veya e-postayla yaz.",
+    "whoamiMaterial": {
+      "animation": "Animasyon",
+      "picture": "Görsel",
+      "icon": "Simge"
+    }
+  },
+  "pl": {
+    "nav": "Promotorzy",
+    "metaTitle": "Zostań promotorem MBG Games – Filmy, teksty i pomysły w 11 językach",
+    "metaDescription": "MBG Games szuka promotorów w jedenastu językach. Filmy, obrazki, kod QR i gotowe teksty do udostępniania oraz jak do nas napisać.",
+    "eyebrow": "Szukamy promotorów · 11 języków",
+    "h1": "Pokaż nasze gry w swoim języku",
+    "lead": "MBG Puzzles i Kim jestem? są teraz darmowe, bez reklam i stworzone dla ciekawych umysłów. Potrzebują ludzi, którzy o nich opowiedzą. Jeśli wiesz, gdzie spotykają się gracze Twojego języka, odezwij się do nas.",
+    "whatsapp": "Napisz na WhatsAppie",
+    "email": "Napisz e-mail",
+    "seeMaterial": "Zobacz materiały",
+    "message": "Dzień dobry, chcę zostać promotorem MBG Games.\nImię i nazwisko: \nKraj i miasto: \nJęzyk(i): \nGdzie promował(a)bym gry: ",
+    "early": {
+      "title": "Dołącz do pierwszych promotorów",
+      "text": "MBG Games dopiero zaczyna i myśli na dużą skalę: dziś jedenaście języków, jutro gracze na całym świecie. Dołącz teraz i pomóż budować globalną markę gier od pierwszych kroków.",
+      "points": [
+        {
+          "h": "Promotor założyciel",
+          "p": "Nosisz ten tytuł od początku. Jeśli chcesz, pokażemy Twoje imię i kraj na tej stronie."
+        },
+        {
+          "h": "Pierwszeństwo dla Twojego języka",
+          "p": "Później część dodatkowych funkcji będzie płatna lub w abonamencie. Wtedy o płatnej pracy dla danego języka i kraju porozmawiamy najpierw z pierwszymi promotorami."
+        },
+        {
+          "h": "Wpływ na to, co dalej",
+          "p": "Wcześnie poznajesz nowości i mówisz nam, jakich funkcji, słów i tekstów chcą Twoi gracze."
+        },
+        {
+          "h": "Miejsce na rozwój",
+          "p": "Każdy nowy kraj to nowe zadania: grupy, wydarzenia, partnerzy. Kto zaczyna z nami, może z nami rosnąć."
+        }
+      ]
+    },
+    "whyTitle": "Dlaczego warto teraz",
+    "why": [
+      {
+        "h": "Łatwo je polecić",
+        "p": "Gry są teraz darmowe i bez reklam. Twoi znajomi nic nie płacą i mogą je wypróbować w przeglądarce, zanim coś zainstalują."
+      },
+      {
+        "h": "Wszystko jest gotowe",
+        "p": "Filmy, obrazki, kod QR i teksty do skopiowania są na tej stronie. Możesz zacząć dziś."
+      },
+      {
+        "h": "Twój język, Twój głos",
+        "p": "Znasz grupy, humor i zwyczaje swojego języka. Słuchamy Cię w sprawie tego, co tam działa, i słów w grze."
+      }
+    ],
+    "promise": "Mówimy otwarcie: dziś nie ma stałego wynagrodzenia. Jeśli ustalimy współpracę, zadania i zapłatę zapisujemy, zanim zaczniesz.",
+    "langTitle": "Języki, których szukamy",
+    "langIntro": "Potrzebujemy promotorów dla każdego z nich, a najbardziej dla tych, którymi mówi się daleko od Kosowa.",
+    "whoTitle": "Kogo szukamy",
+    "who": [
+      "Osób, które prowadzą stronę, grupę lub kanał",
+      "Nauczycieli języków i korepetytorów",
+      "Studentów i miłośników łamigłówek z wieloma kontaktami",
+      "Twórców krótkich filmów",
+      "Kawiarni, bibliotek, szkół i klubów"
+    ],
+    "stepsTitle": "Jak to działa",
+    "steps": [
+      {
+        "h": "Napisz do nas",
+        "p": "Podaj imię, kraj, język i miejsca, w których pokażesz gry."
+      },
+      {
+        "h": "Rozmawiamy",
+        "p": "Odpowiadamy osobiście i ustalamy, co wypróbujesz najpierw."
+      },
+      {
+        "h": "Udostępniasz",
+        "p": "Użyj materiałów poniżej i powiedz to własnymi słowami."
+      },
+      {
+        "h": "Powiedz, co zadziałało",
+        "p": "Napisz krótko, co zostało opublikowane i jak zareagowali ludzie. Potem razem planujemy następny krok."
+      }
+    ],
+    "materialTitle": "Materiały do pobrania",
+    "materialIntro": "Wszystkiego możesz użyć do promowania MBG Games. Prosimy nie zmieniać logo ani postaci.",
+    "video": {
+      "h": "Film, 43 sekundy",
+      "p": "Profesor Pip, Brummo i mały robot pokazują obie gry z MBG Puzzles, pojedynek na żywo, wyścig z komputerem i grę „Kim jestem?”. Format pionowy na Reels, Shorts, TikToka i status WhatsApp."
+    },
+    "videoOther": "Film w innych językach",
+    "videoNote": "",
+    "pictures": {
+      "post": "Obrazek do postów",
+      "characters": "Pip i Brummo",
+      "phone": "Gra na telefonie",
+      "icon": "Ikona MBG",
+      "qr": "Kod QR do mbggames.com"
+    },
+    "download": "Pobierz",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "textsTitle": "Teksty do skopiowania",
+    "textsIntro": "Wybierz jeden i zmieniaj, aż zabrzmi po Twojemu. Link jest już w środku.",
+    "texts": [
+      {
+        "for": "Rodzina i znajomi",
+        "text": "Słowo dnia w 3 próbach 🟩🟩🟩🟩🟩 Kto mnie jutro pokona?"
+      },
+      {
+        "for": "Jeden znajomy, pojedynek",
+        "text": "Wyzywam Cię na pojedynek na słowa. Wygrywa ten, kto pierwszy odgadnie, a przegrany stawia kawę ☕"
+      },
+      {
+        "for": "Strony i grupy",
+        "text": "Dzisiejsza liczba i dzisiejsze słowo są takie same dla wszystkich. Ile prób potrzebujesz? Za darmo, bez reklam."
+      },
+      {
+        "for": "Nauczyciele",
+        "text": "Pięciominutowa rozgrzewka ze słówkami: słowo dnia w 11 językach, ze znaczeniem po każdym słowie. Bez reklam i rejestracji."
+      },
+      {
+        "for": "Pytanie do administratora grupy",
+        "text": "Dzień dobry, MBG Puzzles to darmowa gra ze słowami i liczbami, z nowymi zagadkami każdego dnia w naszym języku, bez reklam. Czy jeden post w tygodniu pasowałby do grupy? Chętnie dostosuję się do zasad."
+      },
+      {
+        "for": "MBG Puzzles: Z komputerem",
+        "text": "Jak chcesz grać? 🙂 Sam · 🌍 Z człowiekiem · 🤖 Z komputerem · 🤝 Wyzwij znajomego\n🤖 Wyścig z komputerem przy tej samej zagadce – także bez internetu."
+      },
+      {
+        "for": "Kim jestem?",
+        "text": "Kim jestem? Odgadnij osobę, zwierzę lub rzecz na podstawie wskazówek, po jednej naraz.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games to marka firmy GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Pomysły, które działają",
+    "ideas": [
+      {
+        "h": "Wczorajsze słowo",
+        "p": "Opublikuj wczorajsze słowo z jego znaczeniem i napisz, że dzisiejsze czeka."
+      },
+      {
+        "h": "Pojedynek, nie przysługa",
+        "p": "Wyślij znajomemu kod wyzwania z aplikacji. Ludzie chętniej odpowiadają na wyzwanie niż na prośbę o instalację."
+      },
+      {
+        "h": "Godzina meczów",
+        "p": "Ustal z grupą stałą porę, na przykład 21:00, i grajcie na żywo przeciwko sobie."
+      },
+      {
+        "h": "Pierwsze pięć minut lekcji",
+        "p": "Zacznij lekcję od słowa dnia w języku, którego uczysz."
+      },
+      {
+        "h": "Kod QR na stoliku",
+        "p": "Wydrukuj kod QR do kawiarni, biblioteki lub poczekalni."
+      },
+      {
+        "h": "Własny film",
+        "p": "Opublikuj nasz film albo nagraj, jak odgadujesz liczbę dnia."
+      }
+    ],
+    "rulesTitle": "Graj uczciwie",
+    "rules": [
+      "Mów otwarcie, że promujesz gry, zwłaszcza gdy dostajesz za to zapłatę.",
+      "Publikuj tam, gdzie ludzie się tego spodziewają, i najpierw zapytaj administratora grupy. Bez spamu i masowych wiadomości.",
+      "Żadnych kupionych ani fałszywych opinii, ocen i instalacji. Google Play ich zabrania.",
+      "Obiecuj tylko to, co ogłosiliśmy: bez własnych cen, nagród i terminów."
+    ],
+    "contactTitle": "Porozmawiamy?",
+    "contactText": "Napisz w swoim języku lub po angielsku, na WhatsAppie albo e-mailem.",
+    "whoamiMaterial": {
+      "animation": "Animacja",
+      "picture": "Obrazek",
+      "icon": "Ikona"
+    }
+  },
+  "pt": {
+    "nav": "Promotores",
+    "metaTitle": "Seja promotor da MBG Games – Vídeos, textos e ideias em 11 idiomas",
+    "metaDescription": "A MBG Games procura promotores em onze idiomas. Vídeos, imagens, um QR code e textos prontos para compartilhar, e como falar com a gente.",
+    "eyebrow": "Procuramos promotores · 11 idiomas",
+    "h1": "Leve nossos jogos para o seu idioma",
+    "lead": "MBG Puzzles e Quem sou eu? são grátis agora, não têm anúncios e foram feitos para mentes curiosas. O que falta são pessoas que os tornem conhecidos. Se você sabe onde os jogadores do seu idioma se encontram, fale com a gente.",
+    "whatsapp": "Escrever no WhatsApp",
+    "email": "Enviar e-mail",
+    "seeMaterial": "Ver o material",
+    "message": "Olá, quero ser promotor da MBG Games.\nMeu nome: \nPaís e cidade: \nIdioma(s): \nOnde eu divulgaria os jogos: ",
+    "early": {
+      "title": "Seja um dos primeiros promotores",
+      "text": "A MBG Games está no começo e pensa grande: onze idiomas hoje, jogadores no mundo todo amanhã. Participe agora e ajude a construir uma marca global de jogos desde os primeiros passos.",
+      "points": [
+        {
+          "h": "Promotor fundador",
+          "p": "Você leva esse título desde o início. Se quiser, mostramos seu nome e seu país nesta página."
+        },
+        {
+          "h": "Prioridade para o seu idioma",
+          "p": "Mais tarde, alguns recursos extras serão pagos ou por assinatura. Então vamos falar primeiro com os primeiros promotores sobre trabalho pago para o idioma e o país deles."
+        },
+        {
+          "h": "Voz no que vem a seguir",
+          "p": "Você fica sabendo das novidades cedo e nos conta quais recursos, palavras e textos os seus jogadores querem."
+        },
+        {
+          "h": "Espaço para crescer",
+          "p": "Cada novo país traz novas tarefas: grupos, eventos, parceiros. Quem começa com a gente pode crescer com a gente."
+        }
+      ]
+    },
+    "whyTitle": "Por que participar agora",
+    "why": [
+      {
+        "h": "Fáceis de recomendar",
+        "p": "Os jogos são grátis agora e não têm anúncios. Seus amigos não pagam nada e podem testar no navegador antes de instalar qualquer coisa."
+      },
+      {
+        "h": "Está tudo pronto",
+        "p": "Vídeos, imagens, um QR code e textos para copiar estão nesta página. Dá para começar hoje."
+      },
+      {
+        "h": "Seu idioma, sua voz",
+        "p": "Você conhece os grupos, o humor e os costumes do seu idioma. Ouvimos você sobre o que funciona aí e sobre as palavras do jogo."
+      }
+    ],
+    "promise": "Sendo transparentes: hoje não há pagamento fixo. Se combinarmos uma parceria, as tarefas e o pagamento ficam por escrito antes de você começar.",
+    "langTitle": "Idiomas que procuramos",
+    "langIntro": "Precisamos de promotores para todos eles, principalmente para os falados longe do Kosovo.",
+    "whoTitle": "Quem procuramos",
+    "who": [
+      "Pessoas que têm uma página, um grupo ou um canal",
+      "Professores de idiomas e tutores",
+      "Estudantes e fãs de quebra-cabeças com muitos contatos",
+      "Criadores de vídeos curtos",
+      "Cafés, bibliotecas, escolas e clubes"
+    ],
+    "stepsTitle": "Como funciona",
+    "steps": [
+      {
+        "h": "Escreva para nós",
+        "p": "Conte seu nome, país, idioma e onde você compartilharia os jogos."
+      },
+      {
+        "h": "A gente conversa",
+        "p": "Respondemos pessoalmente e combinamos o que você testa primeiro."
+      },
+      {
+        "h": "Você compartilha",
+        "p": "Use o material abaixo e diga com as suas palavras."
+      },
+      {
+        "h": "Conte o que funcionou",
+        "p": "Mande um recado curto sobre o que publicou e como as pessoas reagiram. Depois planejamos juntos o próximo passo."
+      }
+    ],
+    "materialTitle": "Material para baixar",
+    "materialIntro": "Você pode usar tudo isto para divulgar a MBG Games. Por favor, não altere o logotipo nem os personagens.",
+    "video": {
+      "h": "Vídeo de 43 segundos",
+      "p": "O Professor Pip, o Brummo e um pequeno robô mostram os dois jogos do MBG Puzzles, uma partida ao vivo, a corrida com o computador e “Quem sou eu?”. Formato vertical para Reels, Shorts, TikTok e status do WhatsApp."
+    },
+    "videoOther": "O vídeo em outros idiomas",
+    "videoNote": "",
+    "pictures": {
+      "post": "Imagem para posts",
+      "characters": "Pip e Brummo",
+      "phone": "O jogo no celular",
+      "icon": "Ícone da MBG",
+      "qr": "QR code para mbggames.com"
+    },
+    "download": "Baixar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "textsTitle": "Textos para copiar",
+    "textsIntro": "Escolha um e mude até ficar com a sua cara. O link já está incluído.",
+    "texts": [
+      {
+        "for": "Amigos e família",
+        "text": "Palavra do dia em 3 tentativas 🟩🟩🟩🟩🟩 Quem me vence amanhã?"
+      },
+      {
+        "for": "Um amigo, em duelo",
+        "text": "Eu desafio você para um duelo de palavras. Quem resolver primeiro ganha, quem perder paga o café ☕"
+      },
+      {
+        "for": "Páginas e grupos",
+        "text": "O número e a palavra de hoje são iguais para todo mundo. De quantas tentativas você precisa? Grátis, sem anúncios."
+      },
+      {
+        "for": "Professores",
+        "text": "Um aquecimento de vocabulário de 5 minutos: uma palavra do dia em 11 idiomas, com o significado depois de cada palavra. Sem anúncios, sem cadastro."
+      },
+      {
+        "for": "Pedido ao administrador do grupo",
+        "text": "Olá, o MBG Puzzles é um jogo gratuito de palavras e números, com desafios novos todo dia no nosso idioma, sem anúncios. Um post por semana combina com o grupo? Sigo as regras de vocês com prazer."
+      },
+      {
+        "for": "MBG Puzzles: Com o computador",
+        "text": "Como você quer jogar? 🙂 Sozinho · 🌍 Com uma pessoa · 🤖 Com o computador · 🤝 Desafiar um amigo\n🤖 Corra contra o computador no mesmo desafio – também sem internet."
+      },
+      {
+        "for": "Quem sou eu?",
+        "text": "Quem sou eu? Adivinhe a pessoa, o animal ou a coisa pelas pistas, uma dica de cada vez.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "A MBG Games é uma marca da GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "Ideias que funcionam",
+    "ideas": [
+      {
+        "h": "A palavra de ontem",
+        "p": "Publique a palavra de ontem com o significado e diga que a de hoje está esperando."
+      },
+      {
+        "h": "Um duelo, não um favor",
+        "p": "Mande para um amigo um código de desafio pelo app. As pessoas respondem melhor a um desafio do que a um pedido para instalar algo."
+      },
+      {
+        "h": "A hora das partidas",
+        "p": "Combine um horário fixo com o grupo, por exemplo 21:00, e joguem ao vivo uns contra os outros."
+      },
+      {
+        "h": "Os primeiros cinco minutos da aula",
+        "p": "Comece a aula com a palavra do dia no idioma que você ensina."
+      },
+      {
+        "h": "Um QR code na mesa",
+        "p": "Imprima o QR code para um café, uma biblioteca ou uma sala de espera."
+      },
+      {
+        "h": "Seu próprio vídeo",
+        "p": "Publique o nosso vídeo ou grave você resolvendo o número do dia."
+      }
+    ],
+    "rulesTitle": "Jogue limpo",
+    "rules": [
+      "Diga abertamente que você divulga os jogos, principalmente se recebe por isso.",
+      "Publique onde as pessoas esperam e pergunte antes ao administrador do grupo. Nada de spam ou mensagens em massa.",
+      "Nada de avaliações, notas ou instalações compradas ou falsas. O Google Play proíbe.",
+      "Prometa só o que nós anunciamos: nada de preços, prêmios ou datas por sua conta."
+    ],
+    "contactTitle": "Vamos conversar?",
+    "contactText": "Escreva no seu idioma ou em inglês, pelo WhatsApp ou por e-mail.",
+    "whoamiMaterial": {
+      "animation": "Animação",
+      "picture": "Imagem",
+      "icon": "Ícone"
+    }
+  },
+  "ar": {
+    "nav": "المروّجون",
+    "metaTitle": "كن مروّجًا لـ MBG Games – فيديوهات ونصوص وأفكار بـ 11 لغة",
+    "metaDescription": "تبحث MBG Games عن مروّجين بإحدى عشرة لغة. فيديوهات وصور ورمز QR ونصوص جاهزة للمشاركة، وكيف تكتب لنا.",
+    "eyebrow": "نبحث عن مروّجين · 11 لغة",
+    "h1": "عرّف الناس بألعابنا بلغتك",
+    "lead": "لعبتا MBG Puzzles و«من أنا؟» مجانيتان الآن وبلا إعلانات، ومصنوعتان للعقول الفضولية. ما تحتاجان إليه هو أشخاص يعرّفون الناس بهما. إن كنت تعرف أين يجتمع اللاعبون بلغتك، فاكتب لنا.",
+    "whatsapp": "اكتب على واتساب",
+    "email": "أرسل بريدًا إلكترونيًا",
+    "seeMaterial": "شاهد المواد",
+    "message": "مرحبًا، أودّ أن أصبح مروّجًا لـ MBG Games.\nاسمي: \nالبلد والمدينة: \nاللغة (اللغات): \nأين سأروّج للألعاب: ",
+    "early": {
+      "title": "كن من أوائل مروّجينا",
+      "text": "ما زالت MBG Games في بدايتها وطموحها كبير: إحدى عشرة لغة اليوم، ولاعبون في جميع أنحاء العالم غدًا. انضم الآن وساعد في بناء علامة ألعاب عالمية منذ خطواتها الأولى.",
+      "points": [
+        {
+          "h": "مروّج مؤسس",
+          "p": "تحمل هذا اللقب منذ البداية. وإن أردت، نعرض اسمك وبلدك في هذه الصفحة."
+        },
+        {
+          "h": "الأولوية للغتك",
+          "p": "لاحقًا ستصبح بعض الميزات الإضافية مدفوعة أو ضمن اشتراك. عندها نتحدث أولًا مع مروّجينا الأوائل عن عمل مدفوع للغتهم وبلدهم."
+        },
+        {
+          "h": "رأيك فيما هو قادم",
+          "p": "تعرف أخبارنا مبكرًا وتخبرنا بالميزات والكلمات والنصوص التي يريدها لاعبوك."
+        },
+        {
+          "h": "مجال للنمو",
+          "p": "كل بلد جديد يجلب مهام جديدة: مجموعات وفعاليات وشركاء. من يبدأ معنا يمكنه أن ينمو معنا."
+        }
+      ]
+    },
+    "whyTitle": "لماذا تنضم الآن",
+    "why": [
+      {
+        "h": "يسهل ترشيحها للآخرين",
+        "p": "الألعاب مجانية الآن وبلا إعلانات. لا يدفع أصدقاؤك شيئًا، ويمكنهم تجربتها في المتصفح قبل تثبيت أي شيء."
+      },
+      {
+        "h": "كل شيء جاهز",
+        "p": "الفيديوهات والصور ورمز QR والنصوص الجاهزة للنسخ موجودة في هذه الصفحة. يمكنك البدء اليوم."
+      },
+      {
+        "h": "لغتك ورأيك",
+        "p": "أنت تعرف المجموعات والفكاهة والعادات في لغتك. نستمع إليك فيما ينجح هناك وفي كلمات اللعبة."
+      }
+    ],
+    "promise": "بكل صراحة: لا يوجد أجر ثابت اليوم. إذا اتفقنا على التعاون، نكتب المهام والأجر قبل أن تبدأ.",
+    "langTitle": "اللغات التي نبحث عنها",
+    "langIntro": "نحتاج إلى مروّجين لكل واحدة منها، وخصوصًا اللغات المحكية بعيدًا عن كوسوفو.",
+    "whoTitle": "عمّن نبحث",
+    "who": [
+      "من يدير صفحة أو مجموعة أو قناة",
+      "معلمو اللغات والمدرّسون الخصوصيون",
+      "الطلاب ومحبو الألغاز ذوو المعارف الكثيرة",
+      "صنّاع الفيديوهات القصيرة",
+      "المقاهي والمكتبات والمدارس والنوادي"
+    ],
+    "stepsTitle": "كيف يتم ذلك",
+    "steps": [
+      {
+        "h": "اكتب لنا",
+        "p": "أخبرنا باسمك وبلدك ولغتك وأين ستشارك الألعاب."
+      },
+      {
+        "h": "نتحدث",
+        "p": "نردّ عليك شخصيًا ونتفق على ما تجرّبه أولًا."
+      },
+      {
+        "h": "أنت تشارك",
+        "p": "استخدم المواد أدناه وقلها بكلماتك."
+      },
+      {
+        "h": "أخبرنا بما نجح",
+        "p": "أرسل لنا رسالة قصيرة عمّا نشرته وكيف تفاعل الناس. ثم نخطط معًا للخطوة التالية."
+      }
+    ],
+    "materialTitle": "مواد للتنزيل",
+    "materialIntro": "يمكنك استخدام كل هذا للترويج لـ MBG Games. نرجو عدم تغيير الشعار أو الشخصيات.",
+    "video": {
+      "h": "فيديو مدته 43 ثانية",
+      "p": "البروفيسور Pip وBrummo وروبوت صغير يعرضون لعبتي MBG Puzzles ومباراة مباشرة والسباق مع الكمبيوتر ولعبة «من أنا؟». فيديو عمودي لـ Reels وShorts وTikTok وحالة واتساب."
+    },
+    "videoOther": "الفيديو بلغات أخرى",
+    "videoNote": "لا توجد نسخة عربية بعد، وهذه هي النسخة الإنجليزية.",
+    "pictures": {
+      "post": "صورة للمنشورات",
+      "characters": "Pip وBrummo",
+      "phone": "اللعبة على الهاتف",
+      "icon": "أيقونة MBG",
+      "qr": "رمز QR إلى mbggames.com"
+    },
+    "download": "تنزيل",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "textsTitle": "نصوص للنسخ",
+    "textsIntro": "اختر واحدًا وعدّله حتى يشبه أسلوبك. الرابط موجود فيه.",
+    "texts": [
+      {
+        "for": "الأصدقاء والعائلة",
+        "text": "كلمة اليوم في 3 محاولات 🟩🟩🟩🟩🟩 من يغلبني غدًا؟"
+      },
+      {
+        "for": "صديق واحد، كتحدٍّ",
+        "text": "أتحداك في مبارزة كلمات. الأول في الحل يفوز، والخاسر يدفع ثمن القهوة ☕"
+      },
+      {
+        "for": "الصفحات والمجموعات",
+        "text": "رقم اليوم وكلمة اليوم هما نفسهما للجميع. كم محاولة تحتاج؟ مجانًا وبلا إعلانات."
+      },
+      {
+        "for": "المعلمون",
+        "text": "تمرين مفردات في 5 دقائق: كلمة اليوم بـ 11 لغة، مع المعنى بعد كل كلمة. بلا إعلانات وبلا تسجيل."
+      },
+      {
+        "for": "سؤال لمشرف المجموعة",
+        "text": "مرحبًا، MBG Puzzles لعبة كلمات وأرقام مجانية فيها ألغاز جديدة كل يوم بلغتنا وبلا إعلانات. هل يناسب مجموعتكم منشور واحد في الأسبوع؟ يسعدني الالتزام بقواعدكم."
+      },
+      {
+        "for": "MBG Puzzles: مع الحاسوب",
+        "text": "كيف تريد أن تلعب؟ 🙂 وحدك · 🌍 مع شخص · 🤖 مع الحاسوب · 🤝 تحدَّ صديقًا\n🤖 سباق مع الحاسوب على اللغز نفسه – حتى دون إنترنت."
+      },
+      {
+        "for": "من أنا؟",
+        "text": "من أنا؟ خمّن الشخص أو الحيوان أو الشيء من الدلائل، تلميحًا بعد تلميح.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games علامة تابعة لشركة GLINTR – Global Insourcing & Trading",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "أفكار ناجحة",
+    "ideas": [
+      {
+        "h": "كلمة الأمس",
+        "p": "انشر كلمة الأمس مع معناها، وقل إن كلمة اليوم تنتظر."
+      },
+      {
+        "h": "تحدٍّ لا طلب خدمة",
+        "p": "أرسل إلى صديق رمز تحدٍّ من التطبيق. يستجيب الناس للتحدي أكثر من طلب تثبيت شيء ما."
+      },
+      {
+        "h": "ساعة المباريات",
+        "p": "اتفق مع مجموعتك على وقت ثابت، مثل 21:00، والعبوا مباشرة ضد بعضكم."
+      },
+      {
+        "h": "أول خمس دقائق من الدرس",
+        "p": "ابدأ الدرس بكلمة اليوم باللغة التي تعلّمها."
+      },
+      {
+        "h": "رمز QR على الطاولة",
+        "p": "اطبع رمز QR لمقهى أو مكتبة أو غرفة انتظار."
+      },
+      {
+        "h": "فيديو من صنعك",
+        "p": "انشر الفيديو الخاص بنا، أو صوّر نفسك وأنت تحل رقم اليوم."
+      }
+    ],
+    "rulesTitle": "العب بنزاهة",
+    "rules": [
+      "قل بوضوح إنك تروّج للألعاب، وخصوصًا إذا كنت تتقاضى أجرًا على ذلك.",
+      "انشر حيث يتوقع الناس ذلك، واسأل مشرف المجموعة أولًا. بلا رسائل مزعجة أو جماعية.",
+      "لا تقييمات أو مراجعات أو تثبيتات مشتراة أو مزيفة. Google Play يمنعها.",
+      "لا تَعِد إلا بما أعلنّاه: لا أسعار ولا جوائز ولا مواعيد من عندك."
+    ],
+    "contactTitle": "هل نتحدث؟",
+    "contactText": "اكتب بلغتك أو بالإنجليزية، عبر واتساب أو البريد الإلكتروني.",
+    "whoamiMaterial": {
+      "animation": "رسوم متحركة",
+      "picture": "صورة",
+      "icon": "أيقونة"
+    }
+  },
+  "ko": {
+    "nav": "홍보 파트너",
+    "metaTitle": "MBG Games 홍보 파트너 모집 – 11개 언어의 영상, 문구, 아이디어",
+    "metaDescription": "MBG Games가 11개 언어의 홍보 파트너를 찾고 있어요. 바로 공유할 수 있는 영상, 이미지, QR 코드, 문구와 연락 방법을 안내해요.",
+    "eyebrow": "홍보 파트너 모집 · 11개 언어",
+    "h1": "우리 게임을 당신의 언어로 알려 주세요",
+    "lead": "MBG Puzzles와 ‘나는 누구일까요?’는 지금 무료이고 광고가 없으며, 호기심 많은 사람들을 위해 만들었어요. 필요한 것은 게임을 널리 알려 줄 사람이에요. 같은 언어를 쓰는 플레이어들이 어디에 모이는지 안다면 연락해 주세요.",
+    "whatsapp": "WhatsApp으로 연락하기",
+    "email": "이메일 보내기",
+    "seeMaterial": "자료 보기",
+    "message": "안녕하세요, MBG Games 홍보 파트너가 되고 싶어요.\n이름: \n국가와 도시: \n언어: \n게임을 홍보할 곳: ",
+    "early": {
+      "title": "첫 홍보 파트너가 되어 주세요",
+      "text": "MBG Games는 이제 시작이지만 꿈은 커요. 오늘은 11개 언어, 내일은 전 세계의 플레이어. 지금 함께하면서 세계적인 게임 브랜드를 첫걸음부터 같이 만들어 가요.",
+      "points": [
+        {
+          "h": "창립 홍보 파트너",
+          "p": "처음부터 이 이름으로 함께해요. 원하면 이 페이지에 이름과 국가를 소개해 드려요."
+        },
+        {
+          "h": "내 언어의 우선권",
+          "p": "나중에 일부 추가 기능은 유료 또는 구독으로 제공될 예정이에요. 그때 해당 언어와 국가의 유급 활동은 초기 파트너와 먼저 이야기해요."
+        },
+        {
+          "h": "앞으로의 방향에 의견 내기",
+          "p": "새 소식을 먼저 듣고, 플레이어들이 원하는 기능과 단어, 문구를 알려 주세요."
+        },
+        {
+          "h": "함께 성장할 기회",
+          "p": "새로운 나라마다 새로운 일이 생겨요: 그룹, 행사, 파트너. 우리와 함께 시작한 분은 함께 성장할 수 있어요."
+        }
+      ]
+    },
+    "whyTitle": "지금 함께하면 좋은 이유",
+    "why": [
+      {
+        "h": "추천하기 쉬워요",
+        "p": "게임은 지금 무료이고 광고가 없어요. 친구들은 돈을 내지 않고, 설치하기 전에 브라우저에서 먼저 해 볼 수 있어요."
+      },
+      {
+        "h": "모두 준비돼 있어요",
+        "p": "영상, 이미지, QR 코드, 복사할 문구가 이 페이지에 있어요. 오늘 바로 시작할 수 있어요."
+      },
+      {
+        "h": "당신의 언어, 당신의 의견",
+        "p": "그 언어의 커뮤니티와 유머, 습관은 당신이 가장 잘 알아요. 무엇이 통하는지, 게임 속 단어는 어떤지 의견을 들을게요."
+      }
+    ],
+    "promise": "솔직히 말씀드리면 지금은 정해진 보수가 없어요. 함께 일하기로 하면 할 일과 보수를 시작 전에 서면으로 정해요.",
+    "langTitle": "찾고 있는 언어",
+    "langIntro": "모든 언어의 홍보 파트너가 필요하고, 특히 코소보에서 먼 곳에서 쓰는 언어가 필요해요.",
+    "whoTitle": "이런 분을 찾아요",
+    "who": [
+      "페이지, 그룹, 채널을 운영하는 분",
+      "언어 교사와 과외 선생님",
+      "아는 사람이 많은 학생과 퍼즐 팬",
+      "짧은 영상을 만드는 분",
+      "카페, 도서관, 학교, 동호회"
+    ],
+    "stepsTitle": "진행 방법",
+    "steps": [
+      {
+        "h": "연락해 주세요",
+        "p": "이름, 국가, 언어, 게임을 공유할 곳을 알려 주세요."
+      },
+      {
+        "h": "이야기해요",
+        "p": "직접 답장하고, 무엇부터 해 볼지 함께 정해요."
+      },
+      {
+        "h": "공유해요",
+        "p": "아래 자료를 쓰되 자신의 말로 전해 주세요."
+      },
+      {
+        "h": "결과를 알려 주세요",
+        "p": "무엇을 올렸고 반응이 어땠는지 짧게 보내 주세요. 그다음 단계를 함께 계획해요."
+      }
+    ],
+    "materialTitle": "다운로드 자료",
+    "materialIntro": "MBG Games를 알리는 데 모두 사용할 수 있어요. 로고와 캐릭터는 바꾸지 말아 주세요.",
+    "video": {
+      "h": "43초 영상",
+      "p": "핍 교수(Professor Pip)와 브루모(Brummo), 작은 로봇이 MBG Puzzles의 두 게임, 실시간 대결, 컴퓨터와의 경주, 그리고 \"나는 누구일까요?\"를 보여 줘요. Reels, Shorts, TikTok, WhatsApp 상태에 맞는 세로 영상이에요."
+    },
+    "videoOther": "다른 언어 영상",
+    "videoNote": "한국어 영상은 아직 없어서 영어 영상을 보여 드려요.",
+    "pictures": {
+      "post": "게시물용 이미지",
+      "characters": "핍과 브루모",
+      "phone": "휴대폰 속 게임 화면",
+      "icon": "MBG 아이콘",
+      "qr": "mbggames.com QR 코드"
+    },
+    "download": "다운로드",
+    "copy": "복사",
+    "copied": "복사됨",
+    "textsTitle": "복사할 문구",
+    "textsIntro": "하나를 골라 자신의 말투로 바꿔 보세요. 링크는 이미 들어 있어요.",
+    "texts": [
+      {
+        "for": "친구와 가족",
+        "text": "오늘의 단어를 3번 만에 🟩🟩🟩🟩🟩 내일 나를 이길 사람?"
+      },
+      {
+        "for": "친구 한 명에게 도전",
+        "text": "단어 대결을 신청할게. 먼저 푸는 사람이 이기고, 진 사람이 커피 사기 ☕"
+      },
+      {
+        "for": "페이지와 그룹",
+        "text": "오늘의 숫자와 단어는 모두에게 똑같아요. 몇 번 만에 풀 수 있나요? 무료, 광고 없음."
+      },
+      {
+        "for": "선생님",
+        "text": "5분 어휘 워밍업: 11개 언어로 만나는 오늘의 단어, 단어마다 뜻풀이까지. 광고 없음, 가입 불필요."
+      },
+      {
+        "for": "그룹 관리자에게 문의",
+        "text": "안녕하세요, MBG Puzzles는 우리말로 매일 새 퍼즐이 나오는 광고 없는 무료 단어·숫자 게임이에요. 일주일에 한 번 글을 올려도 괜찮을까요? 그룹 규칙을 잘 지킬게요."
+      },
+      {
+        "for": "MBG Puzzles: 컴퓨터와",
+        "text": "어떻게 플레이할까요? 🙂 혼자 · 🌍 사람과 · 🤖 컴퓨터와 · 🤝 친구에게 도전하기\n🤖 같은 퍼즐로 컴퓨터와 경주해요 – 인터넷 없이도 돼요."
+      },
+      {
+        "for": "나는 누구일까요?",
+        "text": "나는 누구일까요? 힌트를 하나씩 보며 사람, 동물, 물건을 맞혀 보세요.",
+        "link": "whoami"
+      },
+      {
+        "for": "MBG Games",
+        "text": "MBG Games는 GLINTR – Global Insourcing & Trading의 브랜드예요",
+        "link": "home"
+      }
+    ],
+    "ideasTitle": "효과 있는 아이디어",
+    "ideas": [
+      {
+        "h": "어제의 단어",
+        "p": "어제의 단어를 뜻과 함께 올리고, 오늘의 단어가 기다린다고 알려 주세요."
+      },
+      {
+        "h": "부탁 대신 대결",
+        "p": "앱에서 친구에게 도전 코드를 보내 보세요. 설치해 달라는 부탁보다 도전에 더 잘 응해요."
+      },
+      {
+        "h": "대결 시간",
+        "p": "그룹과 시간을 정해(예: 21:00) 서로 실시간으로 겨뤄 보세요."
+      },
+      {
+        "h": "수업의 첫 5분",
+        "p": "가르치는 언어의 오늘의 단어로 수업을 시작해 보세요."
+      },
+      {
+        "h": "테이블 위 QR 코드",
+        "p": "카페, 도서관, 대기실에 QR 코드를 인쇄해 두세요."
+      },
+      {
+        "h": "나만의 영상",
+        "p": "우리 영상을 올리거나, 오늘의 숫자를 푸는 모습을 직접 찍어 보세요."
+      }
+    ],
+    "rulesTitle": "공정하게 해요",
+    "rules": [
+      "게임을 홍보하고 있다는 점을 분명히 밝혀 주세요. 보수를 받는다면 꼭 밝혀야 해요.",
+      "어울리는 곳에 올리고 먼저 그룹 관리자에게 물어보세요. 스팸과 대량 메시지는 안 돼요.",
+      "돈을 주고 산 리뷰, 가짜 평점이나 설치는 안 돼요. Google Play에서 금지해요.",
+      "우리가 발표한 내용만 약속해 주세요. 가격, 경품, 날짜를 임의로 말하지 마세요."
+    ],
+    "contactTitle": "이야기 나눠 볼까요?",
+    "contactText": "자신의 언어나 영어로, WhatsApp이나 이메일로 보내 주세요.",
+    "whoamiMaterial": {
+      "animation": "애니메이션",
+      "picture": "이미지",
+      "icon": "아이콘"
+    }
+  }
+}

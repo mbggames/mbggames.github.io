@@ -9,7 +9,11 @@ Addresses:
   https://mbggames.com/puzzles/        MBG Puzzles (11 languages: /puzzles/sq/ ... /puzzles/ko/)
   https://mbggames.com/puzzles/play/   web preview of the game
   https://mbggames.com/whoami/         Who Am I? (upload the game into a folder "whoami")
+  https://mbggames.com/promoters/      become a promoter (texts: content/promoters.json, files: assets/promo/)
+  https://mbggames.com/terms/          terms of service (texts: content/terms.json)
   https://mbggames.com/privacy.html    privacy policy (the link in Play Console stays the same)
+
+Google Play links: site.json, playUrl (MBG Puzzles) and whoamiPlayUrl (Who Am I?).
 
 Change something: open the file on github.com > pencil > Commit changes. 1-2 minutes later it
 is online (Actions tab: "Publish website" turns green). Details: README.md.

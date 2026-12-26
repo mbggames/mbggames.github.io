@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Play against a person · MBG Puzzles</title>
+<meta name="theme-color" content="#E6EBEF">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icons/favicon.png" type="image/png">
+<link rel="preload" href="fonts/AtkinsonHyperlegibleMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/game.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/preview.css">
+</head>
+<body class="match-page">
+<!-- Version 1.12: playing against a person - a live match or a friend challenge (js/app/match.js) -->
+<div class="app match" id="app">
+  <header class="topbar">
+    <button type="button" class="brand homebtn" id="btnHome">
+      <svg class="back" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      <span class="mark" aria-hidden="true"><span class="mt o">M</span><span class="mt q">B</span><span class="mt x">G</span></span>
+      <span class="brandtext">
+        <span class="appname" id="appName"></span>
+        <span class="appby" id="appBy"></span>
+      </span>
+    </button>
+    <div class="tools"><span class="mx-clock" id="clock" hidden></span></div>
+  </header>
+
+  <!-- the two players: flag, name, tries; the other player's clues without their letters -->
+  <div class="status mx-players" id="players" hidden>
+    <div class="mx-side me" id="sideMe">
+      <span class="mx-who"><span class="mx-flag" id="meFlag"></span><strong id="meName"></strong></span>
+      <span class="mx-tries" id="meTries"></span>
+    </div>
+    <span class="mx-vs" aria-hidden="true">–</span>
+    <div class="mx-side opp" id="sideOpp">
+      <span class="mx-who"><span class="mx-flag" id="oppFlag"></span><strong id="oppName"></strong></span>
+      <span class="mx-tries" id="oppTries"></span>
+      <div class="mx-oppclues" id="oppClues" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <section class="boardcard" id="boardcard">
+    <main class="history" id="history" aria-label="Game board" tabindex="-1">
+      <!-- pick, search, friend and result panels; only one at a time -->
+      <div class="mx-panel" id="panel"></div>
+      <div class="log" id="log" aria-live="polite" aria-relevant="additions"></div>
+    </main>
+  </section>
+
+  <form id="entryForm" autocomplete="off" novalidate hidden>
+    <label id="promptLabel" class="sr-only" for="guess"></label>
+    <div class="entryrow">
+      <div class="field">
+        <input id="guess" name="guess" type="text" inputmode="text" autocomplete="off" autocorrect="off"
+               autocapitalize="none" spellcheck="false" enterkeyhint="go" maxlength="40">
+        <span class="counter" id="counter" aria-hidden="true"></span>
+      </div>
+    </div>
+    <p class="hint" id="hint" role="status" aria-live="polite" hidden></p>
+  </form>
+
+  <footer class="actions" id="actions" hidden>
+    <button type="button" class="btn quit" id="btnGiveUp"></button>
+    <span class="grow"></span>
+    <button type="submit" class="btn submit" id="btnSend" form="entryForm"></button>
+  </footer>
+</div>
+
+<div class="mx-count" id="countdown" hidden aria-live="assertive">
+  <div class="mx-count-in"><span id="cdFound"></span><strong id="cdNum"></strong><span id="cdText"></span></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<dialog class="dlg" id="dlgConfirm" aria-labelledby="cfTitle">
+  <form method="dialog" class="dlg-body">
+    <h2 id="cfTitle"></h2>
+    <p id="cfText"></p>
+    <div class="dlg-actions">
+      <button value="cancel" class="btn ghost" id="cfCancel"></button>
+      <button value="ok" class="btn submit" id="cfOk"></button>
+    </div>
+  </form>
+</dialog>
+
+<noscript><p class="noscript">MBG Puzzles needs JavaScript. Please enable it in your browser settings.</p></noscript>
+<script src="js/app/edition.js"></script>
+<script src="js/vendor/capacitor.js"></script>
+<script src="js/vendor/capacitor-app.js"></script>
+<script src="js/vendor/native-purchases.js"></script>
+<script src="js/app/i18n-app.js"></script>
+<script src="js/app/i18n-match.js"></script>
+<script src="js/shared/hangul.js"></script>
+<script src="js/app/access.js"></script>
+<script src="js/app/app.js"></script>
+<script src="js/app/flags.js"></script>
+<script src="js/app/langmenu.js"></script>
+<script src="js/app/billing.js"></script>
+<script src="js/app/paywall.js"></script>
+<script src="js/app/preview.js"></script>
+<script src="js/app/credits.js"></script>
+<script src="js/app/countries.js"></script>
+<script src="js/shared/storage.js"></script>
+<script src="js/shared/stats.js"></script>
+<script src="js/shared/daily.js"></script>
+<script src="js/app/transfer.js"></script>
+<script src="js/app/sheets.js"></script>
+<script src="js/app/account.js"></script>
+<script src="js/app/world.js"></script>
+<script src="js/shared/audio.js"></script>
+<script src="js/word/config.js"></script>
+<script src="js/word/i18n.js"></script>
+<script src="js/word/engine.js"></script>
+<script src="js/app/meaning.js"></script>
+<script src="js/app/match-words.js"></script>
+<script src="js/app/bot.js"></script>
+<script src="js/app/lengthpick.js"></script>
+<script src="js/app/match.js"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
   "ogLocale": "pt_BR",
   "meta": {
     "title": "MBG Puzzles – Quebre o código e Adivinhe a palavra: jogos de lógica grátis em 11 idiomas",
-    "description": "Dois jogos de lógica grátis para Android: Quebre o código (descubra o número secreto) e Adivinhe a palavra (descubra a palavra secreta, de 4 a 8 letras). Em português e mais 10 idiomas, sem anúncios, offline.",
+    "description": "Dois jogos de lógica grátis para Android: Quebre o código (descubra o número secreto) e Adivinhe a palavra (descubra a palavra secreta, de 4 a 8 letras). Em português e mais 10 idiomas, sem anúncios, offline. Jogue sozinho, com uma pessoa ou com o computador.",
     "keywords": "jogo de palavras em português, adivinhe a palavra, jogos de lógica, jogos para o cérebro, jogo de números, palavra do dia, Wordle em português, jogo da senha, Mastermind com números, quebre o código, jogos grátis sem anúncios, jogos para crianças, Android, offline"
   },
   "ui": {
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Grátis · sem anúncios · sem limites",
     "h1": "Um jogo de palavras e um jogo de números, em onze idiomas",
-    "lead": "MBG Puzzles é um app grátis para Android com dois jogos de lógica. Em Quebre o código você descobre um número secreto; em Adivinhe a palavra, uma palavra secreta. Cada tentativa recebe pistas coloridas. Jogue em português, inglês, albanês, bósnio, alemão, espanhol, francês, turco, polonês, árabe ou coreano.",
+    "lead": "MBG Puzzles é um app grátis para Android com dois jogos de lógica. Em Quebre o código você descobre um número secreto; em Adivinhe a palavra, uma palavra secreta. Cada tentativa recebe pistas coloridas. Jogue em português, inglês, albanês, bósnio, alemão, espanhol, francês, turco, polonês, árabe ou coreano. Jogue sozinho, com uma pessoa ou com o computador.",
     "soon": "Em breve no Google Play · em 11 idiomas",
     "soonNote": "Teste fechado concluído – agora em análise pelo Google. Para celulares e tablets Android.",
     "live": "Baixe no Google Play",
@@ -41,7 +41,7 @@
       ],
       [
         "Preço",
-        "Grátis no lançamento por cerca do primeiro mês (sem anúncios); depois, uma versão paga"
+        "Grátis agora, sem anúncios"
       ],
       [
         "Aparelho",
@@ -50,6 +50,10 @@
       [
         "Idiomas",
         "Português (Brasil), inglês, albanês, bósnio, alemão, espanhol, francês, turco, polonês, árabe, coreano"
+      ],
+      [
+        "Formas de jogar",
+        "Sozinho, com uma pessoa ou com o computador"
       ],
       [
         "Palavras",
@@ -61,7 +65,7 @@
       ],
       [
         "Internet",
-        "Não precisa. Os dois jogos funcionam offline"
+        "Só para jogar com uma pessoa e para o top 20 mundial. Todo o resto funciona offline"
       ],
       [
         "Conta",
@@ -69,7 +73,7 @@
       ],
       [
         "Feito por",
-        "MBG – Merkur Beqiri Games, com sede no Kosovo, atuando no mundo todo"
+        "MBG Games, uma marca da GLINTR (Global Insourcing & Trading), com sede no Kosovo, atuando no mundo todo"
       ]
     ]
   },
@@ -98,6 +102,39 @@
         "Quantas partidas quiser, não só uma por dia"
       ]
     }
+  },
+  "modes": {
+    "title": "Como você quer jogar?",
+    "intro": "Primeiro escolha com quem jogar, depois números ou palavras. Tudo em uma só tela.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Sozinho",
+        "p": "No seu ritmo. Suas melhores pontuações vão para o top 20 mundial."
+      },
+      {
+        "icon": "🌍",
+        "h": "Com uma pessoa",
+        "p": "Uma partida ao vivo com um jogador de verdade: ganha quem resolver primeiro."
+      },
+      {
+        "icon": "🤖",
+        "h": "Com o computador",
+        "p": "Corra contra o computador no mesmo desafio – também sem internet.",
+        "levels": [
+          "Fácil",
+          "Médio",
+          "Difícil"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Desafiar um amigo",
+        "p": "Receba um código, envie para um amigo e vejam quem precisa de menos tentativas."
+      }
+    ],
+    "length": "Antes de uma partida ou corrida, você escolhe o tamanho: de 4 a 8 dígitos ou letras.",
+    "alt": "A tela inicial do MBG Puzzles: sozinho, com uma pessoa ou com o computador, depois números ou palavras."
   },
   "clues": {
     "title": "Como funcionam as pistas",
@@ -146,6 +183,10 @@
       {
         "h": "Sem anúncios, sem limites",
         "p": "A versão grátis não tem anúncios nem compras. Jogue quantas partidas quiser."
+      },
+      {
+        "h": "O que significa?",
+        "p": "Depois que a palavra é descoberta, um toque abre a explicação dela no Wikcionário."
       },
       {
         "h": "Funciona offline",
@@ -197,7 +238,7 @@
         "p": "O mesmo desafio do dia para todos vira uma competição amigável diária, em casa ou na escola."
       }
     ],
-    "calm": "Tranquilo por natureza: sem anúncios e sem chat. Um tempo de tela calmo e concentrado."
+    "calm": "Tranquilo por natureza: sem anúncios e sem rastreamento. Um tempo de tela calmo e concentrado."
   },
   "languages": {
     "title": "Onze idiomas",
@@ -221,12 +262,16 @@
       },
       {
         "q": "É grátis mesmo?",
-        "a": "Sim! O MBG Puzzles já está no Google Play. O app completo para Android é grátis durante nossa oferta de lançamento de aproximadamente um mês, sem anúncios nem limites. A versão web também é gratuita."
+        "a": "Sim! O MBG Puzzles já está no Google Play. O app completo para Android agora é grátis, sem anúncios nem limites. A versão web também é gratuita."
       },
       {
         "q": "Onde eu baixo?",
         "a_soon": "O MBG Puzzles passou no teste fechado e está em análise pelo Google; muito em breve estará no Google Play, para celulares e tablets Android. Até lá, você pode jogar no navegador neste site. Ainda não há versão para iPhone.",
         "a_live": "Baixe agora no [Google Play](play) para celulares e tablets Android. Estamos preparando a versão para iOS."
+      },
+      {
+        "q": "Posso jogar contra outra pessoa ou contra o computador?",
+        "a": "Sim. Em uma partida ao vivo, você e um jogador que escolheu o mesmo jogo e o mesmo tamanho recebem o mesmo desafio, e ganha quem resolver primeiro. Você também pode enviar um código de convite a um amigo ou correr contra o computador em três níveis, mesmo offline. Tudo isso também funciona na versão para navegador."
       },
       {
         "q": "Adivinhe a palavra é como o Wordle?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "É adequado para crianças?",
-        "a": "Sim, a partir de uns 9 anos. Não há anúncios, chat nem links para redes sociais, e nada sobre o jogador sai do celular."
+        "a": "Sim, a partir de uns 9 anos. Não há anúncios nem links para redes sociais. Em uma partida, o outro jogador vê só uma bandeira, o número de tentativas e as cores das pistas, e o nome apenas se já estiver no top 20 mundial."
       },
       {
         "q": "Precisa de internet?",
-        "a": "Não. Os dois jogos e os desafios do dia funcionam offline."
+        "a": "Não para jogar sozinho nem para correr contra o computador: os dois jogos e os desafios do dia funcionam offline. Só as partidas com uma pessoa e o top 20 mundial precisam de internet."
       },
       {
         "q": "Como funcionam as dicas?",
@@ -255,11 +300,11 @@
       {
         "q": "Que dados o app coleta?",
         "a": "Nenhum. Não há conta, publicidade nem análise de uso. Nomes, pontos e configurações ficam no seu celular. Leia a [política de privacidade](privacy).",
-        "a_world": "Nenhum, a não ser que você escolha. O top 20 mundial (a partir de 16 anos) mostra seu nome de jogador, seu país e seus melhores pontos. A conta MBG é opcional e guarda seus pontos em todo celular. Não há publicidade nem análise de uso. Leia a [política de privacidade](privacy)."
+        "a_world": "Nenhum, a não ser que você escolha. O top 20 mundial (a partir de 16 anos) mostra seu nome de jogador, seu país e seus melhores pontos. A conta MBG é opcional e guarda seus pontos em todo celular. Não há publicidade nem análise de uso. Quando você joga com uma pessoa, suas tentativas vão para o nosso servidor, que as avalia. Leia a [política de privacidade](privacy)."
       },
       {
         "q": "Quem faz o MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, os jogos do desenvolvedor independente Merkur Beqiri. A MBG tem sede no Kosovo e atua no mundo todo: os jogos são feitos para jogadores de qualquer lugar, em onze idiomas. Dúvidas e ideias são bem-vindas por [telefone](tel), [WhatsApp](whatsapp) ou [e-mail](mailto)."
+        "a": "MBG Games, uma marca da GLINTR – Global Insourcing & Trading. A GLINTR foi fundada em 2009 por Merkur Beqiri. A MBG Games tem sede no Kosovo e atua no mundo todo: os jogos são feitos para jogadores de qualquer lugar, em onze idiomas. Dúvidas e ideias são bem-vindas por [telefone](tel), [WhatsApp](whatsapp) ou [e-mail](mailto)."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Dúvidas ou ideias?",
-    "text": "Escreva para mim – eu leio todas as mensagens.",
+    "text": "Escreva para nós: lemos todas as mensagens.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Telefone",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles já está no Google Play!",
     "p1": "Após testes alfa bem-sucedidos, o Google aprovou o lançamento do MBG Puzzles. O aplicativo já está disponível no Google Play em 11 idiomas: {langs}.",
-    "p2": "Baixe agora o aplicativo completo para Android e jogue de graça durante nossa oferta de lançamento de aproximadamente um mês — sem anúncios nem limites.",
+    "p2": "Baixe agora o aplicativo completo para Android e jogue de graça — sem anúncios nem limites.",
     "p3": "Enquanto isso, estamos preparando a versão para iOS. Aproveite o lançamento e divirta-se!"
   }
 }

@@ -5,7 +5,7 @@
   "ogLocale": "sq_AL",
   "meta": {
     "title": "MBG Puzzles – Zhblloko kodin dhe Gjeje fjalën, lojëra falas për trurin në 11 gjuhë",
-    "description": "Dy lojëra logjike falas për Android: Zhblloko kodin (gjej numrin e fshehtë) dhe Gjeje fjalën (gjej fjalën e fshehtë, 4–8 shkronja). Në shqip dhe 10 gjuhë të tjera, pa reklama, pa internet.",
+    "description": "Dy lojëra logjike falas për Android: Zhblloko kodin (gjej numrin e fshehtë) dhe Gjeje fjalën (gjej fjalën e fshehtë, 4–8 shkronja). Në shqip dhe 10 gjuhë të tjera, pa reklama, pa internet. Luaj vetëm, me një njeri ose me kompjuterin.",
     "keywords": "lojë fjalësh në shqip, lojë me fjalë, lojë me numra, lojëra për trurin, lojëra logjike, gjej fjalën, fjala e ditës, lojë si Wordle në shqip, Mastermind me numra, zhblloko kodin, lojëra falas pa reklama, lojëra për fëmijë, Android, Kosovë, Shqipëri"
   },
   "ui": {
@@ -13,7 +13,7 @@
     "nav": {
       "games": "Lojërat",
       "clues": "Si luhet",
-      "daily": "Lojërat e ditës",
+      "daily": "Sfidat e ditës",
       "languages": "Gjuhët",
       "faq": "Pyetje"
     },
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Falas · pa reklama · pa kufi",
     "h1": "Një lojë me fjalë dhe një lojë me numra, në njëmbëdhjetë gjuhë",
-    "lead": "MBG Puzzles është një aplikacion falas për Android me dy lojëra logjike. Te Zhblloko kodin gjen një numër të fshehtë, te Gjeje fjalën një fjalë të fshehtë. Çdo provë merr ndihma me ngjyra. Luaj në shqip, anglisht, boshnjakisht, gjermanisht, spanjisht, frëngjisht, turqisht, polonisht, portugalisht, arabisht ose koreanisht.",
+    "lead": "MBG Puzzles është një aplikacion falas për Android me dy lojëra logjike. Te Zhblloko kodin gjen një numër të fshehtë, te Gjeje fjalën një fjalë të fshehtë. Çdo provë merr ndihma me ngjyra. Luaj në shqip, anglisht, boshnjakisht, gjermanisht, spanjisht, frëngjisht, turqisht, polonisht, portugalisht, arabisht ose koreanisht. Luaj vetëm, me një njeri ose me kompjuterin.",
     "soon": "Së shpejti në Google Play · në 11 gjuhë",
     "soonNote": "Testi i mbyllur u kalua – tani në shqyrtim nga Google. Për telefona dhe tableta Android.",
     "live": "Shkarkoje nga Google Play",
@@ -41,7 +41,7 @@
       ],
       [
         "Çmimi",
-        "Falas në fillim për rreth muajin e parë (pa reklama); pastaj version me pagesë"
+        "Falas tani, pa reklama"
       ],
       [
         "Pajisja",
@@ -50,6 +50,10 @@
       [
         "Gjuhët",
         "Shqip, anglisht, boshnjakisht, gjermanisht, spanjisht, frëngjisht, turqisht, polonisht, portugalisht (Brazil), arabisht, koreanisht"
+      ],
+      [
+        "Mënyrat e lojës",
+        "Vetëm, me një njeri ose me kompjuterin"
       ],
       [
         "Fjalët",
@@ -61,7 +65,7 @@
       ],
       [
         "Interneti",
-        "Nuk nevojitet. Të dyja lojërat punojnë pa internet"
+        "Vetëm për lojën me një njeri dhe për 20 më të mirët në botë. Gjithçka tjetër punon pa internet"
       ],
       [
         "Llogaria",
@@ -69,7 +73,7 @@
       ],
       [
         "Bërë nga",
-        "MBG – Merkur Beqiri Games, me bazë në Kosovë, vepron në mbarë botën"
+        "MBG Games, markë e GLINTR (Global Insourcing & Trading), me bazë në Kosovë, vepron në mbarë botën"
       ]
     ]
   },
@@ -99,6 +103,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "Si do të luash?",
+    "intro": "Së pari zgjidh me kë do të luash, pastaj numra ose fjalë. Gjithçka në një ekran.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Vetëm",
+        "p": "Me ritmin tënd. Rezultatet më të mira shkojnë te 20 më të mirët në botë."
+      },
+      {
+        "icon": "🌍",
+        "h": "Me një njeri",
+        "p": "Ndeshje e drejtpërdrejtë me një lojtar të vërtetë: fiton kush e zgjidh i pari."
+      },
+      {
+        "icon": "🤖",
+        "h": "Me kompjuterin",
+        "p": "Garë me kompjuterin në të njëjtën enigmë – edhe pa internet.",
+        "levels": [
+          "I lehtë",
+          "Mesatar",
+          "I vështirë"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Sfido një shok",
+        "p": "Merr një kod, dërgoja një shoku dhe shih kush ka nevojë për më pak prova."
+      }
+    ],
+    "length": "Para një ndeshjeje ose gare zgjedh gjatësinë: 4 deri në 8 shifra ose shkronja.",
+    "alt": "Ekrani kryesor i MBG Puzzles: vetëm, me një njeri ose me kompjuterin, pastaj numra ose fjalë."
+  },
   "clues": {
     "title": "Si funksionojnë ndihmat",
     "intro": "Pas çdo prove, çdo shkronjë ose shifër merr një ngjyrë.",
@@ -119,7 +156,7 @@
     "repeat": "Shkronjat dhe shifrat e përsëritura numërohen një nga një. Nëse përgjigja ka një A dhe ti shkruan dy, vetëm njëra prej tyre bëhet e gjelbër ose e verdhë."
   },
   "daily": {
-    "title": "Lojërat e ditës",
+    "title": "Sfidat e ditës",
     "lead": "Çdo ditë ka një numër të ditës dhe një fjalë të ditës në secilën gjuhë. Të gjithë marrin të njëjtën lojë, ndaj rezultatet mund t’i krahasosh me shokët dhe familjen.",
     "points": [
       "Numri i ditës ka 4 deri në 8 shifra, fjala e ditës 4 deri në 8 shkronja (në arabisht 4 deri në 6). Gjatësitë ndryshojnë çdo ditë, njësoj për të gjithë.",
@@ -146,6 +183,10 @@
       {
         "h": "Pa reklama, pa kufi",
         "p": "Versioni falas nuk ka reklama dhe as blerje. Luaj sa lojëra të duash."
+      },
+      {
+        "h": "Çfarë do të thotë?",
+        "p": "Pasi të gjendet fjala, me një prekje hapet shpjegimi i saj në Wiktionary."
       },
       {
         "h": "Punon pa internet",
@@ -197,7 +238,7 @@
         "p": "E njëjta lojë e ditës për të gjithë bëhet një garë miqësore çdo ditë, në shtëpi ose në shkollë."
       }
     ],
-    "calm": "E qetë që në krijim: pa reklama dhe pa chat. Kohë para ekranit, e qetë dhe e përqendruar."
+    "calm": "E qetë që në krijim: pa reklama dhe pa gjurmim. Kohë para ekranit, e qetë dhe e përqendruar."
   },
   "languages": {
     "title": "Njëmbëdhjetë gjuhë",
@@ -221,12 +262,16 @@
       },
       {
         "q": "A është vërtet falas?",
-        "a": "Po! MBG Puzzles tashmë është në Google Play. Aplikacioni i plotë për Android mund të luhet falas gjatë ofertës së lansimit, për rreth një muaj, pa reklama e pa kufizime. Edhe versioni në shfletues është falas."
+        "a": "Po! MBG Puzzles tashmë është në Google Play. Aplikacioni i plotë për Android tani është falas, pa reklama e pa kufizime. Edhe versioni në shfletues është falas."
       },
       {
         "q": "Ku mund ta shkarkoj?",
         "a_soon": "MBG Puzzles e kaloi testin e mbyllur dhe është në shqyrtim nga Google; shumë shpejt do të jetë në Google Play, për telefona dhe tableta Android. Deri atëherë mund ta luash në shfletues në këtë faqe. Version për iPhone nuk ka ende.",
         "a_live": "Shkarkoje tani nga [Google Play](play) për telefona dhe tableta Android. Versioni për iOS është duke u përgatitur."
+      },
+      {
+        "q": "A mund të luaj kundër një njeriu tjetër ose kompjuterit?",
+        "a": "Po. Në një ndeshje të drejtpërdrejtë, ti dhe një lojtar që ka zgjedhur të njëjtën lojë dhe gjatësi merrni të njëjtën enigmë, dhe fiton kush e zgjidh i pari. Mund t’i dërgosh edhe një shoku një kod ftese, ose të bësh garë me kompjuterin në tri nivele, edhe pa internet. E gjithë kjo punon edhe në versionin në shfletues."
       },
       {
         "q": "A është Gjeje fjalën si Wordle?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "A është e përshtatshme për fëmijë?",
-        "a": "Po, nga rreth 9 vjeç. Nuk ka reklama, chat apo lidhje me rrjete sociale, dhe asgjë për lojtarin nuk del nga telefoni."
+        "a": "Po, nga rreth 9 vjeç. Nuk ka reklama apo lidhje me rrjete sociale. Në një ndeshje, lojtari tjetër sheh vetëm një flamur, numrin e provave dhe ngjyrat e ndihmave, kurse emrin vetëm nëse është tashmë te 20 më të mirët në botë."
       },
       {
         "q": "A duhet interneti?",
-        "a": "Jo. Të dyja lojërat dhe lojërat e ditës punojnë pa internet."
+        "a": "Jo për të luajtur vetëm ose për garë me kompjuterin: të dyja lojërat dhe sfidat e ditës punojnë pa internet. Vetëm ndeshjet me një njeri dhe lista e 20 më të mirëve në botë kërkojnë internet."
       },
       {
         "q": "Si funksionojnë sugjerimet?",
@@ -255,11 +300,11 @@
       {
         "q": "Çfarë të dhënash mbledh aplikacioni?",
         "a": "Asnjë. Nuk ka llogari, reklama apo analitikë. Emrat, pikët dhe cilësimet mbeten në telefonin tënd. Lexo [politikën e privatësisë](privacy).",
-        "a_world": "Asgjë, përveç nëse e zgjedh vetë. Lista botërore e 20 më të mirëve (nga 16 vjeç) shfaq emrin e lojtarit, shtetin dhe pikët më të mira. Llogaria MBG është sipas dëshirës dhe i ruan pikët në çdo telefon. Nuk ka reklama apo analitikë. Lexo [politikën e privatësisë](privacy)."
+        "a_world": "Asgjë, përveç nëse e zgjedh vetë. Lista botërore e 20 më të mirëve (nga 16 vjeç) shfaq emrin e lojtarit, shtetin dhe pikët më të mira. Llogaria MBG është sipas dëshirës dhe i ruan pikët në çdo telefon. Nuk ka reklama apo analitikë. Kur luan me një njeri, provat e tua shkojnë te serveri ynë, që i vlerëson. Lexo [politikën e privatësisë](privacy)."
       },
       {
         "q": "Kush e bën MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, lojërat e zhvilluesit të pavarur Merkur Beqiri. MBG ka bazën në Kosovë dhe vepron në mbarë botën: lojërat janë bërë për lojtarë kudo, në njëmbëdhjetë gjuhë. Pyetjet dhe idetë janë të mirëseardhura me [telefon](tel), në [WhatsApp](whatsapp) ose me [e-mail](mailto)."
+        "a": "MBG Games, markë e GLINTR – Global Insourcing & Trading. GLINTR u themelua në vitin 2009 nga Merkur Beqiri. MBG Games ka bazën në Kosovë dhe vepron në mbarë botën: lojërat janë bërë për lojtarë kudo, në njëmbëdhjetë gjuhë. Pyetjet dhe idetë janë të mirëseardhura me [telefon](tel), në [WhatsApp](whatsapp) ose me [e-mail](mailto)."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Pyetje apo ide?",
-    "text": "Më shkruaj – e lexoj çdo mesazh.",
+    "text": "Na shkruaj, e lexojmë çdo mesazh.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Telefoni",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles tani në Google Play!",
     "p1": "Pas testimit të suksesshëm alfa, Google e miratoi publikimin e MBG Puzzles. Aplikacioni tani gjendet në Google Play në 11 gjuhë: {langs}.",
-    "p2": "Shkarkoje sot lojën e plotë për Android dhe luaj falas gjatë ofertës sonë të lansimit, për rreth një muaj — pa reklama dhe pa kufizime.",
+    "p2": "Shkarkoje sot lojën e plotë për Android dhe luaj falas — pa reklama dhe pa kufizime.",
     "p3": "Ndërkohë, po e përgatisim edhe versionin për iOS. Bashkohu me ne dhe sfidoje mendjen!"
   }
 }

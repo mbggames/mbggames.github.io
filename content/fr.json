@@ -5,7 +5,7 @@
   "ogLocale": "fr_FR",
   "meta": {
     "title": "MBG Puzzles – Casse le code et Devine le mot : jeux de logique gratuits en 11 langues",
-    "description": "Deux jeux de logique gratuits pour Android : Casse le code (trouve le nombre secret) et Devine le mot (trouve le mot secret, de 4 à 8 lettres). En français et 10 autres langues, sans pub, hors ligne.",
+    "description": "Deux jeux de logique gratuits pour Android : Casse le code (trouve le nombre secret) et Devine le mot (trouve le mot secret, de 4 à 8 lettres). En français et 10 autres langues, sans pub, hors ligne. Joue seul, avec une personne ou avec l’ordinateur.",
     "keywords": "jeu de mots en français, devine le mot, jeux de logique, jeux pour le cerveau, jeu de chiffres, mot du jour, Wordle en français, Mastermind avec des chiffres, casse le code, jeux gratuits sans pub, jeux pour enfants, Android, hors ligne"
   },
   "ui": {
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Gratuit · sans pub · sans limites",
     "h1": "Un jeu de mots et un jeu de chiffres, en onze langues",
-    "lead": "MBG Puzzles est une appli gratuite pour Android avec deux jeux de logique. Dans Casse le code, tu cherches un nombre secret ; dans Devine le mot, un mot secret. Chaque essai reçoit des indices en couleurs. Joue en français, anglais, albanais, bosnien, allemand, espagnol, turc, polonais, portugais, arabe ou coréen.",
+    "lead": "MBG Puzzles est une appli gratuite pour Android avec deux jeux de logique. Dans Casse le code, tu cherches un nombre secret ; dans Devine le mot, un mot secret. Chaque essai reçoit des indices en couleurs. Joue en français, anglais, albanais, bosnien, allemand, espagnol, turc, polonais, portugais, arabe ou coréen. Joue seul, avec une personne ou avec l’ordinateur.",
     "soon": "Bientôt sur Google Play · en 11 langues",
     "soonNote": "Test fermé réussi – en cours d’examen par Google. Pour téléphones et tablettes Android.",
     "live": "Télécharger sur Google Play",
@@ -41,7 +41,7 @@
       ],
       [
         "Prix",
-        "Gratuite au lancement pendant environ le premier mois (sans pub) ; ensuite, une version payante"
+        "Gratuite en ce moment, sans pub"
       ],
       [
         "Appareil",
@@ -50,6 +50,10 @@
       [
         "Langues",
         "Français, anglais, albanais, bosnien, allemand, espagnol, turc, polonais, portugais (Brésil), arabe, coréen"
+      ],
+      [
+        "Façons de jouer",
+        "Seul, avec une personne ou avec l’ordinateur"
       ],
       [
         "Mots",
@@ -61,7 +65,7 @@
       ],
       [
         "Internet",
-        "Pas nécessaire. Les deux jeux marchent hors ligne"
+        "Seulement pour jouer avec une personne et pour le top 20 mondial. Tout le reste marche hors ligne"
       ],
       [
         "Compte",
@@ -69,7 +73,7 @@
       ],
       [
         "Créé par",
-        "MBG – Merkur Beqiri Games, basé au Kosovo, actif dans le monde entier"
+        "MBG Games, une marque de GLINTR (Global Insourcing & Trading), basée au Kosovo, active dans le monde entier"
       ]
     ]
   },
@@ -98,6 +102,39 @@
         "Autant de parties que tu veux, pas une seule par jour"
       ]
     }
+  },
+  "modes": {
+    "title": "Comment veux-tu jouer ?",
+    "intro": "Choisis d’abord avec qui tu joues, puis nombres ou mots. Tout tient sur un seul écran.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Seul",
+        "p": "À ton rythme. Tes meilleurs scores vont au top 20 mondial."
+      },
+      {
+        "icon": "🌍",
+        "h": "Avec une personne",
+        "p": "Un duel en direct avec un vrai joueur : le premier qui résout gagne."
+      },
+      {
+        "icon": "🤖",
+        "h": "Avec l’ordinateur",
+        "p": "Course contre l’ordinateur sur la même énigme – même sans internet.",
+        "levels": [
+          "Facile",
+          "Moyen",
+          "Difficile"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Défier un ami",
+        "p": "Obtiens un code, envoie-le à un ami et voyez qui a besoin du moins d’essais."
+      }
+    ],
+    "length": "Avant un duel ou une course, tu choisis la longueur : de 4 à 8 chiffres ou lettres.",
+    "alt": "L’écran d’accueil de MBG Puzzles : seul, avec une personne ou avec l’ordinateur, puis nombres ou mots."
   },
   "clues": {
     "title": "Comment marchent les indices",
@@ -146,6 +183,10 @@
       {
         "h": "Sans pub, sans limites",
         "p": "La version gratuite n’a ni pub ni achats. Joue autant de parties que tu veux."
+      },
+      {
+        "h": "Que veut dire ce mot ?",
+        "p": "Une fois le mot trouvé, une touche ouvre son explication sur le Wiktionnaire."
       },
       {
         "h": "Marche hors ligne",
@@ -197,7 +238,7 @@
         "p": "Le même défi du jour pour tous devient un petit concours amical chaque jour, à la maison ou à l’école."
       }
     ],
-    "calm": "Calme par nature : pas de pub, pas de chat. Un temps d’écran paisible et concentré."
+    "calm": "Calme par nature : pas de pub, pas de pistage. Un temps d’écran paisible et concentré."
   },
   "languages": {
     "title": "Onze langues",
@@ -221,12 +262,16 @@
       },
       {
         "q": "C’est vraiment gratuit ?",
-        "a": "Oui ! MBG Puzzles est maintenant sur Google Play. L’application Android complète est gratuite pendant notre offre de lancement d’environ un mois, sans publicité ni limites. La version web est aussi gratuite."
+        "a": "Oui ! MBG Puzzles est maintenant sur Google Play. L’application Android complète est gratuite en ce moment, sans publicité ni limites. La version web est aussi gratuite."
       },
       {
         "q": "Où la télécharger ?",
         "a_soon": "MBG Puzzles a réussi son test fermé et est en cours d’examen par Google ; l’appli arrive très bientôt sur Google Play, pour téléphones et tablettes Android. D’ici là, tu peux jouer dans ton navigateur sur ce site. Il n’y a pas encore de version iPhone.",
         "a_live": "Télécharge-la maintenant sur [Google Play](play) pour téléphones et tablettes Android. Nous préparons la version iOS."
+      },
+      {
+        "q": "Puis-je jouer contre une autre personne ou contre l’ordinateur ?",
+        "a": "Oui. Dans un duel en direct, toi et un joueur qui a choisi le même jeu et la même longueur recevez la même énigme, et le premier qui la résout gagne. Tu peux aussi envoyer un code d’invitation à un ami, ou affronter l’ordinateur à trois niveaux, même hors ligne. Tout cela marche aussi dans la version pour navigateur."
       },
       {
         "q": "Devine le mot ressemble-t-il à Wordle ?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "Est-ce adapté aux enfants ?",
-        "a": "Oui, dès 9 ans environ. Pas de pub, pas de chat, pas de liens vers les réseaux sociaux, et rien sur le joueur ne quitte le téléphone."
+        "a": "Oui, dès 9 ans environ. Pas de pub, pas de liens vers les réseaux sociaux. Dans un duel, l’autre joueur ne voit qu’un drapeau, le nombre d’essais et les couleurs des indices, et le nom seulement s’il figure déjà au top 20 mondial."
       },
       {
         "q": "Faut-il internet ?",
-        "a": "Non. Les deux jeux et les défis du jour marchent hors ligne."
+        "a": "Pas pour jouer seul ni contre l’ordinateur : les deux jeux et les défis du jour marchent hors ligne. Seuls les duels avec une personne et le top 20 mondial ont besoin d’internet."
       },
       {
         "q": "Comment marchent les indices à la demande ?",
@@ -255,11 +300,11 @@
       {
         "q": "Quelles données l’appli collecte-t-elle ?",
         "a": "Aucune. Pas de compte, pas de publicité, pas de mesure d’audience. Les noms, scores et réglages restent sur ton téléphone. Lis la [politique de confidentialité](privacy).",
-        "a_world": "Aucune, sauf si tu le choisis. Le top 20 mondial (dès 16 ans) affiche ton nom de joueur, ton pays et tes meilleurs scores. Le compte MBG est facultatif et garde tes scores sur chaque téléphone. Pas de publicité, pas de mesure d’audience. Lis la [politique de confidentialité](privacy)."
+        "a_world": "Aucune, sauf si tu le choisis. Le top 20 mondial (dès 16 ans) affiche ton nom de joueur, ton pays et tes meilleurs scores. Le compte MBG est facultatif et garde tes scores sur chaque téléphone. Pas de publicité, pas de mesure d’audience. Quand tu joues avec une personne, tes essais sont envoyés à notre serveur, qui les évalue. Lis la [politique de confidentialité](privacy)."
       },
       {
         "q": "Qui fait MBG Puzzles ?",
-        "a": "MBG – Merkur Beqiri Games, les jeux du développeur indépendant Merkur Beqiri. MBG est basé au Kosovo et actif dans le monde entier : les jeux sont faits pour les joueurs de partout, en onze langues. Questions et idées sont les bienvenues par [téléphone](tel), sur [WhatsApp](whatsapp) ou par [e-mail](mailto)."
+        "a": "MBG Games, une marque de GLINTR – Global Insourcing & Trading. GLINTR a été fondée en 2009 par Merkur Beqiri. MBG Games est basé au Kosovo et actif dans le monde entier : les jeux sont faits pour les joueurs de partout, en onze langues. Questions et idées sont les bienvenues par [téléphone](tel), sur [WhatsApp](whatsapp) ou par [e-mail](mailto)."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Des questions ou des idées ?",
-    "text": "Écris-moi, je lis chaque message.",
+    "text": "Écris-nous, nous lisons chaque message.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Téléphone",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles est maintenant sur Google Play !",
     "p1": "Après une phase de test alpha réussie, Google a approuvé la publication de MBG Puzzles. L’application est désormais disponible sur Google Play en 11 langues : {langs}.",
-    "p2": "Télécharge dès aujourd’hui l’application Android complète et joue gratuitement pendant notre offre de lancement d’environ un mois, sans publicité ni limites.",
+    "p2": "Télécharge dès aujourd’hui l’application Android complète et joue gratuitement, sans publicité ni limites.",
     "p3": "Pendant ce temps, nous préparons la version iOS. Rejoins-nous dès le lancement et fais travailler tes méninges !"
   }
 }

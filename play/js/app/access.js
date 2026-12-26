@@ -14,8 +14,9 @@
  * start the free week either, so when a later update switches to the paid edition,
  * every player still gets a full free week from that day.
  *
- * Kosovo (paid edition): Google Play does not sell to buyers in Kosovo, so there the paid
- * edition works like the free one. The country of the Google Play account (getStorefront of
+ * Free countries (paid edition): Google Play sells nothing in Kosovo, Montenegro, Afghanistan,
+ * Cuba and the other places in FREE_REGIONS, so there the paid
+ * edition works like the free one (Kosovo since 1.4, the others since 1.11.1). The country of the Google Play account (getStorefront of
  * the purchases plugin, Google Play Billing's getBillingConfig) is asked when a screen opens and
  * again every 6 hours; regionFree() decides with the last answer, nextRegion() keeps it.
  *
@@ -130,10 +131,22 @@
     return true;
   };
 
-  /* ---------------------------------------------------------------- Kosovo --- */
-  var FREE_REGIONS = ['XK'];                 // Google Play's code for Kosovo
+  /* ----------------------------------------------- free countries (1.11.1) --- */
+  // Where the paid edition plays without limits, like the free edition (two-letter codes of
+  // the Google Play account's country). Checked against Google Play Console Help, November 2026:
+  // "Supported locations for distribution to Google Play users" (answer 138294) and its
+  // "Rest of the world" list (answer 12201481) - places where Google Play sells nothing.
+  // Albania stays paid (MBG's company is there; lower prices are set in Google Play Console).
+  var FREE_REGIONS = [
+    // free apps only - Google Play purchases are not available
+    'CU', 'IR', 'SD', 'CN',
+    // "Rest of the world": free apps only
+    'AF', 'AD', 'AI', 'AQ', 'BB', 'BT', 'BV', 'IO', 'BN', 'BI', 'CF', 'CX', 'CC', 'CK', 'CW', 'GQ',
+    'SZ', 'ET', 'FK', 'TF', 'GG', 'GY', 'HM', 'IM', 'JE', 'KI', 'XK', 'LS', 'MG', 'MW', 'MR', 'MN',
+    'ME', 'MS', 'NR', 'NU', 'NF', 'PS', 'PN', 'BQ', 'SH', 'VC', 'ST', 'GS', 'TL', 'TK', 'TV', 'UM', 'EH'
+  ];
   var REGION_CHECK_MS = 6 * 60 * 60 * 1000;
-  /** True when this edition plays without limits: the free edition, or the paid one in Kosovo. */
+  /** True when this edition plays without limits: the free edition, or the paid one in a FREE_REGIONS country. */
   function regionFree(edition, region) {
     if (edition !== 'paid') return true;
     return !!(region && FREE_REGIONS.indexOf(region.code) !== -1);

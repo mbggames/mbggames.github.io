@@ -3,14 +3,15 @@
   "en": {
     "meta": {
       "title": "MBG Games – MBG Puzzles and Who Am I? Free brain games without ads",
-      "description": "MBG – Merkur Beqiri Games makes calm brain games without ads. MBG Puzzles: Codebreaker and Word Puzzle in eleven languages. Coming soon: Who Am I? Based in Kosovo, operating worldwide."
+      "description": "MBG Games makes calm brain games without ads. MBG Puzzles: Codebreaker and Word Puzzle in eleven languages. Coming soon: Who Am I? Based in Kosovo, operating worldwide.",
+      "descriptionLive": "MBG Games makes calm brain games without ads. MBG Puzzles: Codebreaker and Word Puzzle in eleven languages. Now on Google Play too: Who Am I? Based in Kosovo, operating worldwide."
     },
     "nav": {
       "contact": "Contact"
     },
     "hero": {
       "h1": "Brain games for curious minds",
-      "lead": "Short, calm games that make you think: find a secret number, a secret word, or who is hiding behind the clues. No ads and no chat, in eleven languages, for players everywhere."
+      "lead": "Short, calm games that make you think: find a secret number, a secret word, or who is hiding behind the clues. No ads, in eleven languages, for players everywhere."
     },
     "games": {
       "title": "Our games",
@@ -18,12 +19,13 @@
         "text": "Two logic games in one free Android app: find the secret number in {code} and the secret word in {word}, with green, yellow and grey clues after every try.",
         "facts": [
           "11 languages, including Albanian, Bosnian and Korean",
+          "Alone, with a person or with the computer",
           "Puzzles of the day and world top 20 lists",
           "Free, no ads, works offline"
         ],
-        "state": "Available now on Google Play · free launch offer · 11 languages",
+        "state": "Available now on Google Play · free now, no ads · 11 languages",
         "open": "Visit MBG Puzzles",
-        "early": "Google Play has approved our launch after successful alpha testing! Download MBG Puzzles now and play free for about a month while we prepare the iOS version."
+        "early": "Google Play has approved our launch after successful alpha testing! Download MBG Puzzles now and play for free, with no ads, while we prepare the iOS version."
       },
       "whoami": {
         "name": "Who Am I?",
@@ -45,15 +47,17 @@
         "playWebSmall": "Web version · limited features",
         "alphaTitle": "Become an alpha tester",
         "alphaText": "You have the privilege: become a tester of the {name} alpha version for Android, before the full version is released. Send us your Gmail address and we will add you.",
-        "alphaMsg": "Hello, I would like to become an alpha tester of {name} by MBG Games. My Gmail address: "
+        "alphaMsg": "Hello, I would like to become an alpha tester of {name} by MBG Games. My Gmail address: ",
+        "liveState": "Available now on Google Play",
+        "liveText": "{name} is now on Google Play! Download it for your Android phone or tablet, or try the web version in your browser."
       }
     },
     "about": {
       "title": "About MBG",
       "items": [
         {
-          "h": "Made by Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games is the independent studio of Merkur Beqiri. Every game is designed, written and tested by MBG."
+          "h": "MBG Games, a brand of GLINTR",
+          "p": "MBG Games is the games brand of GLINTR – Global Insourcing & Trading, a company from Kosovo founded in 2009 by Merkur Beqiri. MBG designs, writes and tests every game itself."
         },
         {
           "h": "Based in Kosovo, operating worldwide",
@@ -61,7 +65,7 @@
         },
         {
           "h": "Calm by design",
-          "p": "No ads, no chat and no tracking. A quiet, focused kind of screen time for children from 9 and for adults."
+          "p": "No ads and no tracking. A quiet, focused kind of screen time for children from 9 and for adults."
         }
       ]
     },
@@ -71,19 +75,21 @@
     "images": {
       "wizard": "The MBG wizard with his staff, next to the MBG Games logo and the two games: Crack the Code (3 2 7) and Guess the Word (A B C).",
       "code": "Crack the Code: a padlock above the tiles 3 ? 5, with glowing digits around it."
-    }
+    },
+    "brand": "MBG Games is a brand of GLINTR – Global Insourcing & Trading LLC"
   },
   "sq": {
     "meta": {
       "title": "MBG Games – MBG Puzzles dhe Kush jam unë? Lojëra falas për trurin, pa reklama",
-      "description": "MBG – Merkur Beqiri Games bën lojëra të qeta për trurin, pa reklama. MBG Puzzles: Zhblloko kodin dhe Gjeje fjalën në njëmbëdhjetë gjuhë. Së shpejti: Kush jam unë? Me bazë në Kosovë, vepron në mbarë botën."
+      "description": "MBG Games bën lojëra të qeta për trurin, pa reklama. MBG Puzzles: Zhblloko kodin dhe Gjeje fjalën në njëmbëdhjetë gjuhë. Së shpejti: Kush jam unë? Me bazë në Kosovë, vepron në mbarë botën.",
+      "descriptionLive": "MBG Games bën lojëra të qeta për trurin, pa reklama. MBG Puzzles: Zhblloko kodin dhe Gjeje fjalën në njëmbëdhjetë gjuhë. Tani edhe në Google Play: Kush jam unë? Me bazë në Kosovë, vepron në mbarë botën."
     },
     "nav": {
       "contact": "Kontakti"
     },
     "hero": {
       "h1": "Lojëra për mendjet kureshtare",
-      "lead": "Lojëra të shkurtra e të qeta që të vënë të mendosh: gjej një numër të fshehtë, një fjalë të fshehtë ose kush fshihet pas ndihmave. Pa reklama dhe pa chat, në njëmbëdhjetë gjuhë, për lojtarë kudo."
+      "lead": "Lojëra të shkurtra e të qeta që të vënë të mendosh: gjej një numër të fshehtë, një fjalë të fshehtë ose kush fshihet pas ndihmave. Pa reklama, në njëmbëdhjetë gjuhë, për lojtarë kudo."
     },
     "games": {
       "title": "Lojërat tona",
@@ -91,12 +97,13 @@
         "text": "Dy lojëra logjike në një aplikacion falas për Android: gjej numrin e fshehtë te {code} dhe fjalën e fshehtë te {word}, me ndihma të gjelbra, të verdha dhe gri pas çdo prove.",
         "facts": [
           "11 gjuhë, mes tyre shqipja, boshnjakishtja dhe koreanishtja",
+          "Vetëm, me një njeri ose me kompjuterin",
           "Lojërat e ditës dhe listat botërore të 20 më të mirëve",
           "Falas, pa reklama, punon pa internet"
         ],
-        "state": "Tani në Google Play · ofertë falas për lansim · 11 gjuhë",
+        "state": "Tani në Google Play · falas tani, pa reklama · 11 gjuhë",
         "open": "Hap MBG Puzzles",
-        "early": "Pas testimit të suksesshëm alfa, Google e miratoi publikimin! Shkarkoje MBG Puzzles tani dhe luaj falas për rreth një muaj, derisa ne po e përgatisim versionin për iOS."
+        "early": "Pas testimit të suksesshëm alfa, Google e miratoi publikimin! Shkarkoje MBG Puzzles tani dhe luaj falas, pa reklama, derisa ne po e përgatisim versionin për iOS."
       },
       "whoami": {
         "name": "Kush jam unë?",
@@ -118,15 +125,17 @@
         "playWebSmall": "Versioni në ueb · veçori të kufizuara",
         "alphaTitle": "Bëhu testues alfa",
         "alphaText": "Ke privilegjin: bëhu testues i versionit alfa të {name} për Android, para se të dalë versioni i plotë. Na dërgo adresën Gmail dhe do të të shtojmë.",
-        "alphaMsg": "Përshëndetje, dua të bëhem testues alfa i {name} nga MBG Games. Adresa ime Gmail: "
+        "alphaMsg": "Përshëndetje, dua të bëhem testues alfa i {name} nga MBG Games. Adresa ime Gmail: ",
+        "liveState": "Tani në Google Play",
+        "liveText": "“{name}” tani është në Google Play! Shkarkoje për telefonin ose tabletin Android, ose provo versionin në ueb në shfletues."
       }
     },
     "about": {
       "title": "Rreth MBG",
       "items": [
         {
-          "h": "Bërë nga Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games është studioja e pavarur e Merkur Beqirit. Çdo lojë projektohet, shkruhet dhe testohet nga MBG."
+          "h": "MBG Games, markë e GLINTR",
+          "p": "MBG Games është marka e lojërave e GLINTR – Global Insourcing & Trading, kompani nga Kosova e themeluar në vitin 2009 nga Merkur Beqiri. Çdo lojë e projekton, e shkruan dhe e teston vetë MBG."
         },
         {
           "h": "Me bazë në Kosovë, vepron në mbarë botën",
@@ -134,7 +143,7 @@
         },
         {
           "h": "E qetë që në krijim",
-          "p": "Pa reklama, pa chat dhe pa gjurmim. Kohë e qetë dhe e përqendruar para ekranit, për fëmijë nga 9 vjeç dhe për të rritur."
+          "p": "Pa reklama dhe pa gjurmim. Kohë e qetë dhe e përqendruar para ekranit, për fëmijë nga 9 vjeç dhe për të rritur."
         }
       ]
     },
@@ -144,19 +153,21 @@
     "images": {
       "wizard": "Magjistari i MBG me shkopin e tij, pranë logos MBG Games dhe dy lojërave: Crack the Code (3 2 7) dhe Guess the Word (A B C).",
       "code": "Crack the Code: një dry mbi pllakat 3 ? 5, me shifra që ndriçojnë rreth tij."
-    }
+    },
+    "brand": "MBG Games është markë e GLINTR – Global Insourcing & Trading"
   },
   "bs": {
     "meta": {
       "title": "MBG Games – MBG Puzzles i Ko sam ja? Besplatne igre za mozak bez reklama",
-      "description": "MBG – Merkur Beqiri Games pravi mirne igre za mozak bez reklama. MBG Puzzles: Razbij šifru i Pogodi riječ na jedanaest jezika. Uskoro: Ko sam ja? Sa sjedištem na Kosovu, posluje širom svijeta."
+      "description": "MBG Games pravi mirne igre za mozak bez reklama. MBG Puzzles: Razbij šifru i Pogodi riječ na jedanaest jezika. Uskoro: Ko sam ja? Sa sjedištem na Kosovu, posluje širom svijeta.",
+      "descriptionLive": "MBG Games pravi mirne igre za mozak bez reklama. MBG Puzzles: Razbij šifru i Pogodi riječ na jedanaest jezika. Sada i na Google Playu: Ko sam ja? Sa sjedištem na Kosovu, posluje širom svijeta."
     },
     "nav": {
       "contact": "Kontakt"
     },
     "hero": {
       "h1": "Igre za radoznale umove",
-      "lead": "Kratke, mirne igre koje te tjeraju na razmišljanje: pronađi tajni broj, tajnu riječ ili ko se krije iza tragova. Bez reklama i bez četa, na jedanaest jezika, za igrače svugdje."
+      "lead": "Kratke, mirne igre koje te tjeraju na razmišljanje: pronađi tajni broj, tajnu riječ ili ko se krije iza tragova. Bez reklama, na jedanaest jezika, za igrače svugdje."
     },
     "games": {
       "title": "Naše igre",
@@ -164,12 +175,13 @@
         "text": "Dvije logičke igre u jednoj besplatnoj aplikaciji za Android: pronađi tajni broj u igri {code} i tajnu riječ u igri {word}, sa zelenim, žutim i sivim tragovima nakon svakog pokušaja.",
         "facts": [
           "11 jezika, među njima bosanski, albanski i korejski",
+          "Sam, s osobom ili s računarom",
           "Zagonetke dana i svjetske liste top 20",
           "Besplatno, bez reklama, radi bez interneta"
         ],
-        "state": "Sada na Google Playu · besplatna promotivna ponuda · 11 jezika",
+        "state": "Sada na Google Playu · sada besplatno, bez reklama · 11 jezika",
         "open": "Otvori MBG Puzzles",
-        "early": "Nakon uspješnog alfa testiranja, Google je odobrio objavljivanje! Preuzmi MBG Puzzles i igraj besplatno otprilike mjesec dana dok pripremamo verziju za iOS."
+        "early": "Nakon uspješnog alfa testiranja, Google je odobrio objavljivanje! Preuzmi MBG Puzzles i igraj besplatno, bez reklama, dok pripremamo verziju za iOS."
       },
       "whoami": {
         "name": "Ko sam ja?",
@@ -191,15 +203,17 @@
         "playWebSmall": "Web verzija · ograničene funkcije",
         "alphaTitle": "Postani alfa tester",
         "alphaText": "Imaš privilegiju: postani tester alfa verzije igre {name} za Android, prije nego što izađe puna verzija. Pošalji nam svoju Gmail adresu i dodat ćemo te.",
-        "alphaMsg": "Zdravo, želim postati alfa tester igre {name} od MBG Games. Moja Gmail adresa: "
+        "alphaMsg": "Zdravo, želim postati alfa tester igre {name} od MBG Games. Moja Gmail adresa: ",
+        "liveState": "Sada na Google Playu",
+        "liveText": "„{name}“ je sada na Google Playu! Preuzmi igru za Android telefon ili tablet, ili isprobaj web verziju u pregledniku."
       }
     },
     "about": {
       "title": "O MBG-u",
       "items": [
         {
-          "h": "Autor: Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games je nezavisni studio Merkura Beqirija. Svaku igru MBG osmišljava, piše i testira."
+          "h": "MBG Games, brend kompanije GLINTR",
+          "p": "MBG Games je brend za igre kompanije GLINTR – Global Insourcing & Trading s Kosova, koju je 2009. godine osnovao Merkur Beqiri. Svaku igru MBG sam osmišljava, piše i testira."
         },
         {
           "h": "Sa sjedištem na Kosovu, posluje širom svijeta",
@@ -207,7 +221,7 @@
         },
         {
           "h": "Mirne po zamisli",
-          "p": "Bez reklama, bez četa i bez praćenja. Tiho i usredsređeno vrijeme pred ekranom, za djecu od 9 godina i za odrasle."
+          "p": "Bez reklama i bez praćenja. Tiho i usredsređeno vrijeme pred ekranom, za djecu od 9 godina i za odrasle."
         }
       ]
     },
@@ -217,19 +231,21 @@
     "images": {
       "wizard": "MBG čarobnjak sa štapom, pored logotipa MBG Games i dvije igre: Crack the Code (3 2 7) i Guess the Word (A B C).",
       "code": "Crack the Code: lokot iznad pločica 3 ? 5, okružen svijetlećim ciframa."
-    }
+    },
+    "brand": "MBG Games je brend kompanije GLINTR – Global Insourcing & Trading"
   },
   "de": {
     "meta": {
       "title": "MBG Games – MBG Puzzles und Wer bin ich? Kostenlose Denkspiele ohne Werbung",
-      "description": "MBG – Merkur Beqiri Games macht ruhige Denkspiele ohne Werbung. MBG Puzzles: Knack den Code und Errate das Wort in elf Sprachen. Bald: Wer bin ich? Mit Sitz im Kosovo, weltweit tätig."
+      "description": "MBG Games macht ruhige Denkspiele ohne Werbung. MBG Puzzles: Knack den Code und Errate das Wort in elf Sprachen. Bald: Wer bin ich? Mit Sitz im Kosovo, weltweit tätig.",
+      "descriptionLive": "MBG Games macht ruhige Denkspiele ohne Werbung. MBG Puzzles: Knack den Code und Errate das Wort in elf Sprachen. Jetzt auch bei Google Play: Wer bin ich? Mit Sitz im Kosovo, weltweit tätig."
     },
     "nav": {
       "contact": "Kontakt"
     },
     "hero": {
       "h1": "Denkspiele für neugierige Köpfe",
-      "lead": "Kurze, ruhige Spiele, die zum Nachdenken bringen: Finde eine geheime Zahl, ein geheimes Wort oder wer sich hinter den Hinweisen versteckt. Ohne Werbung und ohne Chat, in elf Sprachen, für Spieler überall."
+      "lead": "Kurze, ruhige Spiele, die zum Nachdenken bringen: Finde eine geheime Zahl, ein geheimes Wort oder wer sich hinter den Hinweisen versteckt. Ohne Werbung, in elf Sprachen, für Spieler überall."
     },
     "games": {
       "title": "Unsere Spiele",
@@ -237,12 +253,13 @@
         "text": "Zwei Logikspiele in einer kostenlosen Android-App: Finde die geheime Zahl in {code} und das geheime Wort in {word}, mit grünen, gelben und grauen Hinweisen nach jedem Versuch.",
         "facts": [
           "11 Sprachen, darunter Deutsch, Albanisch und Koreanisch",
+          "Allein, mit einem Menschen oder mit dem Computer",
           "Rätsel des Tages und Welt-Top-20-Listen",
           "Kostenlos, ohne Werbung, läuft offline"
         ],
-        "state": "Jetzt bei Google Play · kostenloses Startangebot · 11 Sprachen",
+        "state": "Jetzt bei Google Play · jetzt kostenlos, ohne Werbung · 11 Sprachen",
         "open": "Zu MBG Puzzles",
-        "early": "Nach erfolgreichen Alpha-Tests hat Google die Veröffentlichung freigegeben! Lade MBG Puzzles jetzt herunter und spiele etwa einen Monat kostenlos, während wir die iOS-Version vorbereiten."
+        "early": "Nach erfolgreichen Alpha-Tests hat Google die Veröffentlichung freigegeben! Lade MBG Puzzles jetzt herunter und spiele kostenlos und ohne Werbung, während wir die iOS-Version vorbereiten."
       },
       "whoami": {
         "name": "Wer bin ich?",
@@ -264,15 +281,17 @@
         "playWebSmall": "Webversion · eingeschränkte Funktionen",
         "alphaTitle": "Alpha-Tester werden",
         "alphaText": "Du hast das Privileg: Teste die Alpha-Version von {name} für Android, bevor die Vollversion erscheint. Schick uns deine Gmail-Adresse, und wir fügen dich hinzu.",
-        "alphaMsg": "Hallo, ich möchte Alpha-Tester von {name} von MBG Games werden. Meine Gmail-Adresse: "
+        "alphaMsg": "Hallo, ich möchte Alpha-Tester von {name} von MBG Games werden. Meine Gmail-Adresse: ",
+        "liveState": "Jetzt bei Google Play",
+        "liveText": "„{name}“ ist jetzt bei Google Play! Lade das Spiel auf dein Android-Handy oder -Tablet oder probiere die Webversion im Browser aus."
       }
     },
     "about": {
       "title": "Über MBG",
       "items": [
         {
-          "h": "Von Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games ist das unabhängige Studio von Merkur Beqiri. Jedes Spiel wird von MBG entworfen, geschrieben und getestet."
+          "h": "MBG Games, eine Marke von GLINTR",
+          "p": "MBG Games ist die Spielemarke von GLINTR – Global Insourcing & Trading, einem Unternehmen aus dem Kosovo, 2009 gegründet von Merkur Beqiri. MBG entwirft, schreibt und testet jedes Spiel selbst."
         },
         {
           "h": "Mit Sitz im Kosovo, weltweit tätig",
@@ -280,7 +299,7 @@
         },
         {
           "h": "Ruhig gestaltet",
-          "p": "Keine Werbung, kein Chat und kein Tracking. Stille, konzentrierte Bildschirmzeit für Kinder ab 9 und für Erwachsene."
+          "p": "Keine Werbung und kein Tracking. Stille, konzentrierte Bildschirmzeit für Kinder ab 9 und für Erwachsene."
         }
       ]
     },
@@ -290,19 +309,21 @@
     "images": {
       "wizard": "Der MBG-Zauberer mit seinem Stab neben dem Logo von MBG Games und den zwei Spielen: Crack the Code (3 2 7) und Guess the Word (A B C).",
       "code": "Crack the Code: ein Vorhängeschloss über den Kacheln 3 ? 5, umgeben von leuchtenden Ziffern."
-    }
+    },
+    "brand": "MBG Games ist eine Marke von GLINTR – Global Insourcing & Trading"
   },
   "es": {
     "meta": {
       "title": "MBG Games – MBG Puzzles y ¿Quién soy? Juegos de lógica gratis sin anuncios",
-      "description": "MBG – Merkur Beqiri Games crea juegos tranquilos para el cerebro, sin anuncios. MBG Puzzles: Descifra el código y Adivina la palabra en once idiomas. Muy pronto: ¿Quién soy? Con sede en Kosovo, activo en todo el mundo."
+      "description": "MBG Games crea juegos tranquilos para el cerebro, sin anuncios. MBG Puzzles: Descifra el código y Adivina la palabra en once idiomas. Muy pronto: ¿Quién soy? Con sede en Kosovo, activo en todo el mundo.",
+      "descriptionLive": "MBG Games crea juegos tranquilos para el cerebro, sin anuncios. MBG Puzzles: Descifra el código y Adivina la palabra en once idiomas. Ya también en Google Play: ¿Quién soy? Con sede en Kosovo, activo en todo el mundo."
     },
     "nav": {
       "contact": "Contacto"
     },
     "hero": {
       "h1": "Juegos para mentes curiosas",
-      "lead": "Juegos cortos y tranquilos que te hacen pensar: encuentra un número secreto, una palabra secreta o quién se esconde tras las pistas. Sin anuncios y sin chat, en once idiomas, para jugadores de todas partes."
+      "lead": "Juegos cortos y tranquilos que te hacen pensar: encuentra un número secreto, una palabra secreta o quién se esconde tras las pistas. Sin anuncios, en once idiomas, para jugadores de todas partes."
     },
     "games": {
       "title": "Nuestros juegos",
@@ -310,12 +331,13 @@
         "text": "Dos juegos de lógica en una app gratis para Android: encuentra el número secreto en {code} y la palabra secreta en {word}, con pistas verdes, amarillas y grises después de cada intento.",
         "facts": [
           "11 idiomas, entre ellos español, albanés y coreano",
+          "Solo, con una persona o con el ordenador",
           "Retos del día y top 20 mundiales",
           "Gratis, sin anuncios, funciona sin conexión"
         ],
-        "state": "Ya en Google Play · oferta de lanzamiento gratis · 11 idiomas",
+        "state": "Ya en Google Play · gratis ahora, sin anuncios · 11 idiomas",
         "open": "Ir a MBG Puzzles",
-        "early": "¡Tras unas pruebas alfa exitosas, Google ha aprobado el lanzamiento! Descarga MBG Puzzles y juega gratis durante aproximadamente un mes mientras preparamos la versión para iOS."
+        "early": "¡Tras unas pruebas alfa exitosas, Google ha aprobado el lanzamiento! Descarga MBG Puzzles y juega gratis, sin anuncios, mientras preparamos la versión para iOS."
       },
       "whoami": {
         "name": "¿Quién soy?",
@@ -337,15 +359,17 @@
         "playWebSmall": "Versión web · funciones limitadas",
         "alphaTitle": "Hazte probador alfa",
         "alphaText": "Tienes el privilegio: prueba la versión alfa de {name} para Android antes de que salga la versión completa. Envíanos tu dirección de Gmail y te añadiremos.",
-        "alphaMsg": "Hola, me gustaría ser probador alfa de {name} de MBG Games. Mi dirección de Gmail: "
+        "alphaMsg": "Hola, me gustaría ser probador alfa de {name} de MBG Games. Mi dirección de Gmail: ",
+        "liveState": "Ya en Google Play",
+        "liveText": "«{name}» ya está en Google Play. Descárgalo en tu teléfono o tableta Android, o prueba la versión web en el navegador."
       }
     },
     "about": {
       "title": "Sobre MBG",
       "items": [
         {
-          "h": "Hecho por Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games es el estudio independiente de Merkur Beqiri. MBG diseña, escribe y prueba cada juego."
+          "h": "MBG Games, una marca de GLINTR",
+          "p": "MBG Games es la marca de juegos de GLINTR – Global Insourcing & Trading, una empresa de Kosovo fundada en 2009 por Merkur Beqiri. MBG diseña, escribe y prueba cada juego."
         },
         {
           "h": "Con sede en Kosovo, activo en todo el mundo",
@@ -353,7 +377,7 @@
         },
         {
           "h": "Tranquilos por diseño",
-          "p": "Sin anuncios, sin chat y sin rastreo. Un tiempo de pantalla calmado y concentrado, para niños desde 9 años y para adultos."
+          "p": "Sin anuncios y sin rastreo. Un tiempo de pantalla calmado y concentrado, para niños desde 9 años y para adultos."
         }
       ]
     },
@@ -363,19 +387,21 @@
     "images": {
       "wizard": "El mago de MBG con su bastón, junto al logo de MBG Games y los dos juegos: Crack the Code (3 2 7) y Guess the Word (A B C).",
       "code": "Crack the Code: un candado sobre las fichas 3 ? 5, rodeado de cifras brillantes."
-    }
+    },
+    "brand": "MBG Games es una marca de GLINTR – Global Insourcing & Trading"
   },
   "fr": {
     "meta": {
       "title": "MBG Games – MBG Puzzles et Qui suis-je ? Jeux de logique gratuits sans pub",
-      "description": "MBG – Merkur Beqiri Games crée des jeux calmes pour le cerveau, sans pub. MBG Puzzles : Casse le code et Devine le mot en onze langues. Bientôt : Qui suis-je ? Basé au Kosovo, actif dans le monde entier."
+      "description": "MBG Games crée des jeux calmes pour le cerveau, sans pub. MBG Puzzles : Casse le code et Devine le mot en onze langues. Bientôt : Qui suis-je ? Basé au Kosovo, actif dans le monde entier.",
+      "descriptionLive": "MBG Games crée des jeux calmes pour le cerveau, sans pub. MBG Puzzles : Casse le code et Devine le mot en onze langues. Maintenant aussi sur Google Play : Qui suis-je ? Basé au Kosovo, actif dans le monde entier."
     },
     "nav": {
       "contact": "Contact"
     },
     "hero": {
       "h1": "Des jeux pour les esprits curieux",
-      "lead": "Des jeux courts et calmes qui font réfléchir : trouve un nombre secret, un mot secret ou qui se cache derrière les indices. Sans pub et sans chat, en onze langues, pour les joueurs du monde entier."
+      "lead": "Des jeux courts et calmes qui font réfléchir : trouve un nombre secret, un mot secret ou qui se cache derrière les indices. Sans pub, en onze langues, pour les joueurs du monde entier."
     },
     "games": {
       "title": "Nos jeux",
@@ -383,12 +409,13 @@
         "text": "Deux jeux de logique dans une appli Android gratuite : trouve le nombre secret dans {code} et le mot secret dans {word}, avec des indices verts, jaunes et gris après chaque essai.",
         "facts": [
           "11 langues, dont le français, l’albanais et le coréen",
+          "Seul, avec une personne ou avec l’ordinateur",
           "Défis du jour et top 20 mondiaux",
           "Gratuit, sans pub, marche hors ligne"
         ],
-        "state": "Disponible sur Google Play · offre de lancement gratuite · 11 langues",
+        "state": "Disponible sur Google Play · gratuite en ce moment, sans pub · 11 langues",
         "open": "Voir MBG Puzzles",
-        "early": "Après des tests alpha réussis, Google a approuvé le lancement ! Télécharge MBG Puzzles et joue gratuitement pendant environ un mois, le temps que nous préparions la version iOS."
+        "early": "Après des tests alpha réussis, Google a approuvé le lancement ! Télécharge MBG Puzzles et joue gratuitement, sans pub, le temps que nous préparions la version iOS."
       },
       "whoami": {
         "name": "Qui suis-je ?",
@@ -410,15 +437,17 @@
         "playWebSmall": "Version web · fonctions limitées",
         "alphaTitle": "Devenez testeur alpha",
         "alphaText": "Vous avez le privilège de tester la version alpha de {name} pour Android avant la sortie de la version complète. Envoyez-nous votre adresse Gmail et nous vous ajouterons.",
-        "alphaMsg": "Bonjour, je voudrais devenir testeur alpha de {name} de MBG Games. Mon adresse Gmail : "
+        "alphaMsg": "Bonjour, je voudrais devenir testeur alpha de {name} de MBG Games. Mon adresse Gmail : ",
+        "liveState": "Disponible sur Google Play",
+        "liveText": "« {name} » est maintenant sur Google Play ! Télécharge le jeu sur ton téléphone ou ta tablette Android, ou essaie la version web dans le navigateur."
       }
     },
     "about": {
       "title": "À propos de MBG",
       "items": [
         {
-          "h": "Créé par Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games est le studio indépendant de Merkur Beqiri. Chaque jeu est conçu, écrit et testé par MBG."
+          "h": "MBG Games, une marque de GLINTR",
+          "p": "MBG Games est la marque de jeux de GLINTR – Global Insourcing & Trading, une entreprise du Kosovo fondée en 2009 par Merkur Beqiri. MBG conçoit, écrit et teste chaque jeu."
         },
         {
           "h": "Basé au Kosovo, actif dans le monde entier",
@@ -426,7 +455,7 @@
         },
         {
           "h": "Calme par nature",
-          "p": "Pas de pub, pas de chat, pas de pistage. Un temps d’écran paisible et concentré, pour les enfants dès 9 ans et pour les adultes."
+          "p": "Pas de pub, pas de pistage. Un temps d’écran paisible et concentré, pour les enfants dès 9 ans et pour les adultes."
         }
       ]
     },
@@ -436,19 +465,21 @@
     "images": {
       "wizard": "Le magicien de MBG avec son bâton, à côté du logo MBG Games et des deux jeux : Crack the Code (3 2 7) et Guess the Word (A B C).",
       "code": "Crack the Code : un cadenas au-dessus des tuiles 3 ? 5, entouré de chiffres lumineux."
-    }
+    },
+    "brand": "MBG Games est une marque de GLINTR – Global Insourcing & Trading"
   },
   "tr": {
     "meta": {
       "title": "MBG Games – MBG Puzzles ve Ben kimim? Reklamsız ücretsiz zekâ oyunları",
-      "description": "MBG – Merkur Beqiri Games reklamsız, sakin zekâ oyunları yapar. MBG Puzzles: on bir dilde Şifreyi Kır ve Kelimeyi Bul. Çok yakında: Ben kimim? Kosova merkezli, dünya çapında faaliyet gösteriyor."
+      "description": "MBG Games reklamsız, sakin zekâ oyunları yapar. MBG Puzzles: on bir dilde Şifreyi Kır ve Kelimeyi Bul. Çok yakında: Ben kimim? Kosova merkezli, dünya çapında faaliyet gösteriyor.",
+      "descriptionLive": "MBG Games reklamsız, sakin zekâ oyunları yapar. MBG Puzzles: on bir dilde Şifreyi Kır ve Kelimeyi Bul. Şimdi o da Google Play’de: Ben kimim? Kosova merkezli, dünya çapında faaliyet gösteriyor."
     },
     "nav": {
       "contact": "İletişim"
     },
     "hero": {
       "h1": "Meraklı zihinler için oyunlar",
-      "lead": "Düşündüren kısa ve sakin oyunlar: gizli bir sayıyı, gizli bir kelimeyi ya da ipuçlarının arkasında kimin saklandığını bul. Reklamsız ve sohbetsiz, on bir dilde, her yerdeki oyuncular için."
+      "lead": "Düşündüren kısa ve sakin oyunlar: gizli bir sayıyı, gizli bir kelimeyi ya da ipuçlarının arkasında kimin saklandığını bul. Reklamsız, on bir dilde, her yerdeki oyuncular için."
     },
     "games": {
       "title": "Oyunlarımız",
@@ -456,12 +487,13 @@
         "text": "Ücretsiz bir Android uygulamasında iki mantık oyunu: {code} oyununda gizli sayıyı, {word} oyununda gizli kelimeyi bul; her denemeden sonra yeşil, sarı ve gri ipuçları.",
         "facts": [
           "Türkçe, Arnavutça ve Korece dahil 11 dil",
+          "Tek başına, bir kişiyle ya da bilgisayarla",
           "Günün bulmacaları ve dünya ilk 20 listeleri",
           "Ücretsiz, reklamsız, internetsiz çalışır"
         ],
-        "state": "Şimdi Google Play’de · ücretsiz lansman fırsatı · 11 dil",
+        "state": "Şimdi Google Play’de · şimdi ücretsiz, reklamsız · 11 dil",
         "open": "MBG Puzzles’a git",
-        "early": "Başarılı alfa testlerinin ardından Google yayına onay verdi! MBG Puzzles’ı şimdi indir, biz iOS sürümünü hazırlarken yaklaşık bir ay ücretsiz oyna."
+        "early": "Başarılı alfa testlerinin ardından Google yayına onay verdi! MBG Puzzles’ı şimdi indir, biz iOS sürümünü hazırlarken ücretsiz ve reklamsız oyna."
       },
       "whoami": {
         "name": "Ben kimim?",
@@ -483,15 +515,17 @@
         "playWebSmall": "Web sürümü · sınırlı özellikler",
         "alphaTitle": "Alfa test kullanıcısı ol",
         "alphaText": "Bu ayrıcalık senin: tam sürüm çıkmadan önce {name} oyununun Android alfa sürümünü test et. Gmail adresini bize gönder, seni ekleyelim.",
-        "alphaMsg": "Merhaba, MBG Games'in {name} oyununun alfa test kullanıcısı olmak istiyorum. Gmail adresim: "
+        "alphaMsg": "Merhaba, MBG Games'in {name} oyununun alfa test kullanıcısı olmak istiyorum. Gmail adresim: ",
+        "liveState": "Şimdi Google Play’de",
+        "liveText": "“{name}” artık Google Play’de! Android telefonuna ya da tabletine indir veya web sürümünü tarayıcıda dene."
       }
     },
     "about": {
       "title": "MBG hakkında",
       "items": [
         {
-          "h": "Merkur Beqiri’den",
-          "p": "MBG – Merkur Beqiri Games, Merkur Beqiri’nin bağımsız stüdyosudur. Her oyunu MBG tasarlar, yazar ve test eder."
+          "h": "MBG Games, bir GLINTR markası",
+          "p": "MBG Games, Merkur Beqiri’nin 2009’da kurduğu Kosovalı şirket GLINTR – Global Insourcing & Trading’in oyun markasıdır. Her oyunu MBG kendisi tasarlar, yazar ve test eder."
         },
         {
           "h": "Kosova merkezli, dünya çapında faaliyet gösteriyor",
@@ -499,7 +533,7 @@
         },
         {
           "h": "Sakin bir tasarım",
-          "p": "Reklam yok, sohbet yok, takip yok. 9 yaşından itibaren çocuklar ve yetişkinler için sessiz ve odaklı bir ekran süresi."
+          "p": "Reklam yok, takip yok. 9 yaşından itibaren çocuklar ve yetişkinler için sessiz ve odaklı bir ekran süresi."
         }
       ]
     },
@@ -509,19 +543,21 @@
     "images": {
       "wizard": "Asasıyla MBG büyücüsü, MBG Games logosunun ve iki oyunun yanında: Crack the Code (3 2 7) ve Guess the Word (A B C).",
       "code": "Crack the Code: 3 ? 5 karelerinin üstünde bir asma kilit, çevresinde parlayan rakamlar."
-    }
+    },
+    "brand": "MBG Games, bir GLINTR – Global Insourcing & Trading markasıdır"
   },
   "pl": {
     "meta": {
       "title": "MBG Games – MBG Puzzles i Kim jestem? Darmowe gry na myślenie bez reklam",
-      "description": "MBG – Merkur Beqiri Games tworzy spokojne gry na myślenie, bez reklam. MBG Puzzles: Złam szyfr i Odgadnij słowo w jedenastu językach. Wkrótce: Kim jestem? Z siedzibą w Kosowie, działa na całym świecie."
+      "description": "MBG Games tworzy spokojne gry na myślenie, bez reklam. MBG Puzzles: Złam szyfr i Odgadnij słowo w jedenastu językach. Wkrótce: Kim jestem? Z siedzibą w Kosowie, działa na całym świecie.",
+      "descriptionLive": "MBG Games tworzy spokojne gry na myślenie, bez reklam. MBG Puzzles: Złam szyfr i Odgadnij słowo w jedenastu językach. Teraz także w Google Play: Kim jestem? Z siedzibą w Kosowie, działa na całym świecie."
     },
     "nav": {
       "contact": "Kontakt"
     },
     "hero": {
       "h1": "Gry dla ciekawych umysłów",
-      "lead": "Krótkie, spokojne gry, które zmuszają do myślenia: znajdź tajną liczbę, tajne słowo albo to, kto kryje się za wskazówkami. Bez reklam i bez czatu, w jedenastu językach, dla graczy z całego świata."
+      "lead": "Krótkie, spokojne gry, które zmuszają do myślenia: znajdź tajną liczbę, tajne słowo albo to, kto kryje się za wskazówkami. Bez reklam, w jedenastu językach, dla graczy z całego świata."
     },
     "games": {
       "title": "Nasze gry",
@@ -529,12 +565,13 @@
         "text": "Dwie gry logiczne w jednej darmowej aplikacji na Androida: znajdź tajną liczbę w grze {code} i tajne słowo w grze {word}, z zielonymi, żółtymi i szarymi wskazówkami po każdej próbie.",
         "facts": [
           "11 języków, w tym polski, albański i koreański",
+          "Sam, z człowiekiem lub z komputerem",
           "Zagadki dnia i światowe listy top 20",
           "Za darmo, bez reklam, działa offline"
         ],
-        "state": "Już w Google Play · darmowa oferta premierowa · 11 języków",
+        "state": "Już w Google Play · teraz za darmo, bez reklam · 11 języków",
         "open": "Przejdź do MBG Puzzles",
-        "early": "Po udanych testach alfa Google zatwierdziło premierę! Pobierz MBG Puzzles i graj za darmo przez około miesiąc, podczas gdy przygotowujemy wersję na iOS."
+        "early": "Po udanych testach alfa Google zatwierdziło premierę! Pobierz MBG Puzzles i graj za darmo, bez reklam, podczas gdy przygotowujemy wersję na iOS."
       },
       "whoami": {
         "name": "Kim jestem?",
@@ -556,15 +593,17 @@
         "playWebSmall": "Wersja internetowa · ograniczone funkcje",
         "alphaTitle": "Zostań testerem alfa",
         "alphaText": "Masz ten przywilej: przetestuj wersję alfa {name} na Androida, zanim ukaże się pełna wersja. Wyślij nam swój adres Gmail, a dodamy Cię.",
-        "alphaMsg": "Dzień dobry, chcę zostać testerem alfa gry {name} od MBG Games. Mój adres Gmail: "
+        "alphaMsg": "Dzień dobry, chcę zostać testerem alfa gry {name} od MBG Games. Mój adres Gmail: ",
+        "liveState": "Już w Google Play",
+        "liveText": "Gra „{name}” jest już w Google Play! Pobierz ją na telefon lub tablet z Androidem albo wypróbuj wersję internetową w przeglądarce."
       }
     },
     "about": {
       "title": "O MBG",
       "items": [
         {
-          "h": "Twórca: Merkur Beqiri",
-          "p": "MBG – Merkur Beqiri Games to niezależne studio Merkura Beqiriego. Każdą grę MBG projektuje, pisze i testuje samo."
+          "h": "MBG Games, marka firmy GLINTR",
+          "p": "MBG Games to marka gier firmy GLINTR – Global Insourcing & Trading z Kosowa, założonej w 2009 roku przez Merkura Beqiriego. Każdą grę MBG projektuje, pisze i testuje samo."
         },
         {
           "h": "Z siedzibą w Kosowie, działa na całym świecie",
@@ -572,7 +611,7 @@
         },
         {
           "h": "Spokojne z założenia",
-          "p": "Bez reklam, bez czatu i bez śledzenia. Cichy, skupiony czas przed ekranem dla dzieci od 9 lat i dla dorosłych."
+          "p": "Bez reklam i bez śledzenia. Cichy, skupiony czas przed ekranem dla dzieci od 9 lat i dla dorosłych."
         }
       ]
     },
@@ -582,19 +621,21 @@
     "images": {
       "wizard": "Czarodziej MBG z laską, obok logo MBG Games i dwóch gier: Crack the Code (3 2 7) i Guess the Word (A B C).",
       "code": "Crack the Code: kłódka nad kafelkami 3 ? 5, otoczona świecącymi cyframi."
-    }
+    },
+    "brand": "MBG Games to marka firmy GLINTR – Global Insourcing & Trading"
   },
   "pt": {
     "meta": {
       "title": "MBG Games – MBG Puzzles e Quem sou eu? Jogos de lógica grátis sem anúncios",
-      "description": "A MBG – Merkur Beqiri Games faz jogos tranquilos para o cérebro, sem anúncios. MBG Puzzles: Quebre o código e Adivinhe a palavra em onze idiomas. Em breve: Quem sou eu? Com sede no Kosovo, atuando no mundo todo."
+      "description": "A MBG Games faz jogos tranquilos para o cérebro, sem anúncios. MBG Puzzles: Quebre o código e Adivinhe a palavra em onze idiomas. Em breve: Quem sou eu? Com sede no Kosovo, atuando no mundo todo.",
+      "descriptionLive": "A MBG Games faz jogos tranquilos para o cérebro, sem anúncios. MBG Puzzles: Quebre o código e Adivinhe a palavra em onze idiomas. Agora também no Google Play: Quem sou eu? Com sede no Kosovo, atuando no mundo todo."
     },
     "nav": {
       "contact": "Contato"
     },
     "hero": {
       "h1": "Jogos para mentes curiosas",
-      "lead": "Jogos curtos e tranquilos que fazem pensar: descubra um número secreto, uma palavra secreta ou quem se esconde por trás das pistas. Sem anúncios e sem chat, em onze idiomas, para jogadores de todo lugar."
+      "lead": "Jogos curtos e tranquilos que fazem pensar: descubra um número secreto, uma palavra secreta ou quem se esconde por trás das pistas. Sem anúncios, em onze idiomas, para jogadores de todo lugar."
     },
     "games": {
       "title": "Nossos jogos",
@@ -602,12 +643,13 @@
         "text": "Dois jogos de lógica num app grátis para Android: descubra o número secreto em {code} e a palavra secreta em {word}, com pistas verdes, amarelas e cinza depois de cada tentativa.",
         "facts": [
           "11 idiomas, entre eles português, albanês e coreano",
+          "Sozinho, com uma pessoa ou com o computador",
           "Desafios do dia e top 20 mundiais",
           "Grátis, sem anúncios, funciona offline"
         ],
-        "state": "Já no Google Play · oferta de lançamento grátis · 11 idiomas",
+        "state": "Já no Google Play · grátis agora, sem anúncios · 11 idiomas",
         "open": "Ir para o MBG Puzzles",
-        "early": "Depois de testes alfa bem-sucedidos, o Google aprovou o lançamento! Baixe MBG Puzzles e jogue de graça por aproximadamente um mês enquanto preparamos a versão para iOS."
+        "early": "Depois de testes alfa bem-sucedidos, o Google aprovou o lançamento! Baixe MBG Puzzles e jogue de graça, sem anúncios, enquanto preparamos a versão para iOS."
       },
       "whoami": {
         "name": "Quem sou eu?",
@@ -629,15 +671,17 @@
         "playWebSmall": "Versão web · funções limitadas",
         "alphaTitle": "Seja testador alfa",
         "alphaText": "Você tem o privilégio de testar a versão alfa de {name} para Android antes do lançamento da versão completa. Envie-nos o seu endereço Gmail e nós o adicionaremos.",
-        "alphaMsg": "Olá, gostaria de ser testador alfa de {name} da MBG Games. Meu endereço Gmail: "
+        "alphaMsg": "Olá, gostaria de ser testador alfa de {name} da MBG Games. Meu endereço Gmail: ",
+        "liveState": "Já no Google Play",
+        "liveText": "“{name}” já está no Google Play! Baixe no seu celular ou tablet Android, ou experimente a versão web no navegador."
       }
     },
     "about": {
       "title": "Sobre a MBG",
       "items": [
         {
-          "h": "Feito por Merkur Beqiri",
-          "p": "A MBG – Merkur Beqiri Games é o estúdio independente de Merkur Beqiri. Cada jogo é criado, escrito e testado pela MBG."
+          "h": "MBG Games, uma marca da GLINTR",
+          "p": "A MBG Games é a marca de jogos da GLINTR – Global Insourcing & Trading, uma empresa do Kosovo fundada em 2009 por Merkur Beqiri. A MBG cria, escreve e testa cada jogo."
         },
         {
           "h": "Com sede no Kosovo, atuando no mundo todo",
@@ -645,7 +689,7 @@
         },
         {
           "h": "Tranquilo por natureza",
-          "p": "Sem anúncios, sem chat e sem rastreamento. Um tempo de tela calmo e concentrado, para crianças a partir de 9 anos e para adultos."
+          "p": "Sem anúncios e sem rastreamento. Um tempo de tela calmo e concentrado, para crianças a partir de 9 anos e para adultos."
         }
       ]
     },
@@ -655,19 +699,21 @@
     "images": {
       "wizard": "O mago da MBG com seu cajado, ao lado do logo da MBG Games e dos dois jogos: Crack the Code (3 2 7) e Guess the Word (A B C).",
       "code": "Crack the Code: um cadeado acima das peças 3 ? 5, cercado de dígitos brilhantes."
-    }
+    },
+    "brand": "A MBG Games é uma marca da GLINTR – Global Insourcing & Trading"
   },
   "ar": {
     "meta": {
       "title": "MBG Games – MBG Puzzles و«من أنا؟» ألعاب ذكاء مجانية بلا إعلانات",
-      "description": "تصنع MBG – Merkur Beqiri Games ألعاب ذكاء هادئة بلا إعلانات. MBG Puzzles: «اكسر الرمز» و«خمّن الكلمة» بإحدى عشرة لغة. قريبًا: «من أنا؟». مقرّها في كوسوفو، وتعمل في جميع أنحاء العالم."
+      "description": "تصنع MBG Games ألعاب ذكاء هادئة بلا إعلانات. MBG Puzzles: «اكسر الرمز» و«خمّن الكلمة» بإحدى عشرة لغة. قريبًا: «من أنا؟». مقرّها في كوسوفو، وتعمل في جميع أنحاء العالم.",
+      "descriptionLive": "تصنع MBG Games ألعاب ذكاء هادئة بلا إعلانات. MBG Puzzles: «اكسر الرمز» و«خمّن الكلمة» بإحدى عشرة لغة. الآن أيضًا على Google Play: «من أنا؟». مقرّها في كوسوفو، وتعمل في جميع أنحاء العالم."
     },
     "nav": {
       "contact": "تواصل"
     },
     "hero": {
       "h1": "ألعاب للعقول الفضولية",
-      "lead": "ألعاب قصيرة وهادئة تدفعك إلى التفكير: اعثر على رقم سري أو كلمة سرية أو على من يختبئ وراء الدلائل. بلا إعلانات وبلا دردشة، بإحدى عشرة لغة، للاعبين في كل مكان."
+      "lead": "ألعاب قصيرة وهادئة تدفعك إلى التفكير: اعثر على رقم سري أو كلمة سرية أو على من يختبئ وراء الدلائل. بلا إعلانات، بإحدى عشرة لغة، للاعبين في كل مكان."
     },
     "games": {
       "title": "ألعابنا",
@@ -675,12 +721,13 @@
         "text": "لعبتا منطق في تطبيق أندرويد مجاني: اعثر على الرقم السري في «{code}» وعلى الكلمة السرية في «{word}»، مع دلائل خضراء وصفراء ورمادية بعد كل محاولة.",
         "facts": [
           "11 لغة، منها العربية والألبانية والكورية",
+          "وحدك أو مع شخص أو مع الحاسوب",
           "ألغاز اليوم وقوائم أفضل 20 في العالم",
           "مجانية، بلا إعلانات، تعمل دون إنترنت"
         ],
-        "state": "متاحة الآن على Google Play · عرض إطلاق مجاني · 11 لغة",
+        "state": "متاحة الآن على Google Play · مجانية الآن، بلا إعلانات · 11 لغة",
         "open": "افتح MBG Puzzles",
-        "early": "بعد نجاح اختبار ألفا، وافقت Google على الإطلاق! حمّل MBG Puzzles الآن والعب مجانًا لمدة تقارب شهرًا، بينما نجهّز نسخة iOS."
+        "early": "بعد نجاح اختبار ألفا، وافقت Google على الإطلاق! حمّل MBG Puzzles الآن والعب مجانًا وبلا إعلانات، بينما نجهّز نسخة iOS."
       },
       "whoami": {
         "name": "من أنا؟",
@@ -702,15 +749,17 @@
         "playWebSmall": "نسخة الويب · ميزات محدودة",
         "alphaTitle": "كن مختبِرًا لنسخة ألفا",
         "alphaText": "لديك امتياز اختبار نسخة ألفا من {name} على أندرويد قبل صدور النسخة الكاملة. أرسل إلينا عنوان Gmail الخاص بك وسنضيفك.",
-        "alphaMsg": "مرحبًا، أودّ أن أصبح مختبِرًا لنسخة ألفا من {name} من MBG Games. عنوان Gmail الخاص بي: "
+        "alphaMsg": "مرحبًا، أودّ أن أصبح مختبِرًا لنسخة ألفا من {name} من MBG Games. عنوان Gmail الخاص بي: ",
+        "liveState": "متاحة الآن على Google Play",
+        "liveText": "لعبة «{name}» متاحة الآن على Google Play! حمّلها على هاتفك أو جهازك اللوحي بنظام أندرويد، أو جرّب نسخة الويب في المتصفح."
       }
     },
     "about": {
       "title": "عن MBG",
       "items": [
         {
-          "h": "من صنع ميركور بكيري",
-          "p": "MBG – Merkur Beqiri Games هي الاستوديو المستقل لميركور بكيري. تصمّم MBG كل لعبة وتكتبها وتختبرها."
+          "h": "MBG Games، علامة تابعة لـ GLINTR",
+          "p": "MBG Games هي علامة الألعاب لشركة GLINTR – Global Insourcing & Trading، وهي شركة من كوسوفو أسسها ميركور بكيري (Merkur Beqiri) عام 2009. تصمّم MBG كل لعبة وتكتبها وتختبرها بنفسها."
         },
         {
           "h": "مقرّها في كوسوفو، وتعمل في جميع أنحاء العالم",
@@ -718,7 +767,7 @@
         },
         {
           "h": "هادئة بطبيعتها",
-          "p": "بلا إعلانات ولا دردشة ولا تتبّع. وقت شاشة هادئ ومركّز للأطفال من 9 سنوات وللكبار."
+          "p": "بلا إعلانات ولا تتبّع. وقت شاشة هادئ ومركّز للأطفال من 9 سنوات وللكبار."
         }
       ]
     },
@@ -728,19 +777,21 @@
     "images": {
       "wizard": "ساحر MBG بعصاه، بجانب شعار MBG Games واللعبتين: Crack the Code (3 2 7) وGuess the Word (A B C).",
       "code": "Crack the Code: قفل فوق المربعات 3 ? 5، تحيط به أرقام مضيئة."
-    }
+    },
+    "brand": "MBG Games علامة تابعة لشركة GLINTR – Global Insourcing & Trading"
   },
   "ko": {
     "meta": {
       "title": "MBG Games – MBG Puzzles와 나는 누구일까요? 광고 없는 무료 두뇌 게임",
-      "description": "MBG – Merkur Beqiri Games는 광고 없는 차분한 두뇌 게임을 만들어요. MBG Puzzles: 11개 언어로 즐기는 암호 풀기와 단어 퍼즐. 곧 출시: 나는 누구일까요? 코소보에 기반을 두고 전 세계에서 활동해요."
+      "description": "MBG Games는 광고 없는 차분한 두뇌 게임을 만들어요. MBG Puzzles: 11개 언어로 즐기는 암호 풀기와 단어 퍼즐. 곧 출시: 나는 누구일까요? 코소보에 기반을 두고 전 세계에서 활동해요.",
+      "descriptionLive": "MBG Games는 광고 없는 차분한 두뇌 게임을 만들어요. MBG Puzzles: 11개 언어로 즐기는 암호 풀기와 단어 퍼즐. 이제 Google Play에서도: 나는 누구일까요? 코소보에 기반을 두고 전 세계에서 활동해요."
     },
     "nav": {
       "contact": "연락처"
     },
     "hero": {
       "h1": "호기심 많은 사람을 위한 두뇌 게임",
-      "lead": "생각하게 만드는 짧고 차분한 게임: 비밀 숫자, 비밀 단어, 또는 힌트 뒤에 숨은 정체를 찾아보세요. 광고도 채팅도 없이, 11개 언어로, 어디에 있는 플레이어든 즐길 수 있어요."
+      "lead": "생각하게 만드는 짧고 차분한 게임: 비밀 숫자, 비밀 단어, 또는 힌트 뒤에 숨은 정체를 찾아보세요. 광고 없이, 11개 언어로, 어디에 있는 플레이어든 즐길 수 있어요."
     },
     "games": {
       "title": "우리 게임",
@@ -748,12 +799,13 @@
         "text": "무료 안드로이드 앱 하나에 논리 게임 두 개: {code}에서는 비밀 숫자를, {word}에서는 비밀 단어를 찾아요. 시도할 때마다 초록, 노랑, 회색 힌트가 나와요.",
         "facts": [
           "한국어, 알바니아어, 보스니아어를 포함한 11개 언어",
+          "혼자, 사람과, 또는 컴퓨터와",
           "오늘의 퍼즐과 세계 Top 20",
           "무료, 광고 없음, 오프라인 플레이"
         ],
-        "state": "Google Play에서 지금 이용 가능 · 출시 기념 무료 혜택 · 11개 언어",
+        "state": "Google Play에서 지금 이용 가능 · 지금 무료, 광고 없음 · 11개 언어",
         "open": "MBG Puzzles 보기",
-        "early": "성공적인 알파 테스트 후 Google의 출시 승인을 받았어요! iOS 버전을 준비하는 동안 MBG Puzzles를 지금 다운로드해 약 한 달간 무료로 즐겨 보세요."
+        "early": "성공적인 알파 테스트 후 Google의 출시 승인을 받았어요! iOS 버전을 준비하는 동안 MBG Puzzles를 지금 다운로드해 광고 없이 무료로 즐겨 보세요."
       },
       "whoami": {
         "name": "나는 누구일까요?",
@@ -775,15 +827,17 @@
         "playWebSmall": "웹 버전 · 일부 기능만 제공",
         "alphaTitle": "알파 테스터 되기",
         "alphaText": "특별한 기회: 정식 버전 출시 전에 Android용 {name} 알파 버전을 먼저 테스트해 보세요. Gmail 주소를 보내 주시면 추가해 드립니다.",
-        "alphaMsg": "안녕하세요, MBG Games의 {name} 알파 테스터가 되고 싶습니다. 제 Gmail 주소: "
+        "alphaMsg": "안녕하세요, MBG Games의 {name} 알파 테스터가 되고 싶습니다. 제 Gmail 주소: ",
+        "liveState": "Google Play에서 지금 이용 가능",
+        "liveText": "‘{name}’가 Google Play에 나왔어요! 안드로이드 휴대폰이나 태블릿에 다운로드하거나, 브라우저에서 웹 버전을 즐겨 보세요."
       }
     },
     "about": {
       "title": "MBG 소개",
       "items": [
         {
-          "h": "만든 사람: 메르쿠르 베치리",
-          "p": "MBG – Merkur Beqiri Games는 메르쿠르 베치리의 독립 스튜디오예요. 모든 게임을 MBG가 직접 기획하고 쓰고 테스트해요."
+          "h": "MBG Games, GLINTR의 브랜드",
+          "p": "MBG Games는 메르쿠르 베치리(Merkur Beqiri)가 2009년에 설립한 코소보 기업 GLINTR – Global Insourcing & Trading의 게임 브랜드예요. 모든 게임을 MBG가 직접 기획하고 쓰고 테스트해요."
         },
         {
           "h": "코소보에 기반을 두고 전 세계에서 활동해요",
@@ -791,7 +845,7 @@
         },
         {
           "h": "차분하게 만들었어요",
-          "p": "광고도 채팅도 추적도 없어요. 9세 이상 어린이와 어른을 위한 조용하고 집중하는 화면 시간."
+          "p": "광고도 추적도 없어요. 9세 이상 어린이와 어른을 위한 조용하고 집중하는 화면 시간."
         }
       ]
     },
@@ -801,6 +855,7 @@
     "images": {
       "wizard": "지팡이를 든 MBG 마법사가 MBG Games 로고와 두 게임 Crack the Code(3 2 7), Guess the Word(A B C) 옆에 서 있어요.",
       "code": "Crack the Code: 빛나는 숫자들 사이, 3 ? 5 칸 위에 자물쇠가 있어요."
-    }
+    },
+    "brand": "MBG Games는 GLINTR – Global Insourcing & Trading의 브랜드예요"
   }
 }

@@ -6,7 +6,7 @@
   "path": "",
   "meta": {
     "title": "MBG Puzzles – Codebreaker & Word Puzzle, free brain games in 11 languages",
-    "description": "Two free logic games for Android: Codebreaker (find the secret number) and Word Puzzle (find the secret word, 4–8 letters). Eleven languages, no ads, works offline, daily puzzles.",
+    "description": "Two free logic games for Android: Codebreaker (find the secret number) and Word Puzzle (find the secret word, 4–8 letters). Eleven languages, no ads, works offline, daily puzzles. Play alone, with a person or with the computer.",
     "keywords": "word game, number game, brain games, logic games, word puzzle app, code breaker game, Mastermind numbers, Bulls and Cows, Wordle alternative, daily word puzzle, word game in Albanian, word game in Bosnian, Arabic word game, Korean word game, free puzzle game without ads, Android"
   },
   "ui": {
@@ -14,7 +14,7 @@
     "nav": {
       "games": "Games",
       "clues": "How to play",
-      "daily": "Daily puzzles",
+      "daily": "Today's challenges",
       "languages": "Languages",
       "faq": "Questions"
     },
@@ -24,7 +24,7 @@
   "hero": {
     "eyebrow": "Free · no ads · no limits",
     "h1": "A word game and a number game, in eleven languages",
-    "lead": "MBG Puzzles is a free Android app with two logic games. In Codebreaker you find a secret number, in Word Puzzle a secret word. Every guess gets coloured clues. Play in English, Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese, Arabic or Korean.",
+    "lead": "MBG Puzzles is a free Android app with two logic games. In Codebreaker you find a secret number, in Word Puzzle a secret word. Every guess gets coloured clues. Play in English, Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese, Arabic or Korean. Play alone, with a person or with the computer.",
     "soon": "Coming soon to Google Play · in 11 languages",
     "soonNote": "Closed test passed – now in review by Google. For Android phones and tablets.",
     "live": "Get it on Google Play",
@@ -42,7 +42,7 @@
       ],
       [
         "Price",
-        "Free at launch for about the first month (no ads); after that, a paid version"
+        "Free now, no ads"
       ],
       [
         "Device",
@@ -51,6 +51,10 @@
       [
         "Languages",
         "English, Albanian, Bosnian, German, Spanish, French, Turkish, Polish, Portuguese (Brazil), Arabic, Korean"
+      ],
+      [
+        "Ways to play",
+        "Alone, with a person or with the computer"
       ],
       [
         "Words",
@@ -62,7 +66,7 @@
       ],
       [
         "Internet",
-        "Not needed. Both games work offline"
+        "Only for playing with a person and for the world top 20. Everything else works offline"
       ],
       [
         "Account",
@@ -70,7 +74,7 @@
       ],
       [
         "Made by",
-        "MBG – Merkur Beqiri Games, based in Kosovo, operating worldwide"
+        "MBG Games, a brand of GLINTR (Global Insourcing & Trading), based in Kosovo, operating worldwide"
       ]
     ]
   },
@@ -100,6 +104,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "How do you want to play?",
+    "intro": "First choose who you play with, then numbers or words. It is all on one screen.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Alone",
+        "p": "At your own pace. Your best scores go to the world top 20."
+      },
+      {
+        "icon": "🌍",
+        "h": "With a person",
+        "p": "A live match with a real player: whoever solves it first wins."
+      },
+      {
+        "icon": "🤖",
+        "h": "With the computer",
+        "p": "Race the computer on the same puzzle – it works without internet too.",
+        "levels": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Challenge a friend",
+        "p": "Get a code, send it to a friend and see who needs fewer tries."
+      }
+    ],
+    "length": "Before a match or a race you choose the length: 4 to 8 digits or letters.",
+    "alt": "The home screen of MBG Puzzles: alone, with a person or with the computer, then numbers or words."
+  },
   "clues": {
     "title": "How the clues work",
     "intro": "After every try, each letter or digit gets a colour.",
@@ -120,7 +157,7 @@
     "repeat": "Repeated letters and digits count one by one. If the answer has one A and you type two, only one of them gets green or yellow."
   },
   "daily": {
-    "title": "Puzzles of the day",
+    "title": "Today's challenges",
     "lead": "Every day there is one number of the day and one word of the day in each language. Everybody gets the same puzzle, so you can compare results with friends and family.",
     "points": [
       "The number of the day has 4 to 8 digits and the word of the day 4 to 8 letters (Arabic 4 to 6). The lengths change every day, the same for everyone.",
@@ -147,6 +184,10 @@
       {
         "h": "No ads, no limits",
         "p": "The free edition has no ads and no purchases. Play as many games as you like."
+      },
+      {
+        "h": "What does it mean?",
+        "p": "After a word is found, one tap opens its explanation on Wiktionary."
       },
       {
         "h": "Works offline",
@@ -198,7 +239,7 @@
         "p": "The same puzzle of the day for everyone makes a friendly daily contest at home or at school."
       }
     ],
-    "calm": "Calm by design: no ads and no chat. A quiet, focused kind of screen time."
+    "calm": "Calm by design: no ads and no tracking. A quiet, focused kind of screen time."
   },
   "languages": {
     "title": "Eleven languages",
@@ -222,12 +263,16 @@
       },
       {
         "q": "Is it really free?",
-        "a": "Yes! MBG Puzzles is now on Google Play. The full Android app is free during our launch offer of about one month, with no ads or limits. The browser preview is free too."
+        "a": "Yes! MBG Puzzles is now on Google Play. The full Android app is free now, with no ads or limits. The browser preview is free too."
       },
       {
         "q": "Where can I download it?",
         "a_soon": "MBG Puzzles has passed its closed test and is in review by Google; it will be on Google Play very soon, for Android phones and tablets. Until then, you can play it in your browser on this site. There is no iPhone version yet.",
         "a_live": "Download it now from [Google Play](play) for Android phones and tablets. We are preparing the iOS version."
+      },
+      {
+        "q": "Can I play against another person or the computer?",
+        "a": "Yes. In a live match you and a player who chose the same game and length get the same puzzle, and whoever solves it first wins. You can also send a friend an invite code, or race the computer at three levels, even offline. All of this works in the browser version too."
       },
       {
         "q": "Is Word Puzzle like Wordle?",
@@ -243,11 +288,11 @@
       },
       {
         "q": "Is it suitable for children?",
-        "a": "Yes, from about 9 years. There are no ads, no chat and no links to social networks, and nothing about the player leaves the phone."
+        "a": "Yes, from about 9 years. There are no ads and no links to social networks. In a match, the other player sees only a flag, the number of tries and the colours of the clues, and a name only if it is already on the world top 20."
       },
       {
         "q": "Does it need the internet?",
-        "a": "No. Both games and the puzzles of the day work offline."
+        "a": "Not for playing alone or racing the computer: both games and today's challenges work offline. Only matches with a person and the world top 20 need the internet."
       },
       {
         "q": "How do hints work?",
@@ -256,11 +301,11 @@
       {
         "q": "What data does the app collect?",
         "a": "None. There is no account, no advertising and no analytics. Names, scores and settings stay on your phone. Read the [privacy policy](privacy).",
-        "a_world": "Nothing, unless you choose it. The world top 20 (from 16 years) shows your player name, country and best scores. An MBG account is optional and keeps your scores on every phone. There is no advertising and no analytics. Read the [privacy policy](privacy)."
+        "a_world": "Nothing, unless you choose it. The world top 20 (from 16 years) shows your player name, country and best scores. An MBG account is optional and keeps your scores on every phone. There is no advertising and no analytics. When you play with a person, your tries go to our server, which judges them. Read the [privacy policy](privacy)."
       },
       {
         "q": "Who makes MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, the games of independent developer Merkur Beqiri. MBG is based in Kosovo and operates worldwide: the games are made for players everywhere, in eleven languages. Questions and ideas are welcome by [phone](tel), [WhatsApp](whatsapp) or [e-mail](mailto)."
+        "a": "MBG Games, a brand of GLINTR – Global Insourcing & Trading. GLINTR was founded in 2009 by Merkur Beqiri. MBG Games is based in Kosovo and operates worldwide: the games are made for players everywhere, in eleven languages. Questions and ideas are welcome by [phone](tel), [WhatsApp](whatsapp) or [e-mail](mailto)."
       }
     ]
   },
@@ -271,7 +316,7 @@
   },
   "contact": {
     "title": "Questions or ideas?",
-    "text": "Write to me – I read every message.",
+    "text": "Write to us, we read every message.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Phone",
@@ -296,7 +341,7 @@
   "launch": {
     "title": "MBG Puzzles is now on Google Play!",
     "p1": "After successful alpha testing, Google has approved MBG Puzzles for release. It is now available on Google Play in 11 languages: {langs}.",
-    "p2": "Download the full Android game today and enjoy free access during our launch offer of about one month — no ads, no limits.",
+    "p2": "Download the full Android game today and play for free — no ads, no limits.",
     "p3": "Meanwhile, we are preparing the iOS version. Join the launch, challenge your brain and have fun!"
   }
 }

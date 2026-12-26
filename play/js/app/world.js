@@ -8,7 +8,8 @@
  *  - Joining is a choice made per player name (a family can share one phone): a short sheet
  *    with the rules, a neutral "year of birth" question (the world list is for players aged
  *    16 and over; younger players can still look at it) and "I agree to the rules". The year
- *    of birth stays on the phone. A name answered as under 16 cannot try again.
+ *    of birth stays on the phone. A year under 16 is not kept: the player is told and may choose
+ *    the year again (1.11.1 - before, a wrong year locked the name out for ever).
  *  - The username of a signed-in MBG account (MBG.Account) is on the list through the account
  *    instead: no install id, no age question here (accounts are 16+), its own on/off switch on
  *    the server, and marked as an account on the list.
@@ -67,6 +68,12 @@
     ['queue', 'pending', 'blocked', 'solved'].forEach(function (k) { if (!Array.isArray(s[k])) s[k] = []; });
     if (!s.results || typeof s.results !== 'object') s.results = {};
     if (!s.best || typeof s.best !== 'object') s.best = {};
+    // 1.11.1: forget the old lifelong "under 16" marks, so these names may answer again
+    Object.keys(s.names).forEach(function (k) {
+      var e = s.names[k];
+      if (!e || typeof e !== 'object') return;
+      if (e.young || (e.birthYear && new Date().getFullYear() - e.birthYear - 1 < MIN_AGE)) { delete e.young; delete e.birthYear; e.joined = false; }
+    });
     return s;
   }
   var state = load();
@@ -100,9 +107,11 @@
   /** The account (MBG.Account) when signed in, else null. */
   function account() { var A = MBG.Account; return A && A.signedIn() ? A : null; }
   function isAccountName(name) { var A = account(); return !!(A && A.isMine(name)); }
+  // 1.11.1: only a kept birth year counts (a year under 16 is never kept, and the old lifelong
+  // "young" mark is ignored), so a player who picked a wrong year can join again.
   function isYoung(name) {
     if (isAccountName(name)) return false;
-    var e = entry(name); return !!(e && (e.young || (ageOf(e) !== null && ageOf(e) < MIN_AGE)));
+    var e = entry(name); return !!(e && ageOf(e) !== null && ageOf(e) < MIN_AGE);
   }
   function isJoined(name) {
     if (isAccountName(name)) return enabled() && account().world();
@@ -403,7 +412,6 @@
     name = name || currentName();
     if (!enabled() || !name) return Promise.resolve(false);
     if (isAccountName(name)) return account().joinWorld();
-    if (isYoung(name)) { toast(t('world.young')); return Promise.resolve(false); }
     var d = sheet('dlgWorldJoin', 'worldjoin');
     var year = new Date().getFullYear();
     var opts = ['<option value="">' + t('world.choose') + '</option>'];
@@ -437,27 +445,23 @@
     $('wjYesTop').textContent = t('world.joinOk');
     $('wjYesTop').addEventListener('click', function () { $('wjYes').click(); });
     var refresh = function () { $('wjYes').disabled = $('wjYesTop').disabled = !($('wjYear').value && $('wjAgree').checked); };
-    $('wjYear').addEventListener('change', refresh);
+    $('wjYear').addEventListener('change', function () { $('wjMsg').hidden = true; refresh(); });
     $('wjAgree').addEventListener('change', refresh);
     var result = false;
     $('wjClose').addEventListener('click', function () { d.close(); });
     $('wjNo').addEventListener('click', function () { d.close(); });
     $('wjYes').addEventListener('click', function () {
       var key = keyOf(name);
-      var e = state.names[key] = state.names[key] || { name: name };
-      e.birthYear = Number($('wjYear').value);
-      if (ageOf(e) < MIN_AGE) {
-        e.young = true;                 // this name cannot try again
-        e.joined = false;
-        save();
+      var by = Number($('wjYear').value);
+      if (ageOf({ birthYear: by }) < MIN_AGE) {
+        // Not old enough: say so and keep nothing - the player may correct the year (1.11.1).
         $('wjMsg').textContent = t('world.young');
         $('wjMsg').hidden = false;
-        $('wjYes').hidden = true; $('wjYesTop').hidden = true;
-        $('wjAgree').disabled = true;
-        $('wjYear').disabled = true;
-        $('wjNo').textContent = t('btn.close');
         return;
       }
+      var e = state.names[key] = state.names[key] || { name: name };
+      delete e.young;
+      e.birthYear = by;
       e.joined = true;
       e.name = name;
       identity();
@@ -865,6 +869,8 @@
     openBoard: openBoard, openDailyTop: openDailyTop, openJoin: openJoin, confirmLeave: confirmLeave, toggle: toggle, statusText: statusText,
     onChange: function (fn) { listeners.push(fn); },
     flag: flag, countryName: countryName,
+    // 1.12: playing against a person uses the same install id as the world list (js/app/match.js)
+    identity: function () { return enabled() ? identity() : null; },
     _state: function () { return state; }
   };
 })(typeof self !== 'undefined' ? self : globalThis);

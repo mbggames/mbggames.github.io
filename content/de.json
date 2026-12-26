@@ -5,7 +5,7 @@
   "ogLocale": "de_DE",
   "meta": {
     "title": "MBG Puzzles – Knack den Code & Errate das Wort: kostenlose Denkspiele in 11 Sprachen",
-    "description": "Zwei kostenlose Logikspiele für Android: Knack den Code (finde die geheime Zahl) und Errate das Wort (finde das geheime Wort, 4–8 Buchstaben). Auf Deutsch und in 10 weiteren Sprachen, ohne Werbung, offline.",
+    "description": "Zwei kostenlose Logikspiele für Android: Knack den Code (finde die geheime Zahl) und Errate das Wort (finde das geheime Wort, 4–8 Buchstaben). Auf Deutsch und in 10 weiteren Sprachen, ohne Werbung, offline. Spiel allein, mit einem Menschen oder mit dem Computer.",
     "keywords": "Wortspiel auf Deutsch, Worträtsel, Zahlenrätsel, Denkspiele, Logikspiele, Gehirnjogging, Wort des Tages, Wordle auf Deutsch, Mastermind mit Zahlen, Code knacken, kostenlose Spiele ohne Werbung, Spiele für Kinder, Android, offline"
   },
   "ui": {
@@ -13,7 +13,7 @@
     "nav": {
       "games": "Spiele",
       "clues": "So geht’s",
-      "daily": "Rätsel des Tages",
+      "daily": "Tages-Challenges",
       "languages": "Sprachen",
       "faq": "Fragen"
     },
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Gratis · ohne Werbung · ohne Grenzen",
     "h1": "Ein Wortspiel und ein Zahlenspiel, in elf Sprachen",
-    "lead": "MBG Puzzles ist eine kostenlose Android-App mit zwei Logikspielen. In Knack den Code suchst du eine geheime Zahl, in Errate das Wort ein geheimes Wort. Jeder Versuch bekommt farbige Hinweise. Spiel auf Deutsch, Englisch, Albanisch, Bosnisch, Spanisch, Französisch, Türkisch, Polnisch, Portugiesisch, Arabisch oder Koreanisch.",
+    "lead": "MBG Puzzles ist eine kostenlose Android-App mit zwei Logikspielen. In Knack den Code suchst du eine geheime Zahl, in Errate das Wort ein geheimes Wort. Jeder Versuch bekommt farbige Hinweise. Spiel auf Deutsch, Englisch, Albanisch, Bosnisch, Spanisch, Französisch, Türkisch, Polnisch, Portugiesisch, Arabisch oder Koreanisch. Spiel allein, mit einem Menschen oder mit dem Computer.",
     "soon": "Bald bei Google Play · in 11 Sprachen",
     "soonNote": "Geschlossener Test bestanden – jetzt in Prüfung bei Google. Für Android-Handys und -Tablets.",
     "live": "Jetzt bei Google Play",
@@ -41,7 +41,7 @@
       ],
       [
         "Preis",
-        "Zum Start etwa den ersten Monat kostenlos (ohne Werbung); danach eine kostenpflichtige Version"
+        "Jetzt kostenlos, ohne Werbung"
       ],
       [
         "Gerät",
@@ -50,6 +50,10 @@
       [
         "Sprachen",
         "Deutsch, Englisch, Albanisch, Bosnisch, Spanisch, Französisch, Türkisch, Polnisch, Portugiesisch (Brasilien), Arabisch, Koreanisch"
+      ],
+      [
+        "Spielarten",
+        "Allein, mit einem Menschen oder mit dem Computer"
       ],
       [
         "Wörter",
@@ -61,7 +65,7 @@
       ],
       [
         "Internet",
-        "Nicht nötig. Beide Spiele laufen offline"
+        "Nur für das Spiel mit einem Menschen und die Welt-Top-20. Alles andere läuft offline"
       ],
       [
         "Konto",
@@ -69,7 +73,7 @@
       ],
       [
         "Von",
-        "MBG – Merkur Beqiri Games, mit Sitz im Kosovo, weltweit tätig"
+        "MBG Games, eine Marke von GLINTR (Global Insourcing & Trading), mit Sitz im Kosovo, weltweit tätig"
       ]
     ]
   },
@@ -99,6 +103,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "Wie willst du spielen?",
+    "intro": "Wähle zuerst, mit wem du spielst, dann Zahlen oder Wörter. Alles auf einem Bildschirm.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Allein",
+        "p": "In deinem Tempo. Deine besten Ergebnisse kommen in die Welt-Top-20."
+      },
+      {
+        "icon": "🌍",
+        "h": "Mit einem Menschen",
+        "p": "Ein Live-Duell mit einem echten Spieler: Wer es zuerst löst, gewinnt."
+      },
+      {
+        "icon": "🤖",
+        "h": "Mit dem Computer",
+        "p": "Wettlauf mit dem Computer beim selben Rätsel – auch ohne Internet.",
+        "levels": [
+          "Leicht",
+          "Mittel",
+          "Schwer"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Einen Freund herausfordern",
+        "p": "Hol dir einen Code, schick ihn einem Freund und schau, wer weniger Versuche braucht."
+      }
+    ],
+    "length": "Vor einem Duell oder Wettlauf wählst du die Länge: 4 bis 8 Ziffern oder Buchstaben.",
+    "alt": "Der Startbildschirm von MBG Puzzles: allein, mit einem Menschen oder mit dem Computer, dann Zahlen oder Wörter."
+  },
   "clues": {
     "title": "So funktionieren die Hinweise",
     "intro": "Nach jedem Versuch bekommt jeder Buchstabe und jede Ziffer eine Farbe.",
@@ -119,7 +156,7 @@
     "repeat": "Doppelte Buchstaben und Ziffern werden einzeln gezählt. Hat die Lösung ein A und du tippst zwei, wird nur eins davon grün oder gelb."
   },
   "daily": {
-    "title": "Rätsel des Tages",
+    "title": "Tages-Challenges",
     "lead": "Jeden Tag gibt es eine Zahl des Tages und in jeder Sprache ein Wort des Tages. Alle bekommen dasselbe Rätsel, also kannst du deine Ergebnisse mit Freunden und Familie vergleichen.",
     "points": [
       "Die Zahl des Tages hat 4 bis 8 Ziffern, das Wort des Tages 4 bis 8 Buchstaben (auf Arabisch 4 bis 6). Die Längen wechseln jeden Tag, für alle gleich.",
@@ -146,6 +183,10 @@
       {
         "h": "Ohne Werbung, ohne Grenzen",
         "p": "Die kostenlose Version hat keine Werbung und keine Käufe. Spiel so viele Runden, wie du willst."
+      },
+      {
+        "h": "Was bedeutet das?",
+        "p": "Ist das Wort gefunden, öffnet ein Tipp die Erklärung im Wiktionary."
       },
       {
         "h": "Läuft offline",
@@ -197,7 +238,7 @@
         "p": "Dasselbe Rätsel des Tages für alle wird zum freundlichen täglichen Wettbewerb, zu Hause oder in der Schule."
       }
     ],
-    "calm": "Ruhig gestaltet: keine Werbung und kein Chat. Stille, konzentrierte Bildschirmzeit."
+    "calm": "Ruhig gestaltet: keine Werbung und kein Tracking. Stille, konzentrierte Bildschirmzeit."
   },
   "languages": {
     "title": "Elf Sprachen",
@@ -221,12 +262,16 @@
       },
       {
         "q": "Ist es wirklich kostenlos?",
-        "a": "Ja! MBG Puzzles ist jetzt bei Google Play. Die vollständige Android-App ist während unseres etwa einmonatigen Startangebots kostenlos, ohne Werbung oder Limits. Auch die Web-Vorschau ist kostenlos."
+        "a": "Ja! MBG Puzzles ist jetzt bei Google Play. Die vollständige Android-App ist jetzt kostenlos, ohne Werbung oder Limits. Auch die Web-Vorschau ist kostenlos."
       },
       {
         "q": "Wo kann ich es herunterladen?",
         "a_soon": "MBG Puzzles hat den geschlossenen Test bestanden und wird gerade von Google geprüft; bald gibt es die App bei Google Play, für Android-Handys und -Tablets. Bis dahin kannst du sie auf dieser Seite im Browser spielen. Eine iPhone-Version gibt es noch nicht.",
         "a_live": "Jetzt bei [Google Play](play) für Android-Smartphones und -Tablets herunterladen. An der iOS-Version arbeiten wir bereits."
+      },
+      {
+        "q": "Kann ich gegen einen anderen Menschen oder den Computer spielen?",
+        "a": "Ja. Im Live-Duell bekommen du und jemand, der dasselbe Spiel und dieselbe Länge gewählt hat, dasselbe Rätsel, und wer es zuerst löst, gewinnt. Du kannst auch einem Freund einen Einladungscode schicken oder in drei Stufen gegen den Computer antreten, auch offline. Das alles geht auch in der Browser-Version."
       },
       {
         "q": "Ist Errate das Wort wie Wordle?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "Ist es für Kinder geeignet?",
-        "a": "Ja, ab etwa 9 Jahren. Es gibt keine Werbung, keinen Chat und keine Links zu sozialen Netzwerken, und nichts über die Spieler verlässt das Handy."
+        "a": "Ja, ab etwa 9 Jahren. Es gibt keine Werbung und keine Links zu sozialen Netzwerken. In einem Duell sieht die andere Person nur eine Flagge, die Zahl der Versuche und die Farben der Hinweise, den Namen nur, wenn er schon in der Welt-Top-20 steht."
       },
       {
         "q": "Braucht es Internet?",
-        "a": "Nein. Beide Spiele und die Rätsel des Tages laufen offline."
+        "a": "Nicht, wenn du allein oder mit dem Computer spielst: Beide Spiele und die Tages-Challenges laufen offline. Nur Duelle mit einem Menschen und die Welt-Top-20 brauchen Internet."
       },
       {
         "q": "Wie funktionieren die Tipps?",
@@ -255,11 +300,11 @@
       {
         "q": "Welche Daten sammelt die App?",
         "a": "Keine. Es gibt kein Konto, keine Werbung und keine Analyse. Namen, Punkte und Einstellungen bleiben auf deinem Handy. Lies die [Datenschutzerklärung](privacy).",
-        "a_world": "Keine, außer du entscheidest dich selbst dafür. Die Welt-Top-20 (ab 16 Jahren) zeigt deinen Spielernamen, dein Land und deine besten Punkte. Ein MBG-Konto ist freiwillig und bewahrt deine Punkte auf jedem Handy. Es gibt keine Werbung und keine Analyse. Lies die [Datenschutzerklärung](privacy)."
+        "a_world": "Keine, außer du entscheidest dich selbst dafür. Die Welt-Top-20 (ab 16 Jahren) zeigt deinen Spielernamen, dein Land und deine besten Punkte. Ein MBG-Konto ist freiwillig und bewahrt deine Punkte auf jedem Handy. Es gibt keine Werbung und keine Analyse. Wenn du mit einem Menschen spielst, gehen deine Versuche an unseren Server, der sie auswertet. Lies die [Datenschutzerklärung](privacy)."
       },
       {
         "q": "Wer macht MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, die Spiele des unabhängigen Entwicklers Merkur Beqiri. MBG hat seinen Sitz im Kosovo und ist weltweit tätig: Die Spiele sind für Spielerinnen und Spieler überall gemacht, in elf Sprachen. Fragen und Ideen sind per [Telefon](tel), [WhatsApp](whatsapp) oder [E-Mail](mailto) willkommen."
+        "a": "MBG Games, eine Marke von GLINTR – Global Insourcing & Trading. GLINTR wurde 2009 von Merkur Beqiri gegründet. MBG Games hat seinen Sitz im Kosovo und ist weltweit tätig: Die Spiele sind für Spielerinnen und Spieler überall gemacht, in elf Sprachen. Fragen und Ideen sind per [Telefon](tel), [WhatsApp](whatsapp) oder [E-Mail](mailto) willkommen."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Fragen oder Ideen?",
-    "text": "Schreib mir – ich lese jede Nachricht.",
+    "text": "Schreib uns, wir lesen jede Nachricht.",
     "email": "E-Mail",
     "whatsapp": "WhatsApp",
     "phone": "Telefon",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles ist jetzt bei Google Play!",
     "p1": "Nach erfolgreichen Alpha-Tests hat Google die Veröffentlichung von MBG Puzzles genehmigt. Die App ist jetzt bei Google Play in 11 Sprachen erhältlich: {langs}.",
-    "p2": "Lade die vollständige Android-App jetzt herunter und spiele während unseres etwa einmonatigen Startangebots kostenlos — ohne Werbung und ohne Limits.",
+    "p2": "Lade die vollständige Android-App jetzt herunter und spiele kostenlos — ohne Werbung und ohne Limits.",
     "p3": "Inzwischen arbeiten wir an der iOS-Version. Sei von Anfang an dabei und knobel mit!"
   }
 }

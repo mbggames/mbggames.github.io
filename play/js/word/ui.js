@@ -255,8 +255,23 @@
     }
     var reward = rewardLine(evt);
     if (reward) card.appendChild(reward);
+    card.appendChild(meaningLine(evt));
     card.appendChild(worldLine(evt));
     return card;
+  }
+  /** 1.12: "What does it mean?" - the word's page on Wiktionary, after it is found or shown. */
+  function meaningLine(evt) {
+    var wrap = el('p', 'wd-meaning');
+    var b = el('button', 'btn ghost small', '📖 ' + T('meaning.btn'));
+    b.type = 'button';
+    var note = el('span', 'muted', '');
+    wrap.appendChild(b);
+    wrap.appendChild(note);
+    if (!MBG.Meaning) { wrap.hidden = true; return wrap; }
+    var lang = evt.lang || game.lang;
+    MBG.Meaning.wire(b, function () { return { word: E.display(evt.word, lang), lang: lang }; },
+      function (s) { note.textContent = s; }, T, function (w, l) { return E.normalize(w, l); });
+    return wrap;
   }
   /** Version 1.7: the difficulty of the game and the points it added ("⭐ Expert: ×2 · +480,000 points"). */
   function modeLine(evt) {
@@ -290,6 +305,7 @@
     var p = el('p', null, t('reveal.text') + ' · ' + t('score.label') + ' 0');
     card.appendChild(p);
     card.appendChild(el('span', 'sr-only', t('reveal.word', { word: showWord(evt.word) })));
+    card.appendChild(meaningLine(evt));
     if (evt.daily) card.appendChild(dailyBox(evt, false));
     return card;
   }

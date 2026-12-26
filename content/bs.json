@@ -5,7 +5,7 @@
   "ogLocale": "bs_BA",
   "meta": {
     "title": "MBG Puzzles – Razbij šifru i Pogodi riječ, besplatne igre za mozak na 11 jezika",
-    "description": "Dvije besplatne logičke igre za Android: Razbij šifru (pronađi tajni broj) i Pogodi riječ (pronađi tajnu riječ od 4 do 8 slova). Na bosanskom i još 10 jezika, bez reklama, radi bez interneta.",
+    "description": "Dvije besplatne logičke igre za Android: Razbij šifru (pronađi tajni broj) i Pogodi riječ (pronađi tajnu riječ od 4 do 8 slova). Na bosanskom i još 10 jezika, bez reklama, radi bez interneta. Igraj sam, s osobom ili s računarom.",
     "keywords": "igra riječi na bosanskom, igre za mozak, logičke igre, igra s brojevima, pogodi riječ, riječ dana, igra kao Wordle na bosanskom, Mastermind s brojevima, razbij šifru, besplatne igre bez reklama, igre za djecu, Android, Bosna i Hercegovina, Hrvatska, Crna Gora"
   },
   "ui": {
@@ -13,7 +13,7 @@
     "nav": {
       "games": "Igre",
       "clues": "Kako se igra",
-      "daily": "Zagonetke dana",
+      "daily": "Današnji izazovi",
       "languages": "Jezici",
       "faq": "Pitanja"
     },
@@ -23,7 +23,7 @@
   "hero": {
     "eyebrow": "Besplatno · bez reklama · bez ograničenja",
     "h1": "Igra riječi i igra brojeva, na jedanaest jezika",
-    "lead": "MBG Puzzles je besplatna aplikacija za Android s dvije logičke igre. U igri Razbij šifru tražiš tajni broj, a u igri Pogodi riječ tajnu riječ. Svaki pokušaj dobija tragove u bojama. Igraj na bosanskom, engleskom, albanskom, njemačkom, španskom, francuskom, turskom, poljskom, portugalskom, arapskom ili korejskom.",
+    "lead": "MBG Puzzles je besplatna aplikacija za Android s dvije logičke igre. U igri Razbij šifru tražiš tajni broj, a u igri Pogodi riječ tajnu riječ. Svaki pokušaj dobija tragove u bojama. Igraj na bosanskom, engleskom, albanskom, njemačkom, španskom, francuskom, turskom, poljskom, portugalskom, arapskom ili korejskom. Igraj sam, s osobom ili s računarom.",
     "soon": "Uskoro na Google Playu · na 11 jezika",
     "soonNote": "Zatvoreni test uspješno završen – sada na pregledu kod Googlea. Za Android telefone i tablete.",
     "live": "Preuzmi s Google Playa",
@@ -41,7 +41,7 @@
       ],
       [
         "Cijena",
-        "Besplatno na početku otprilike prvi mjesec (bez reklama); zatim plaćena verzija"
+        "Sada besplatno, bez reklama"
       ],
       [
         "Uređaj",
@@ -50,6 +50,10 @@
       [
         "Jezici",
         "Bosanski, engleski, albanski, njemački, španski, francuski, turski, poljski, portugalski (Brazil), arapski, korejski"
+      ],
+      [
+        "Načini igre",
+        "Sam, s osobom ili s računarom"
       ],
       [
         "Riječi",
@@ -61,7 +65,7 @@
       ],
       [
         "Internet",
-        "Nije potreban. Obje igre rade bez interneta"
+        "Samo za igru s osobom i za svjetsku top 20 listu. Sve ostalo radi bez interneta"
       ],
       [
         "Račun",
@@ -69,7 +73,7 @@
       ],
       [
         "Autor",
-        "MBG – Merkur Beqiri Games, sa sjedištem na Kosovu, posluje širom svijeta"
+        "MBG Games, brend kompanije GLINTR (Global Insourcing & Trading), sa sjedištem na Kosovu, posluje širom svijeta"
       ]
     ]
   },
@@ -99,6 +103,39 @@
       ]
     }
   },
+  "modes": {
+    "title": "Kako želiš igrati?",
+    "intro": "Prvo izaberi s kim igraš, a zatim brojeve ili riječi. Sve je na jednom ekranu.",
+    "items": [
+      {
+        "icon": "🙂",
+        "h": "Sam",
+        "p": "Svojim tempom. Najbolji rezultati idu na svjetsku top 20 listu."
+      },
+      {
+        "icon": "🌍",
+        "h": "S osobom",
+        "p": "Meč uživo sa stvarnim igračem: pobjeđuje ko je prvi riješi."
+      },
+      {
+        "icon": "🤖",
+        "h": "S računarom",
+        "p": "Utrka s računarom na istoj zagonetki – i bez interneta.",
+        "levels": [
+          "Lako",
+          "Srednje",
+          "Teško"
+        ]
+      },
+      {
+        "icon": "🤝",
+        "h": "Izazovi prijatelja",
+        "p": "Dobij kod, pošalji ga prijatelju i vidi kome treba manje pokušaja."
+      }
+    ],
+    "length": "Prije meča ili utrke biraš dužinu: od 4 do 8 cifara ili slova.",
+    "alt": "Početni ekran aplikacije MBG Puzzles: sam, s osobom ili s računarom, zatim brojevi ili riječi."
+  },
   "clues": {
     "title": "Kako rade tragovi",
     "intro": "Nakon svakog pokušaja svako slovo ili cifra dobija boju.",
@@ -119,7 +156,7 @@
     "repeat": "Ponovljena slova i cifre broje se jedno po jedno. Ako odgovor ima jedno A, a ti upišeš dva, samo jedno od njih postaje zeleno ili žuto."
   },
   "daily": {
-    "title": "Zagonetke dana",
+    "title": "Današnji izazovi",
     "lead": "Svaki dan postoji jedan broj dana i jedna riječ dana na svakom jeziku. Svi dobijaju istu zagonetku, pa rezultate možeš porediti s prijateljima i porodicom.",
     "points": [
       "Broj dana ima od 4 do 8 cifara, a riječ dana od 4 do 8 slova (na arapskom od 4 do 6). Dužine se mijenjaju svaki dan, iste za sve.",
@@ -146,6 +183,10 @@
       {
         "h": "Bez reklama, bez ograničenja",
         "p": "Besplatna verzija nema reklama ni kupovine. Igraj koliko god igara želiš."
+      },
+      {
+        "h": "Šta znači?",
+        "p": "Kad je riječ pronađena, jedan dodir otvara njeno objašnjenje na Wiktionaryju."
       },
       {
         "h": "Radi bez interneta",
@@ -197,7 +238,7 @@
         "p": "Ista zagonetka dana za sve postaje prijateljsko svakodnevno takmičenje kod kuće ili u školi."
       }
     ],
-    "calm": "Mirna po zamisli: bez reklama i bez četa. Tiho i usredsređeno vrijeme pred ekranom."
+    "calm": "Mirna po zamisli: bez reklama i bez praćenja. Tiho i usredsređeno vrijeme pred ekranom."
   },
   "languages": {
     "title": "Jedanaest jezika",
@@ -221,12 +262,16 @@
       },
       {
         "q": "Je li zaista besplatna?",
-        "a": "Da! MBG Puzzles je sada na Google Playu. Puna Android aplikacija besplatna je tokom naše promotivne ponude od otprilike mjesec dana, bez reklama i ograničenja. Besplatna je i web verzija."
+        "a": "Da! MBG Puzzles je sada na Google Playu. Puna Android aplikacija sada je besplatna, bez reklama i ograničenja. Besplatna je i web verzija."
       },
       {
         "q": "Gdje je mogu preuzeti?",
         "a_soon": "MBG Puzzles je prošao zatvoreni test i na pregledu je kod Googlea; vrlo brzo će biti na Google Playu, za Android telefone i tablete. Do tada ga možeš igrati u pregledniku na ovoj stranici. Verzija za iPhone još ne postoji.",
         "a_live": "Preuzmi je sada s [Google Playa](play) za Android telefone i tablete. Pripremamo verziju za iOS."
+      },
+      {
+        "q": "Mogu li igrati protiv druge osobe ili računara?",
+        "a": "Da. U meču uživo ti i igrač koji je izabrao istu igru i dužinu dobijate istu zagonetku, a pobjeđuje ko je prvi riješi. Možeš i poslati prijatelju kod pozivnice ili se utrkivati s računarom na tri nivoa, i bez interneta. Sve to radi i u verziji za preglednik."
       },
       {
         "q": "Je li Pogodi riječ kao Wordle?",
@@ -242,11 +287,11 @@
       },
       {
         "q": "Je li pogodna za djecu?",
-        "a": "Da, od oko 9 godina. Nema reklama, četa ni linkova na društvene mreže, a ništa o igraču ne napušta telefon."
+        "a": "Da, od oko 9 godina. Nema reklama ni linkova na društvene mreže. U meču drugi igrač vidi samo zastavu, broj pokušaja i boje tragova, a ime samo ako je već na svjetskoj top 20 listi."
       },
       {
         "q": "Treba li internet?",
-        "a": "Ne. Obje igre i zagonetke dana rade bez interneta."
+        "a": "Ne za samostalnu igru ni za utrku s računarom: obje igre i današnji izazovi rade bez interneta. Samo mečevi s osobom i svjetska top 20 lista trebaju internet."
       },
       {
         "q": "Kako rade nagovještaji?",
@@ -255,11 +300,11 @@
       {
         "q": "Koje podatke aplikacija prikuplja?",
         "a": "Nikakve. Nema računa, reklama ni analitike. Imena, bodovi i postavke ostaju na tvom telefonu. Pročitaj [pravila privatnosti](privacy).",
-        "a_world": "Nikakve, osim ako to sam izabereš. Svjetska lista top 20 (od 16 godina) pokazuje ime igrača, državu i najbolje bodove. MBG račun nije obavezan i čuva tvoje bodove na svakom telefonu. Nema reklama ni analitike. Pročitaj [pravila privatnosti](privacy)."
+        "a_world": "Nikakve, osim ako to sam izabereš. Svjetska lista top 20 (od 16 godina) pokazuje ime igrača, državu i najbolje bodove. MBG račun nije obavezan i čuva tvoje bodove na svakom telefonu. Nema reklama ni analitike. Kad igraš s osobom, tvoji pokušaji idu na naš server, koji ih ocjenjuje. Pročitaj [pravila privatnosti](privacy)."
       },
       {
         "q": "Ko pravi MBG Puzzles?",
-        "a": "MBG – Merkur Beqiri Games, igre nezavisnog developera Merkura Beqirija. MBG ima sjedište na Kosovu i posluje širom svijeta: igre su napravljene za igrače svugdje, na jedanaest jezika. Pitanja i ideje su dobrodošli [telefonom](tel), na [WhatsApp](whatsapp) ili [e-mailom](mailto)."
+        "a": "MBG Games, brend kompanije GLINTR – Global Insourcing & Trading. GLINTR je 2009. godine osnovao Merkur Beqiri. MBG Games ima sjedište na Kosovu i posluje širom svijeta: igre su napravljene za igrače svugdje, na jedanaest jezika. Pitanja i ideje su dobrodošli [telefonom](tel), na [WhatsApp](whatsapp) ili [e-mailom](mailto)."
       }
     ]
   },
@@ -270,7 +315,7 @@
   },
   "contact": {
     "title": "Pitanja ili ideje?",
-    "text": "Piši mi – čitam svaku poruku.",
+    "text": "Piši nam, čitamo svaku poruku.",
     "email": "E-mail",
     "whatsapp": "WhatsApp",
     "phone": "Telefon",
@@ -295,7 +340,7 @@
   "launch": {
     "title": "MBG Puzzles je sada na Google Playu!",
     "p1": "Nakon uspješnog alfa testiranja, Google je odobrio objavljivanje igre MBG Puzzles. Sada je dostupna na Google Playu na 11 jezika: {langs}.",
-    "p2": "Preuzmi punu Android aplikaciju već danas i igraj besplatno tokom naše promotivne ponude od otprilike mjesec dana — bez reklama i ograničenja.",
+    "p2": "Preuzmi punu Android aplikaciju već danas i igraj besplatno — bez reklama i ograničenja.",
     "p3": "U međuvremenu pripremamo verziju za iOS. Pridruži nam se i zabavi se uz nove izazove!"
   }
 }

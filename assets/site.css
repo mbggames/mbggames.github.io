@@ -422,3 +422,91 @@ a.store.web:hover { background: var(--ink); color: var(--surface); }
 @media (min-width: 900px) {
   .site-nav { order: 0; width: auto; margin-inline-start: auto; padding-block: 0; }
 }
+
+/* ------------------------------------------- how do you want to play? (app 1.13: alone, a person, the computer) */
+.ways-section { padding-top: 0; }
+.ways-wrap { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.ways { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.ways li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; padding: 18px 20px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 18px; }
+.way-ic { font-size: 1.9rem; line-height: 1.2; }
+.ways h3 { margin: 0 0 2px; }
+.ways p { margin: 0; color: var(--muted); }
+.ways .levels { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.levels span { padding: 3px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: .92rem; }
+.shot { display: block; justify-self: center; width: min(330px, 100%); height: auto; border-radius: 28px; border: 1px solid var(--line);
+  box-shadow: var(--shadow); }
+@media (max-width: 860px) { .ways-wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* ------------------------------------------- GLINTR, the company behind MBG Games (footer of every page) */
+.glintr { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.glintr a { display: block; padding: 12px 18px; border-radius: 14px; background: #fff; border: 1px solid var(--line); }
+.glintr img { display: block; width: 150px; height: auto; }
+.glintr b { color: var(--ink); }
+
+/* ------------------------------------------- become a promoter */
+.promo-cast { justify-self: center; width: min(460px, 100%); height: auto; }
+.promise { margin: 36px 0 0; padding: 18px 22px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); max-width: 48em; }
+.promo-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 44px clamp(28px, 5vw, 64px); }
+.promo-langs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.promo-langs a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border-radius: 999px; font-weight: 700;
+  text-decoration: none; background: var(--accent-soft); color: var(--accent); }
+.promo-langs a:hover { background: var(--accent); color: var(--on-accent); }
+.promo-steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr)); gap: 26px 32px; }
+.promo-steps li { counter-increment: step; min-width: 0; }
+.promo-steps li::before { content: counter(step); display: grid; place-items: center; width: 46px; height: 49px; margin-bottom: 14px;
+  border-radius: 10px; background: var(--hit); color: var(--on-hit); font-family: var(--font-display); font-size: 1.3rem;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .14); }
+.promo-steps li:nth-child(2)::before { background: var(--near); color: var(--on-near); }
+.promo-steps li:nth-child(3)::before { background: var(--miss); color: var(--on-miss); }
+.promo-steps p { margin: 0; color: var(--muted); }
+.promo-video { display: grid; grid-template-columns: minmax(0, 270px) minmax(0, 1fr); gap: clamp(24px, 5vw, 56px); align-items: center; margin-bottom: 40px; }
+.promo-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 24px; background: #2c2166; box-shadow: var(--shadow); }
+.promo-video h3 { font-size: 1.4rem; }
+.promo-video h4 { margin: 26px 0 8px; font-size: 1rem; }
+.get, .copy { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 16px; border-radius: 12px; font: inherit; font-weight: 700;
+  cursor: pointer; text-decoration: none; background: var(--accent); color: var(--on-accent); border: 0; }
+.copy[hidden] { display: none; }
+.get:hover, .copy:hover { background: var(--ink); color: var(--surface); }
+.promo-pics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 20px; }
+.pic { margin: 0; display: grid; grid-template-rows: 210px auto; background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.pic > span { display: grid; place-items: center; padding: 14px; background: var(--bg); min-height: 0; }
+.pic img { max-width: 100%; max-height: 182px; width: auto; height: auto; border-radius: 10px; }
+.pic figcaption { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 16px 18px 18px; font-weight: 700; }
+.promo-texts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 20px; }
+.promo-texts .text { display: flex; flex-direction: column; align-items: flex-start; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; min-width: 0; }
+.promo-texts h3 { color: var(--accent); font-size: 1rem; }
+.promo-texts .say { margin: 0 0 16px; flex: 1; overflow-wrap: anywhere; }
+.promo-ideas > div { border-top: 2px solid var(--line); padding-top: 16px; min-width: 0; }
+.promo-ideas p { margin: 0; color: var(--muted); }
+.promo-rules { margin-top: 56px; padding: clamp(22px, 4vw, 36px); border-radius: 22px; background: var(--accent-soft); }
+.promo-rules h2 { font-size: 1.5rem; }
+@media (max-width: 700px) { .promo-video { grid-template-columns: minmax(0, 1fr); } .promo-video video { max-width: 270px; } }
+
+.pic video { display: block; max-width: 100%; max-height: 182px; width: auto; height: auto; border-radius: 10px; }
+.promo-game { margin: 40px 0 18px; font-family: var(--font-display); font-size: 1.35rem; }
+
+/* early-bird promoters */
+.early { background: var(--accent); color: var(--on-accent); }
+.early-lead { max-width: 40em; font-size: 1.2rem; line-height: 1.55; margin-bottom: 32px; }
+.early-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 18px; }
+.early-points > div { padding: 20px 22px; border-radius: 18px; border: 1px solid color-mix(in srgb, var(--on-accent) 35%, transparent);
+  background: color-mix(in srgb, var(--on-accent) 12%, transparent); min-width: 0; }
+.early-points p { margin: 0; }
+
+/* on the home page: the Who Am I? animation, then the way to the promoters page */
+.who-film video, .who-film img { display: block; width: min(210px, 46vw); height: auto; border-radius: 18px; box-shadow: var(--shadow); }
+.who-film img { display: none; }
+@media (prefers-reduced-motion: reduce) { .who-film video { display: none; } .who-film img { display: block; } }
+.promo-teaser { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px 48px; align-items: center; }
+.promo-teaser img { width: 100%; height: auto; }
+.promo-teaser p { max-width: 40em; }
+@media (max-width: 700px) { .promo-teaser { grid-template-columns: minmax(0, 1fr); } .promo-teaser img { width: 170px; } }
+
+/* ------------------------------------------- terms of service */
+.doc h1 { font-family: var(--font-display); font-size: clamp(1.45rem, .95rem + 2.4vw, 2.8rem); line-height: 1.15; margin: 0 0 10px; hyphens: auto; }
+.doc h2 { font-family: var(--font-body); font-size: 1.2rem; letter-spacing: 0; line-height: 1.35; margin: 32px 0 6px; }
+.doc p { max-width: 44em; }
+.doc .note { margin: 0 0 24px; }
+@media (max-width: 420px) { .contact .k { min-width: 5.6rem; } }

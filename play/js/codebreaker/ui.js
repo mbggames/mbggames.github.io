@@ -1248,7 +1248,7 @@
 
   function promoFigure(alt) {
     // Version 1.9: the MBG Games promo (animated; a still picture for players who reduce motion).
-    // Version 1.10: in Albanian the rules show "Zbulo kodin!" - Merkur and Zana cracking a code
+    // Version 1.10: in Albanian the rules show "Zhblloko kodin!" - Merkur and Zana cracking a code
     // (made from their GIF; Albanian speech bubbles, so only in Albanian).
     var sq = game.lang === 'sq';
     var f = document.createElement('figure');
